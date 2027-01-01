@@ -1,5 +1,5 @@
 {
- "files": 111,
+ "files": 115,
  "list": [
   {
    "path": ".dockerignore",
@@ -83,23 +83,23 @@
   },
   {
    "path": "docs/OPERATIONS.md",
-   "bytes": 3750,
-   "sha256": "643b4c32dffe9910067b1cb70289fa90d7c483dd678228fd60d3959e1818aa04"
+   "bytes": 4664,
+   "sha256": "692855a5d068ed8996d866b2feffe1df2f54b1e10463ee2ca3c447b5cb5a62f8"
   },
   {
    "path": "docs/RELEASE-RECORD.md",
-   "bytes": 1368,
-   "sha256": "e1f33f97abe03356f7e47660b9f24b6ee4d8790a38890a1908cc1c26389fdae3"
+   "bytes": 1847,
+   "sha256": "a000ae3d4e63d361fe0daf76b06ea4a817c58df8bd40a781a52bbceb9f9ae7e1"
   },
   {
    "path": "docs/REPORT.pdf",
-   "bytes": 578909,
-   "sha256": "39061dc514cb3cbc3a005fe62d3746d091bee3e238aea35b9e03bf6d28b114ec"
+   "bytes": 579115,
+   "sha256": "c8f538b660ea687f6cd7317e0e30e5161b469af435ac6bc0da4132bba2b4eb9b"
   },
   {
    "path": "docs/REQUIREMENTS.md",
-   "bytes": 2240,
-   "sha256": "5faf3c55bd58117fbc8f50273450a4d0651fa47a72bd50741cf032507a247440"
+   "bytes": 2378,
+   "sha256": "bec693d3de1de8ab0327d7d9e77867ff05be1f4eb5b7e14eb54670d006d04417"
   },
   {
    "path": "docs/WORK-RECORD.md",
@@ -108,8 +108,8 @@
   },
   {
    "path": "docs/report.html",
-   "bytes": 12360,
-   "sha256": "c6dba815b512cd4a30a27b993f8b17b7a846bedb06767a0b99c3dea35a191946"
+   "bytes": 12473,
+   "sha256": "9be19a82d3789356a657df728b9cf644697b0cb70f0970001671549502d1ed18"
   },
   {
    "path": "ops/Palimpsest.postman_collection.json",
@@ -202,6 +202,11 @@
    "sha256": "09c1f21a976d1e5884b39d7573740abe3e3704f42d1a4e1db1db4c6b300cb591"
   },
   {
+   "path": "results/cache-database-load.json",
+   "bytes": 303,
+   "sha256": "ad16135846ec9163861f3cc8071905a0baebfe4ffaf0bed35ec558b474956069"
+  },
+  {
    "path": "results/cache-redis-off.json",
    "bytes": 524,
    "sha256": "35f7b39a1116ef84b3fa35a2c749f0543c3f77a331a507a03724862da0bf43d1"
@@ -210,6 +215,11 @@
    "path": "results/cache-redis-on.json",
    "bytes": 524,
    "sha256": "fbb307c47a287ae23299ff5fb426f3994b844e6357d87632a868ef845125921a"
+  },
+  {
+   "path": "results/clean-ash.package.json",
+   "bytes": 20956,
+   "sha256": "f87b912633b4ef668ea95419a9416961fa678e18321aa4080de2ff73ff94a924"
   },
   {
    "path": "results/database-down.txt",
@@ -230,6 +240,11 @@
    "path": "results/evaluation.json",
    "bytes": 2662,
    "sha256": "25d48d8b2d294344ec122555ce26f04367fed1325c9d839eef9a4d232d9d7927"
+  },
+  {
+   "path": "results/graph-interval.json",
+   "bytes": 1215,
+   "sha256": "05b68e05a7aff3286bc6ac9dbed55d77eb4b74f355a5bd57e6ba668b60ab65bf"
   },
   {
    "path": "results/hearing.json",
@@ -305,6 +320,11 @@
    "path": "results/screens/finding-1366.png",
    "bytes": 148718,
    "sha256": "f81703f9c3279dbae04c8d5bd2b3b53c3d1fda7d7bcbe5697c1eae482dd0f3a9"
+  },
+  {
+   "path": "results/screens/grafana-interval.png",
+   "bytes": 275452,
+   "sha256": "a17f01349bb27ff68a7eb74f1831547b5968c0194d525b9c91650bd3a7c6dc86"
   },
   {
    "path": "results/screens/grafana.png",
