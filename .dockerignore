@@ -8,3 +8,8 @@ coverage
 *.log
 
 exports/
+docs
+results
+exports
+tests/browser
+*.pdf

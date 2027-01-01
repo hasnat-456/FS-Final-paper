@@ -12,6 +12,9 @@
     "field": "node scripts/field.cjs",
     "replay": "node scripts/replay.cjs",
     "evaluate": "node scripts/evaluate.cjs",
+    "policy": "node scripts/compare-policy.cjs",
+    "migrate": "node dist/migrate.js",
+    "e2e": "node --test tests/browser/*.test.cjs",
     "check": "prettier --check src web scripts tests && tsc --noEmit"
   },
   "dependencies": {
@@ -41,6 +44,7 @@
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^22.20.8",
+    "playwright-core": "^1.66.1",
     "prettier": "^3.10.3",
     "typescript": "^5.9.3",
     "vite": "^7.3.8"
