@@ -13,3 +13,5 @@ results
 exports
 tests/browser
 *.pdf
+.tmp
+*.zip

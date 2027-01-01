@@ -1,0 +1,235 @@
+[
+  {
+    "seq": 1,
+    "folio": "hearing",
+    "version": 1,
+    "actor": "curator",
+    "key": "d1948ea3-23d0-46bd-8fcd-af6cb9648a6a",
+    "command": {
+      "key": "d1948ea3-23d0-46bd-8fcd-af6cb9648a6a",
+      "version": 0,
+      "action": "open"
+    },
+    "snapshot": {
+      "phase": "Study",
+      "version": 1,
+      "pending": "",
+      "budget": 4,
+      "readings": [],
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:05:49.415Z",
+    "collection": "9acd88a9947a",
+    "model": "bd50ddc9f068",
+    "request": "db8400dced5aaecc52d3e7ca96a9c047",
+    "node": "west"
+  },
+  {
+    "seq": 2,
+    "folio": "hearing",
+    "version": 2,
+    "actor": "curator",
+    "key": "63c2fe40-35ec-42ec-a437-36fc7c99c192",
+    "command": {
+      "key": "63c2fe40-35ec-42ec-a437-36fc7c99c192",
+      "version": 1,
+      "action": "authorise",
+      "test": "T4"
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 2,
+      "pending": "T4",
+      "budget": 3,
+      "readings": [],
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:05:49.438Z",
+    "collection": "9acd88a9947a",
+    "model": "bd50ddc9f068",
+    "request": "8cefa7618f0f535e4616d8440235e0f7",
+    "node": "east"
+  },
+  {
+    "seq": 3,
+    "folio": "hearing",
+    "version": 3,
+    "actor": "examiner",
+    "key": "322cb1d6-43d2-4b73-a0af-79f2f37236b2",
+    "command": {
+      "key": "322cb1d6-43d2-4b73-a0af-79f2f37236b2",
+      "version": 2,
+      "action": "record",
+      "test": "T4",
+      "answer": "yes"
+    },
+    "snapshot": {
+      "phase": "Study",
+      "version": 3,
+      "pending": "",
+      "budget": 3,
+      "readings": [
+        {
+          "test": "T4",
+          "answer": "yes",
+          "revision": 1
+        }
+      ],
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:05:49.455Z",
+    "collection": "9acd88a9947a",
+    "model": "bd50ddc9f068",
+    "request": "40b7da92424c075e07fa45ad01f104e1",
+    "node": "west"
+  },
+  {
+    "seq": 4,
+    "folio": "hearing",
+    "version": 4,
+    "actor": "curator",
+    "key": "e98f652d-eb80-4c57-b714-2ffbafbcd76b",
+    "command": {
+      "key": "e98f652d-eb80-4c57-b714-2ffbafbcd76b",
+      "version": 3,
+      "action": "authorise",
+      "test": "T5"
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 4,
+      "pending": "T5",
+      "budget": 1,
+      "readings": [
+        {
+          "test": "T4",
+          "answer": "yes",
+          "revision": 1
+        }
+      ],
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:05:49.467Z",
+    "collection": "9acd88a9947a",
+    "model": "bd50ddc9f068",
+    "request": "412cb139c2b914c412d171118136846a",
+    "node": "east"
+  },
+  {
+    "seq": 5,
+    "folio": "hearing",
+    "version": 5,
+    "actor": "examiner",
+    "key": "ce4a1671-ba27-4686-90e9-dfd60b035116",
+    "command": {
+      "key": "ce4a1671-ba27-4686-90e9-dfd60b035116",
+      "version": 4,
+      "action": "record",
+      "test": "T5",
+      "answer": "no"
+    },
+    "snapshot": {
+      "phase": "Study",
+      "version": 5,
+      "pending": "",
+      "budget": 1,
+      "readings": [
+        {
+          "test": "T4",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "T5",
+          "answer": "no",
+          "revision": 1
+        }
+      ],
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:05:49.478Z",
+    "collection": "9acd88a9947a",
+    "model": "bd50ddc9f068",
+    "request": "7a299ba84c8f1f47246a886f5ad62f30",
+    "node": "west"
+  },
+  {
+    "seq": 6,
+    "folio": "hearing",
+    "version": 6,
+    "actor": "curator",
+    "key": "9843cf1e-cccd-44e2-aeed-bab6da600405",
+    "command": {
+      "key": "9843cf1e-cccd-44e2-aeed-bab6da600405",
+      "version": 5,
+      "action": "submit"
+    },
+    "snapshot": {
+      "phase": "Review",
+      "version": 6,
+      "pending": "",
+      "budget": 1,
+      "readings": [
+        {
+          "test": "T4",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "T5",
+          "answer": "no",
+          "revision": 1
+        }
+      ],
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:05:49.488Z",
+    "collection": "9acd88a9947a",
+    "model": "bd50ddc9f068",
+    "request": "b4c6c9872c869faa8392b62d1d912560",
+    "node": "east"
+  },
+  {
+    "seq": 7,
+    "folio": "hearing",
+    "version": 7,
+    "actor": "historian",
+    "key": "d9be7a5e-a2b1-4a40-8a18-4b47384ae26c",
+    "command": {
+      "key": "d9be7a5e-a2b1-4a40-8a18-4b47384ae26c",
+      "version": 6,
+      "action": "publish"
+    },
+    "snapshot": {
+      "phase": "Published",
+      "version": 7,
+      "pending": "",
+      "budget": 1,
+      "readings": [
+        {
+          "test": "T4",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "T5",
+          "answer": "no",
+          "revision": 1
+        }
+      ],
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:05:49.498Z",
+    "collection": "9acd88a9947a",
+    "model": "bd50ddc9f068",
+    "request": "8222dca6974de66408b6c6bb01a0970d",
+    "node": "west"
+  }
+]

@@ -1,0 +1,578 @@
+[
+  {
+    "name": "flood opening",
+    "arrangements": 32,
+    "first": "T6",
+    "independentFirst": "T6",
+    "decisionsCompared": 10,
+    "largestDifference": 2.6645352591003757e-15,
+    "agree": true,
+    "distinctStates": 675,
+    "treeNodes": 7770,
+    "milliseconds": 7.51,
+    "independentMilliseconds": 11.92,
+    "cheapest": {
+      "id": "T3",
+      "worst": 36,
+      "expected": 10.879600000000005,
+      "cost": 4
+    },
+    "optimal": {
+      "worst": 6,
+      "expected": 0.3840000000000001,
+      "cost": 3.4699999999999998
+    }
+  },
+  {
+    "name": "flood after T4 yes",
+    "arrangements": 8,
+    "first": "T9",
+    "independentFirst": "T9",
+    "decisionsCompared": 8,
+    "largestDifference": 1.3322676295501878e-15,
+    "agree": true,
+    "distinctStates": 77,
+    "treeNodes": 285,
+    "milliseconds": 0.44,
+    "independentMilliseconds": 0.44,
+    "cheapest": {
+      "id": "T3",
+      "worst": 16,
+      "expected": 5.5360000000000005,
+      "cost": 3
+    },
+    "optimal": {
+      "worst": 0,
+      "expected": 0,
+      "cost": 1.4
+    }
+  },
+  {
+    "name": "flood after T4 blank",
+    "arrangements": 32,
+    "first": "T6",
+    "independentFirst": "T6",
+    "decisionsCompared": 8,
+    "largestDifference": 0,
+    "agree": true,
+    "distinctStates": 92,
+    "treeNodes": 283,
+    "milliseconds": 0.9,
+    "independentMilliseconds": 0.66,
+    "cheapest": {
+      "id": "T3",
+      "worst": 25,
+      "expected": 16.75,
+      "cost": 3
+    },
+    "optimal": {
+      "worst": 6,
+      "expected": 3.75,
+      "cost": 2.625
+    }
+  },
+  {
+    "name": "ash opening",
+    "arrangements": 4,
+    "first": "L1",
+    "independentFirst": "L1",
+    "decisionsCompared": 5,
+    "largestDifference": 1.3322676295501878e-15,
+    "agree": true,
+    "distinctStates": 64,
+    "treeNodes": 226,
+    "milliseconds": 0.4,
+    "independentMilliseconds": 0.76,
+    "cheapest": {
+      "id": "L1",
+      "worst": 0,
+      "expected": 0,
+      "cost": 1.4
+    },
+    "optimal": {
+      "worst": 0,
+      "expected": 0,
+      "cost": 1.4
+    }
+  },
+  {
+    "name": "synthetic seed 1",
+    "arrangements": 4,
+    "first": "S3",
+    "independentFirst": "S3",
+    "decisionsCompared": 6,
+    "largestDifference": 0,
+    "agree": true,
+    "distinctStates": 32,
+    "treeNodes": 51,
+    "milliseconds": 0.17,
+    "independentMilliseconds": 0.58,
+    "cheapest": {
+      "id": "S3",
+      "worst": 4,
+      "expected": 1.6,
+      "cost": 2
+    },
+    "optimal": {
+      "worst": 1,
+      "expected": 0.16000000000000003,
+      "cost": 3
+    }
+  },
+  {
+    "name": "synthetic seed 2",
+    "arrangements": 32,
+    "first": "S1",
+    "independentFirst": "S1",
+    "decisionsCompared": 6,
+    "largestDifference": 0,
+    "agree": true,
+    "distinctStates": 26,
+    "treeNodes": 47,
+    "milliseconds": 0.38,
+    "independentMilliseconds": 0.15,
+    "cheapest": {
+      "id": "S1",
+      "worst": 64,
+      "expected": 33.28,
+      "cost": 2
+    },
+    "optimal": {
+      "worst": 64,
+      "expected": 33.28,
+      "cost": 2
+    }
+  },
+  {
+    "name": "synthetic seed 3",
+    "arrangements": 4,
+    "first": "S5",
+    "independentFirst": "S5",
+    "decisionsCompared": 6,
+    "largestDifference": 8.881784197001252e-16,
+    "agree": true,
+    "distinctStates": 29,
+    "treeNodes": 49,
+    "milliseconds": 0.11,
+    "independentMilliseconds": 0.3,
+    "cheapest": {
+      "id": "S3",
+      "worst": 4,
+      "expected": 4,
+      "cost": 2
+    },
+    "optimal": {
+      "worst": 1,
+      "expected": 0.16000000000000003,
+      "cost": 4
+    }
+  },
+  {
+    "name": "synthetic seed 4",
+    "arrangements": 64,
+    "first": "S2",
+    "independentFirst": "S2",
+    "decisionsCompared": 6,
+    "largestDifference": 1.1368683772161603e-13,
+    "agree": true,
+    "distinctStates": 41,
+    "treeNodes": 150,
+    "milliseconds": 0.59,
+    "independentMilliseconds": 0.61,
+    "cheapest": {
+      "id": "S2",
+      "worst": 1024,
+      "expected": 354.30400000000003,
+      "cost": 3
+    },
+    "optimal": {
+      "worst": 1024,
+      "expected": 354.30400000000003,
+      "cost": 2.8
+    }
+  },
+  {
+    "name": "synthetic seed 5",
+    "arrangements": 8,
+    "first": "S1",
+    "independentFirst": "S1",
+    "decisionsCompared": 6,
+    "largestDifference": 0,
+    "agree": true,
+    "distinctStates": 6,
+    "treeNodes": 13,
+    "milliseconds": 0.05,
+    "independentMilliseconds": 0.03,
+    "cheapest": {
+      "id": "S1",
+      "worst": 16,
+      "expected": 3.2,
+      "cost": 2
+    },
+    "optimal": {
+      "worst": 16,
+      "expected": 3.2,
+      "cost": 2
+    }
+  },
+  {
+    "name": "synthetic seed 6",
+    "arrangements": 8,
+    "first": "S2",
+    "independentFirst": "S2",
+    "decisionsCompared": 6,
+    "largestDifference": 8.881784197001252e-16,
+    "agree": true,
+    "distinctStates": 20,
+    "treeNodes": 34,
+    "milliseconds": 0.1,
+    "independentMilliseconds": 0.09,
+    "cheapest": {
+      "id": "S1",
+      "worst": 16,
+      "expected": 6.4,
+      "cost": 3
+    },
+    "optimal": {
+      "worst": 16,
+      "expected": 5.920000000000001,
+      "cost": 3
+    }
+  },
+  {
+    "name": "synthetic seed 7",
+    "arrangements": 48,
+    "first": "S1",
+    "independentFirst": "S1",
+    "decisionsCompared": 6,
+    "largestDifference": 8.881784197001252e-16,
+    "agree": true,
+    "distinctStates": 25,
+    "treeNodes": 56,
+    "milliseconds": 0.19,
+    "independentMilliseconds": 0.35,
+    "cheapest": {
+      "id": "S1",
+      "worst": 144,
+      "expected": 51.84,
+      "cost": 3.0000000000000004
+    },
+    "optimal": {
+      "worst": 144,
+      "expected": 51.84,
+      "cost": 3.0000000000000004
+    }
+  },
+  {
+    "name": "synthetic seed 8",
+    "arrangements": 6,
+    "first": "S2",
+    "independentFirst": "S2",
+    "decisionsCompared": 6,
+    "largestDifference": 4.440892098500626e-16,
+    "agree": true,
+    "distinctStates": 8,
+    "treeNodes": 13,
+    "milliseconds": 0.14,
+    "independentMilliseconds": 0.05,
+    "cheapest": {
+      "id": "S5",
+      "worst": 8,
+      "expected": 8.000000000000002,
+      "cost": 1
+    },
+    "optimal": {
+      "worst": 8,
+      "expected": 3.2,
+      "cost": 2
+    }
+  },
+  {
+    "name": "synthetic seed 9",
+    "arrangements": 32,
+    "first": "S1",
+    "independentFirst": "S1",
+    "decisionsCompared": 6,
+    "largestDifference": 1.4210854715202004e-14,
+    "agree": true,
+    "distinctStates": 36,
+    "treeNodes": 67,
+    "milliseconds": 0.18,
+    "independentMilliseconds": 0.19,
+    "cheapest": {
+      "id": "S1",
+      "worst": 64,
+      "expected": 33.28,
+      "cost": 3
+    },
+    "optimal": {
+      "worst": 64,
+      "expected": 33.28,
+      "cost": 3
+    }
+  },
+  {
+    "name": "synthetic seed 10",
+    "arrangements": 6,
+    "first": "S3",
+    "independentFirst": "S3",
+    "decisionsCompared": 6,
+    "largestDifference": 8.881784197001252e-16,
+    "agree": true,
+    "distinctStates": 19,
+    "treeNodes": 43,
+    "milliseconds": 0.08,
+    "independentMilliseconds": 0.08,
+    "cheapest": {
+      "id": "S3",
+      "worst": 9,
+      "expected": 3.1200000000000006,
+      "cost": 2
+    },
+    "optimal": {
+      "worst": 9,
+      "expected": 3.1200000000000006,
+      "cost": 2
+    }
+  },
+  {
+    "name": "synthetic seed 11",
+    "arrangements": 24,
+    "first": "S4",
+    "independentFirst": "S4",
+    "decisionsCompared": 6,
+    "largestDifference": 3.552713678800501e-15,
+    "agree": true,
+    "distinctStates": 24,
+    "treeNodes": 45,
+    "milliseconds": 0.12,
+    "independentMilliseconds": 0.11,
+    "cheapest": {
+      "id": "S3",
+      "worst": 64,
+      "expected": 23.040000000000006,
+      "cost": 3.0000000000000004
+    },
+    "optimal": {
+      "worst": 64,
+      "expected": 22.560000000000002,
+      "cost": 3
+    }
+  },
+  {
+    "name": "synthetic seed 12",
+    "arrangements": 16,
+    "first": "S1",
+    "independentFirst": "S1",
+    "decisionsCompared": 6,
+    "largestDifference": 3.552713678800501e-15,
+    "agree": true,
+    "distinctStates": 21,
+    "treeNodes": 41,
+    "milliseconds": 0.1,
+    "independentMilliseconds": 0.1,
+    "cheapest": {
+      "id": "S1",
+      "worst": 64,
+      "expected": 25.6,
+      "cost": 3
+    },
+    "optimal": {
+      "worst": 16,
+      "expected": 8.32,
+      "cost": 3
+    }
+  },
+  {
+    "name": "synthetic seed 13",
+    "arrangements": 8,
+    "first": "S4",
+    "independentFirst": "S4",
+    "decisionsCompared": 6,
+    "largestDifference": 4.440892098500626e-16,
+    "agree": true,
+    "distinctStates": 22,
+    "treeNodes": 40,
+    "milliseconds": 0.12,
+    "independentMilliseconds": 0.1,
+    "cheapest": {
+      "id": "S1",
+      "worst": 4,
+      "expected": 0.8,
+      "cost": 1.2
+    },
+    "optimal": {
+      "worst": 4,
+      "expected": 0.6400000000000001,
+      "cost": 2
+    }
+  },
+  {
+    "name": "synthetic seed 14",
+    "arrangements": 64,
+    "first": "S2",
+    "independentFirst": "S2",
+    "decisionsCompared": 6,
+    "largestDifference": 0,
+    "agree": true,
+    "distinctStates": 13,
+    "treeNodes": 20,
+    "milliseconds": 0.13,
+    "independentMilliseconds": 0.08,
+    "cheapest": {
+      "id": "S1",
+      "worst": 1024,
+      "expected": 1024,
+      "cost": 2
+    },
+    "optimal": {
+      "worst": 1024,
+      "expected": 204.8,
+      "cost": 2
+    }
+  },
+  {
+    "name": "synthetic seed 15",
+    "arrangements": 8,
+    "first": "S1",
+    "independentFirst": "S1",
+    "decisionsCompared": 6,
+    "largestDifference": 8.881784197001252e-16,
+    "agree": true,
+    "distinctStates": 35,
+    "treeNodes": 72,
+    "milliseconds": 0.15,
+    "independentMilliseconds": 0.18,
+    "cheapest": {
+      "id": "S1",
+      "worst": 4,
+      "expected": 2.08,
+      "cost": 2
+    },
+    "optimal": {
+      "worst": 4,
+      "expected": 2.08,
+      "cost": 2
+    }
+  },
+  {
+    "name": "synthetic seed 16",
+    "arrangements": 32,
+    "first": "S3",
+    "independentFirst": "S3",
+    "decisionsCompared": 6,
+    "largestDifference": 1.4210854715202004e-14,
+    "agree": true,
+    "distinctStates": 32,
+    "treeNodes": 73,
+    "milliseconds": 0.18,
+    "independentMilliseconds": 0.24,
+    "cheapest": {
+      "id": "S3",
+      "worst": 64,
+      "expected": 33.28,
+      "cost": 2
+    },
+    "optimal": {
+      "worst": 64,
+      "expected": 33.28,
+      "cost": 2
+    }
+  },
+  {
+    "name": "synthetic seed 17",
+    "arrangements": 24,
+    "first": "S4",
+    "independentFirst": "S4",
+    "decisionsCompared": 6,
+    "largestDifference": 8.881784197001252e-16,
+    "agree": true,
+    "distinctStates": 37,
+    "treeNodes": 73,
+    "milliseconds": 0.15,
+    "independentMilliseconds": 0.19,
+    "cheapest": {
+      "id": "S1",
+      "worst": 144,
+      "expected": 53.280000000000015,
+      "cost": 2
+    },
+    "optimal": {
+      "worst": 36,
+      "expected": 18.080000000000002,
+      "cost": 2
+    }
+  },
+  {
+    "name": "synthetic seed 18",
+    "arrangements": 4,
+    "first": "S3",
+    "independentFirst": "S3",
+    "decisionsCompared": 6,
+    "largestDifference": 0,
+    "agree": true,
+    "distinctStates": 7,
+    "treeNodes": 14,
+    "milliseconds": 0.03,
+    "independentMilliseconds": 0.02,
+    "cheapest": {
+      "id": "S3",
+      "worst": 4,
+      "expected": 0.8,
+      "cost": 1
+    },
+    "optimal": {
+      "worst": 4,
+      "expected": 0.8,
+      "cost": 1
+    }
+  },
+  {
+    "name": "synthetic seed 19",
+    "arrangements": 48,
+    "first": "S3",
+    "independentFirst": "S3",
+    "decisionsCompared": 6,
+    "largestDifference": 4.440892098500626e-16,
+    "agree": true,
+    "distinctStates": 10,
+    "treeNodes": 14,
+    "milliseconds": 0.07,
+    "independentMilliseconds": 0.05,
+    "cheapest": {
+      "id": "S1",
+      "worst": 512,
+      "expected": 512.0000000000001,
+      "cost": 1
+    },
+    "optimal": {
+      "worst": 512,
+      "expected": 204.8,
+      "cost": 1
+    }
+  },
+  {
+    "name": "synthetic seed 20",
+    "arrangements": 8,
+    "first": "S2",
+    "independentFirst": "S2",
+    "decisionsCompared": 6,
+    "largestDifference": 2.220446049250313e-16,
+    "agree": true,
+    "distinctStates": 32,
+    "treeNodes": 56,
+    "milliseconds": 0.1,
+    "independentMilliseconds": 0.09,
+    "cheapest": {
+      "id": "S1",
+      "worst": 16,
+      "expected": 5.920000000000001,
+      "cost": 2
+    },
+    "optimal": {
+      "worst": 0,
+      "expected": 0,
+      "cost": 1.4
+    }
+  }
+]

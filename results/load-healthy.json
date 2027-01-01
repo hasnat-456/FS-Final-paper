@@ -1,0 +1,67 @@
+{
+  "label": "healthy",
+  "started": "2027-01-01T06:05:53.760Z",
+  "seed": 20270101,
+  "base": "http://127.0.0.1:18180",
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) i7-10700 CPU @ 2.90GHz",
+    "logicalCpus": 16,
+    "memoryGiB": 7.7,
+    "os": "Windows 11 Enterprise"
+  },
+  "data": {
+    "independentFolios": 60,
+    "journalRowsAdded": 120
+  },
+  "workload": {
+    "warmup": 100,
+    "operations": 1000,
+    "clients": 20,
+    "mix": {
+      "live": 681,
+      "journal": 93,
+      "decision": 120,
+      "history": 78,
+      "conflict": 28
+    }
+  },
+  "seconds": 1.5865496999999997,
+  "throughputPerSecond": 630.2985654971919,
+  "all": {
+    "n": 972,
+    "p50ms": 24.514599999999973,
+    "p95ms": 85.39969999999994,
+    "maxms": 157.0422000000001
+  },
+  "liveReads": {
+    "n": 681,
+    "p50ms": 23.924100000000067,
+    "p95ms": 54.80059999999992,
+    "maxms": 124.00889999999981
+  },
+  "decisions": {
+    "n": 120,
+    "p50ms": 60.37749999999994,
+    "p95ms": 134.88380000000006,
+    "maxms": 157.0422000000001
+  },
+  "statuses": {
+    "200": 852,
+    "201": 120,
+    "409": 28
+  },
+  "deliberateConflicts": 28,
+  "unexpectedFailures": 0,
+  "unexpectedRate": 0,
+  "unacknowledgedAttempts": 0,
+  "replicas": {
+    "west": 500,
+    "east": 500
+  },
+  "reconciliation": {
+    "acknowledgedKeys": 120,
+    "journalKeys": 120,
+    "acknowledgedButMissing": [],
+    "journaledButUnacknowledged": []
+  }
+}

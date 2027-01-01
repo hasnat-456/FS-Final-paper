@@ -1,0 +1,372 @@
+[
+  {
+    "seq": 1,
+    "folio": "appeal",
+    "version": 1,
+    "actor": "curator",
+    "key": "e440bdf8-56fa-432f-9a7b-eab44147ede0",
+    "command": {
+      "key": "e440bdf8-56fa-432f-9a7b-eab44147ede0",
+      "version": 0,
+      "action": "open"
+    },
+    "snapshot": {
+      "phase": "Study",
+      "version": 1,
+      "pending": "",
+      "budget": 3,
+      "readings": [],
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:06:48.263Z",
+    "collection": "e51eebc53d7d",
+    "model": "bd50ddc9f068",
+    "request": "f40aaa3b-4b39-47d2-9932-5aabb36825db",
+    "node": "Gamma45"
+  },
+  {
+    "seq": 2,
+    "folio": "appeal",
+    "version": 2,
+    "actor": "curator",
+    "key": "e3005660-7ebd-4e59-953c-701f4126e42d",
+    "command": {
+      "key": "e3005660-7ebd-4e59-953c-701f4126e42d",
+      "version": 1,
+      "action": "authorise",
+      "test": "L1"
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 2,
+      "pending": "L1",
+      "budget": 2,
+      "readings": [],
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:06:48.272Z",
+    "collection": "e51eebc53d7d",
+    "model": "bd50ddc9f068",
+    "request": "7d817ad8-778c-4f52-b1b7-2b3f11edda31",
+    "node": "Gamma45"
+  },
+  {
+    "seq": 3,
+    "folio": "appeal",
+    "version": 3,
+    "actor": "examiner",
+    "key": "cb40a5da-6352-4524-8a7d-1787debdec26",
+    "command": {
+      "key": "cb40a5da-6352-4524-8a7d-1787debdec26",
+      "version": 2,
+      "action": "record",
+      "test": "L1",
+      "answer": "yes"
+    },
+    "snapshot": {
+      "phase": "Study",
+      "version": 3,
+      "pending": "",
+      "budget": 2,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        }
+      ],
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:06:48.280Z",
+    "collection": "e51eebc53d7d",
+    "model": "bd50ddc9f068",
+    "request": "89ed2a7d-896b-4b76-9b50-5bf45f9aad00",
+    "node": "Gamma45"
+  },
+  {
+    "seq": 4,
+    "folio": "appeal",
+    "version": 4,
+    "actor": "curator",
+    "key": "fbf8a77d-1b90-4c6e-88ce-3996ff96272f",
+    "command": {
+      "key": "fbf8a77d-1b90-4c6e-88ce-3996ff96272f",
+      "version": 3,
+      "action": "authorise",
+      "test": "L2"
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 4,
+      "pending": "L2",
+      "budget": 1,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        }
+      ],
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:06:48.287Z",
+    "collection": "e51eebc53d7d",
+    "model": "bd50ddc9f068",
+    "request": "581162d3-533c-41ce-8c5b-f9ba4b53f55c",
+    "node": "Gamma45"
+  },
+  {
+    "seq": 5,
+    "folio": "appeal",
+    "version": 5,
+    "actor": "examiner",
+    "key": "ae4ea7a0-4c39-4331-8532-e8757013213f",
+    "command": {
+      "key": "ae4ea7a0-4c39-4331-8532-e8757013213f",
+      "version": 4,
+      "action": "record",
+      "test": "L2",
+      "answer": "yes"
+    },
+    "snapshot": {
+      "phase": "Study",
+      "version": 5,
+      "pending": "",
+      "budget": 1,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L2",
+          "answer": "yes",
+          "revision": 1
+        }
+      ],
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:06:48.294Z",
+    "collection": "e51eebc53d7d",
+    "model": "bd50ddc9f068",
+    "request": "b60dfb1b-9992-4577-8ce0-a9d54d00d0d2",
+    "node": "Gamma45"
+  },
+  {
+    "seq": 6,
+    "folio": "appeal",
+    "version": 6,
+    "actor": "curator",
+    "key": "511b1fdf-272b-49a6-8062-5562f07f876c",
+    "command": {
+      "key": "511b1fdf-272b-49a6-8062-5562f07f876c",
+      "version": 5,
+      "action": "authorise",
+      "test": "L3"
+    },
+    "snapshot": {
+      "phase": "Pending",
+      "version": 6,
+      "pending": "L3",
+      "budget": 0,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L2",
+          "answer": "yes",
+          "revision": 1
+        }
+      ],
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:06:48.305Z",
+    "collection": "e51eebc53d7d",
+    "model": "bd50ddc9f068",
+    "request": "4e526780-7c3d-4a18-ba8e-8370d5b04a59",
+    "node": "Gamma45"
+  },
+  {
+    "seq": 7,
+    "folio": "appeal",
+    "version": 7,
+    "actor": "examiner",
+    "key": "b427a252-5e7a-4a2e-b584-3f5d59c3e8af",
+    "command": {
+      "key": "b427a252-5e7a-4a2e-b584-3f5d59c3e8af",
+      "version": 6,
+      "action": "record",
+      "test": "L3",
+      "answer": "no"
+    },
+    "snapshot": {
+      "phase": "Study",
+      "version": 7,
+      "pending": "",
+      "budget": 0,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L2",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L3",
+          "answer": "no",
+          "revision": 1
+        }
+      ],
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:06:48.315Z",
+    "collection": "e51eebc53d7d",
+    "model": "bd50ddc9f068",
+    "request": "2a99f282-1020-4074-ba39-9a972054042b",
+    "node": "Gamma45"
+  },
+  {
+    "seq": 8,
+    "folio": "appeal",
+    "version": 8,
+    "actor": "examiner",
+    "key": "9931572c-b38f-4fd7-aa2e-7fc7076ab4f8",
+    "command": {
+      "key": "9931572c-b38f-4fd7-aa2e-7fc7076ab4f8",
+      "version": 7,
+      "action": "revise",
+      "test": "L3",
+      "answer": "yes",
+      "reason": "Second reading of the archived image."
+    },
+    "snapshot": {
+      "phase": "Study",
+      "version": 8,
+      "pending": "",
+      "budget": 0,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L2",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L3",
+          "answer": "yes",
+          "revision": 2
+        }
+      ],
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:06:48.323Z",
+    "collection": "e51eebc53d7d",
+    "model": "bd50ddc9f068",
+    "request": "abf425f5-3d16-4e6d-9f23-7b8bdd322702",
+    "node": "Gamma45"
+  },
+  {
+    "seq": 9,
+    "folio": "appeal",
+    "version": 9,
+    "actor": "curator",
+    "key": "46dc7d41-ff6e-4176-b56c-6f488a36041e",
+    "command": {
+      "key": "46dc7d41-ff6e-4176-b56c-6f488a36041e",
+      "version": 8,
+      "action": "submit"
+    },
+    "snapshot": {
+      "phase": "Review",
+      "version": 9,
+      "pending": "",
+      "budget": 0,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L2",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L3",
+          "answer": "yes",
+          "revision": 2
+        }
+      ],
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:06:48.329Z",
+    "collection": "e51eebc53d7d",
+    "model": "bd50ddc9f068",
+    "request": "17b8cb56-b41f-4010-a0a9-95e0ba145ab1",
+    "node": "Gamma45"
+  },
+  {
+    "seq": 10,
+    "folio": "appeal",
+    "version": 10,
+    "actor": "historian",
+    "key": "5820e021-3ab5-45a3-a81f-7bd76456c006",
+    "command": {
+      "key": "5820e021-3ab5-45a3-a81f-7bd76456c006",
+      "version": 9,
+      "action": "publish"
+    },
+    "snapshot": {
+      "phase": "Published",
+      "version": 10,
+      "pending": "",
+      "budget": 0,
+      "readings": [
+        {
+          "test": "L1",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L2",
+          "answer": "yes",
+          "revision": 1
+        },
+        {
+          "test": "L3",
+          "answer": "yes",
+          "revision": 2
+        }
+      ],
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068"
+    },
+    "at": "2027-01-01T06:06:48.334Z",
+    "collection": "e51eebc53d7d",
+    "model": "bd50ddc9f068",
+    "request": "b6ffe528-43c4-475f-bd04-f30da674d033",
+    "node": "Gamma45"
+  }
+]

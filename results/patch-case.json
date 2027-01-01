@@ -1,0 +1,35 @@
+{
+  "count": 54,
+  "example": {
+    "name": "synthetic seed 6",
+    "budget": 3,
+    "readings": [],
+    "chosen": "S2",
+    "chosenValue": {
+      "worst": 16,
+      "expected": 5.920000000000001,
+      "cost": 3
+    },
+    "chosenRemovesNow": 0,
+    "greedy": "S1",
+    "greedyValue": {
+      "worst": 16,
+      "expected": 6.4,
+      "cost": 1
+    },
+    "greedyRemovesNow": 3.1999999999999993,
+    "patches": {
+      "S1": "r+t",
+      "S2": "s+v",
+      "S3": "r+v",
+      "S4": "r+v",
+      "S5": "r+p"
+    },
+    "withoutSharing": "S1",
+    "withoutSharingValue": {
+      "worst": 4,
+      "expected": 2.08,
+      "cost": 2
+    }
+  }
+}

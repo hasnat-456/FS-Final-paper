@@ -45,8 +45,12 @@ services:
     environment: *env
     depends_on:
       db: {condition: service_healthy}
-  east: *api
-  west: *api
+  east:
+    <<: *api
+    hostname: east
+  west:
+    <<: *api
+    hostname: west
   edge:
     image: nginx:alpine
     ports: ["127.0.0.1:${EDGE_PORT:-8080}:80"]

@@ -1,0 +1,1166 @@
+[
+  {
+    "version": 0,
+    "command": null,
+    "phase": "Sealed",
+    "budget": 4,
+    "readings": [],
+    "patches": {
+      "used": [],
+      "free": [
+        "D1",
+        "D2",
+        "E1",
+        "G1",
+        "I1",
+        "N1",
+        "O1",
+        "O2",
+        "P1",
+        "Q1",
+        "W1"
+      ]
+    },
+    "finding": {
+      "verdict": "Disputed",
+      "total": 32,
+      "negative": 16,
+      "positive": 16,
+      "pairs": 256,
+      "denialWeight": 0.4982725772647356
+    },
+    "transcriptions": 4,
+    "strongest": {
+      "denial": {
+        "key": "A+.Q+.D+.N+.P+.G+/B+.W+.E+.I+.O+.H+",
+        "score": -0.5650668879997754,
+        "denied": true,
+        "lines": [
+          "At dawn, the queen did not order the gates opened.",
+          "At dusk, the warden did indeed order the gates opened."
+        ],
+        "rejected": [
+          "Reed"
+        ]
+      },
+      "affirmation": {
+        "key": "A+.Q+.D+.I+.O+.H+/B+.W+.E+.N+.P+.G+",
+        "score": -0.40765238747797083,
+        "denied": false,
+        "lines": [
+          "At dawn, the queen did indeed order the gates opened.",
+          "At dusk, the warden did not order the gates opened."
+        ],
+        "rejected": [
+          "Reed"
+        ]
+      }
+    },
+    "policy": [
+      {
+        "id": "T6",
+        "worst": 6,
+        "expected": 0.3840000000000001,
+        "cost": 3.4699999999999998
+      },
+      {
+        "id": "T9",
+        "worst": 9,
+        "expected": 1.1712000000000005,
+        "cost": 3.8120000000000003
+      },
+      {
+        "id": "T4",
+        "worst": 9,
+        "expected": 1.4412000000000005,
+        "cost": 3.6050000000000004
+      },
+      {
+        "id": "T7",
+        "worst": 9,
+        "expected": 2.0512000000000006,
+        "cost": 3.797
+      },
+      {
+        "id": "T5",
+        "worst": 15,
+        "expected": 4.5360000000000005,
+        "cost": 4
+      },
+      {
+        "id": "T2",
+        "worst": 15,
+        "expected": 5.304,
+        "cost": 3.6
+      },
+      {
+        "id": "T3",
+        "worst": 25,
+        "expected": 5.3184,
+        "cost": 3.765
+      },
+      {
+        "id": "T8",
+        "worst": 36,
+        "expected": 12.120000000000003,
+        "cost": 4
+      },
+      {
+        "id": "T1",
+        "worst": 36,
+        "expected": 13.976000000000003,
+        "cost": 4
+      },
+      {
+        "id": "STOP",
+        "worst": 256,
+        "expected": 256,
+        "cost": 0
+      }
+    ],
+    "explanation": {
+      "finding": "Disputed",
+      "active": [],
+      "opening": {
+        "negative": 16,
+        "positive": 16,
+        "pairs": 256
+      },
+      "note": "Both readings survive, so the two opposing arrangements are the explanation."
+    },
+    "ifBlank": []
+  },
+  {
+    "version": 1,
+    "command": {
+      "key": "d1948ea3-23d0-46bd-8fcd-af6cb9648a6a",
+      "version": 0,
+      "action": "open"
+    },
+    "phase": "Study",
+    "budget": 4,
+    "readings": [],
+    "patches": {
+      "used": [],
+      "free": [
+        "D1",
+        "D2",
+        "E1",
+        "G1",
+        "I1",
+        "N1",
+        "O1",
+        "O2",
+        "P1",
+        "Q1",
+        "W1"
+      ]
+    },
+    "finding": {
+      "verdict": "Disputed",
+      "total": 32,
+      "negative": 16,
+      "positive": 16,
+      "pairs": 256,
+      "denialWeight": 0.4982725772647356
+    },
+    "transcriptions": 4,
+    "strongest": {
+      "denial": {
+        "key": "A+.Q+.D+.N+.P+.G+/B+.W+.E+.I+.O+.H+",
+        "score": -0.5650668879997754,
+        "denied": true,
+        "lines": [
+          "At dawn, the queen did not order the gates opened.",
+          "At dusk, the warden did indeed order the gates opened."
+        ],
+        "rejected": [
+          "Reed"
+        ]
+      },
+      "affirmation": {
+        "key": "A+.Q+.D+.I+.O+.H+/B+.W+.E+.N+.P+.G+",
+        "score": -0.40765238747797083,
+        "denied": false,
+        "lines": [
+          "At dawn, the queen did indeed order the gates opened.",
+          "At dusk, the warden did not order the gates opened."
+        ],
+        "rejected": [
+          "Reed"
+        ]
+      }
+    },
+    "policy": [
+      {
+        "id": "T6",
+        "worst": 6,
+        "expected": 0.3840000000000001,
+        "cost": 3.4699999999999998
+      },
+      {
+        "id": "T9",
+        "worst": 9,
+        "expected": 1.1712000000000005,
+        "cost": 3.8120000000000003
+      },
+      {
+        "id": "T4",
+        "worst": 9,
+        "expected": 1.4412000000000005,
+        "cost": 3.6050000000000004
+      },
+      {
+        "id": "T7",
+        "worst": 9,
+        "expected": 2.0512000000000006,
+        "cost": 3.797
+      },
+      {
+        "id": "T5",
+        "worst": 15,
+        "expected": 4.5360000000000005,
+        "cost": 4
+      },
+      {
+        "id": "T2",
+        "worst": 15,
+        "expected": 5.304,
+        "cost": 3.6
+      },
+      {
+        "id": "T3",
+        "worst": 25,
+        "expected": 5.3184,
+        "cost": 3.765
+      },
+      {
+        "id": "T8",
+        "worst": 36,
+        "expected": 12.120000000000003,
+        "cost": 4
+      },
+      {
+        "id": "T1",
+        "worst": 36,
+        "expected": 13.976000000000003,
+        "cost": 4
+      },
+      {
+        "id": "STOP",
+        "worst": 256,
+        "expected": 256,
+        "cost": 0
+      }
+    ],
+    "explanation": {
+      "finding": "Disputed",
+      "active": [],
+      "opening": {
+        "negative": 16,
+        "positive": 16,
+        "pairs": 256
+      },
+      "note": "Both readings survive, so the two opposing arrangements are the explanation."
+    },
+    "ifBlank": []
+  },
+  {
+    "version": 2,
+    "command": {
+      "key": "63c2fe40-35ec-42ec-a437-36fc7c99c192",
+      "version": 1,
+      "action": "authorise",
+      "test": "T4"
+    },
+    "phase": "Pending",
+    "budget": 3,
+    "readings": [],
+    "patches": {
+      "used": [
+        "N1",
+        "O1"
+      ],
+      "free": [
+        "D1",
+        "D2",
+        "E1",
+        "G1",
+        "I1",
+        "O2",
+        "P1",
+        "Q1",
+        "W1"
+      ]
+    },
+    "finding": {
+      "verdict": "Disputed",
+      "total": 32,
+      "negative": 16,
+      "positive": 16,
+      "pairs": 256,
+      "denialWeight": 0.4982725772647356
+    },
+    "transcriptions": 4,
+    "strongest": {
+      "denial": {
+        "key": "A+.Q+.D+.N+.P+.G+/B+.W+.E+.I+.O+.H+",
+        "score": -0.5650668879997754,
+        "denied": true,
+        "lines": [
+          "At dawn, the queen did not order the gates opened.",
+          "At dusk, the warden did indeed order the gates opened."
+        ],
+        "rejected": [
+          "Reed"
+        ]
+      },
+      "affirmation": {
+        "key": "A+.Q+.D+.I+.O+.H+/B+.W+.E+.N+.P+.G+",
+        "score": -0.40765238747797083,
+        "denied": false,
+        "lines": [
+          "At dawn, the queen did indeed order the gates opened.",
+          "At dusk, the warden did not order the gates opened."
+        ],
+        "rejected": [
+          "Reed"
+        ]
+      }
+    },
+    "policy": "Inspection T4 is awaiting its answer.",
+    "explanation": {
+      "finding": "Disputed",
+      "active": [],
+      "opening": {
+        "negative": 16,
+        "positive": 16,
+        "pairs": 256
+      },
+      "note": "Both readings survive, so the two opposing arrangements are the explanation."
+    },
+    "ifBlank": []
+  },
+  {
+    "version": 3,
+    "command": {
+      "key": "322cb1d6-43d2-4b73-a0af-79f2f37236b2",
+      "version": 2,
+      "action": "record",
+      "test": "T4",
+      "answer": "yes"
+    },
+    "phase": "Study",
+    "budget": 3,
+    "readings": [
+      {
+        "test": "T4",
+        "answer": "yes",
+        "revision": 1
+      }
+    ],
+    "patches": {
+      "used": [
+        "N1",
+        "O1"
+      ],
+      "free": [
+        "D1",
+        "D2",
+        "E1",
+        "G1",
+        "I1",
+        "O2",
+        "P1",
+        "Q1",
+        "W1"
+      ]
+    },
+    "finding": {
+      "verdict": "Disputed",
+      "total": 8,
+      "negative": 4,
+      "positive": 4,
+      "pairs": 16,
+      "denialWeight": 0.46072743703107777
+    },
+    "transcriptions": 2,
+    "strongest": {
+      "denial": {
+        "key": "A+.W+.E+.I+.P+.G+/B+.Q+.D+.N+.O+.H+",
+        "score": -2.8566307940504014,
+        "denied": true,
+        "lines": [
+          "At dawn, the warden did indeed order the gates opened.",
+          "At dusk, the queen did not order the gates opened."
+        ],
+        "rejected": [
+          "Slate"
+        ]
+      },
+      "affirmation": {
+        "key": "A+.W+.E+.N+.O+.H+/B+.Q+.D+.I+.P+.G+",
+        "score": -2.6992162935285964,
+        "denied": false,
+        "lines": [
+          "At dawn, the warden did not order the gates opened.",
+          "At dusk, the queen did indeed order the gates opened."
+        ],
+        "rejected": [
+          "Slate"
+        ]
+      }
+    },
+    "policy": [
+      {
+        "id": "T9",
+        "worst": 0,
+        "expected": 0,
+        "cost": 1.4
+      },
+      {
+        "id": "T5",
+        "worst": 0,
+        "expected": 0,
+        "cost": 2.2
+      },
+      {
+        "id": "T3",
+        "worst": 4,
+        "expected": 0.5120000000000001,
+        "cost": 2.8
+      },
+      {
+        "id": "T6",
+        "worst": 4,
+        "expected": 0.5120000000000001,
+        "cost": 2.8
+      },
+      {
+        "id": "T7",
+        "worst": 4,
+        "expected": 0.5120000000000001,
+        "cost": 2.8
+      },
+      {
+        "id": "T8",
+        "worst": 4,
+        "expected": 0.6400000000000001,
+        "cost": 3
+      },
+      {
+        "id": "T1",
+        "worst": 16,
+        "expected": 2.5600000000000005,
+        "cost": 3
+      },
+      {
+        "id": "STOP",
+        "worst": 16,
+        "expected": 16,
+        "cost": 0
+      }
+    ],
+    "explanation": {
+      "finding": "Disputed",
+      "active": [
+        "T4"
+      ],
+      "opening": {
+        "negative": 16,
+        "positive": 16,
+        "pairs": 256
+      },
+      "note": "Both readings survive, so the two opposing arrangements are the explanation."
+    },
+    "ifBlank": [
+      {
+        "reading": "T4",
+        "verdict": "Disputed",
+        "total": 32,
+        "negative": 16,
+        "positive": 16,
+        "pairs": 256,
+        "denialWeight": 0.4982725772647356
+      }
+    ]
+  },
+  {
+    "version": 4,
+    "command": {
+      "key": "e98f652d-eb80-4c57-b714-2ffbafbcd76b",
+      "version": 3,
+      "action": "authorise",
+      "test": "T5"
+    },
+    "phase": "Pending",
+    "budget": 1,
+    "readings": [
+      {
+        "test": "T4",
+        "answer": "yes",
+        "revision": 1
+      }
+    ],
+    "patches": {
+      "used": [
+        "N1",
+        "O1",
+        "O2",
+        "Q1"
+      ],
+      "free": [
+        "D1",
+        "D2",
+        "E1",
+        "G1",
+        "I1",
+        "P1",
+        "W1"
+      ]
+    },
+    "finding": {
+      "verdict": "Disputed",
+      "total": 8,
+      "negative": 4,
+      "positive": 4,
+      "pairs": 16,
+      "denialWeight": 0.46072743703107777
+    },
+    "transcriptions": 2,
+    "strongest": {
+      "denial": {
+        "key": "A+.W+.E+.I+.P+.G+/B+.Q+.D+.N+.O+.H+",
+        "score": -2.8566307940504014,
+        "denied": true,
+        "lines": [
+          "At dawn, the warden did indeed order the gates opened.",
+          "At dusk, the queen did not order the gates opened."
+        ],
+        "rejected": [
+          "Slate"
+        ]
+      },
+      "affirmation": {
+        "key": "A+.W+.E+.N+.O+.H+/B+.Q+.D+.I+.P+.G+",
+        "score": -2.6992162935285964,
+        "denied": false,
+        "lines": [
+          "At dawn, the warden did not order the gates opened.",
+          "At dusk, the queen did indeed order the gates opened."
+        ],
+        "rejected": [
+          "Slate"
+        ]
+      }
+    },
+    "policy": "Inspection T5 is awaiting its answer.",
+    "explanation": {
+      "finding": "Disputed",
+      "active": [
+        "T4"
+      ],
+      "opening": {
+        "negative": 16,
+        "positive": 16,
+        "pairs": 256
+      },
+      "note": "Both readings survive, so the two opposing arrangements are the explanation."
+    },
+    "ifBlank": [
+      {
+        "reading": "T4",
+        "verdict": "Disputed",
+        "total": 32,
+        "negative": 16,
+        "positive": 16,
+        "pairs": 256,
+        "denialWeight": 0.4982725772647356
+      }
+    ]
+  },
+  {
+    "version": 5,
+    "command": {
+      "key": "ce4a1671-ba27-4686-90e9-dfd60b035116",
+      "version": 4,
+      "action": "record",
+      "test": "T5",
+      "answer": "no"
+    },
+    "phase": "Study",
+    "budget": 1,
+    "readings": [
+      {
+        "test": "T4",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "T5",
+        "answer": "no",
+        "revision": 1
+      }
+    ],
+    "patches": {
+      "used": [
+        "N1",
+        "O1",
+        "O2",
+        "Q1"
+      ],
+      "free": [
+        "D1",
+        "D2",
+        "E1",
+        "G1",
+        "I1",
+        "P1",
+        "W1"
+      ]
+    },
+    "finding": {
+      "verdict": "Affirmed",
+      "total": 4,
+      "negative": 0,
+      "positive": 4,
+      "pairs": 0,
+      "denialWeight": 0
+    },
+    "transcriptions": 1,
+    "strongest": {
+      "denial": null,
+      "affirmation": {
+        "key": "A+.W+.E+.N+.O+.H+/B+.Q+.D+.I+.P+.G+",
+        "score": -2.6992162935285964,
+        "denied": false,
+        "lines": [
+          "At dawn, the warden did not order the gates opened.",
+          "At dusk, the queen did indeed order the gates opened."
+        ],
+        "rejected": [
+          "Slate"
+        ]
+      }
+    },
+    "policy": [
+      {
+        "id": "STOP",
+        "worst": 0,
+        "expected": 0,
+        "cost": 0
+      }
+    ],
+    "explanation": {
+      "finding": "Affirmed",
+      "active": [
+        "T4",
+        "T5"
+      ],
+      "opening": {
+        "negative": 16,
+        "positive": 16,
+        "pairs": 256
+      },
+      "minimum": {
+        "set": [
+          "T4",
+          "T5"
+        ],
+        "search": [
+          {
+            "size": 0,
+            "tested": 1,
+            "successful": 0
+          },
+          {
+            "size": 1,
+            "tested": 2,
+            "successful": 0
+          },
+          {
+            "size": 2,
+            "tested": 1,
+            "successful": 1
+          }
+        ]
+      },
+      "supporting": "A+.W+.E+.N+.O+.H+/B+.Q+.D+.I+.P+.G+",
+      "eliminated": [
+        {
+          "key": "A+.Q+.D+.N+.P+.G+/B+.W+.E+.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.D+.N+.P+.G+/B+.W+.E-.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D-.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.E-.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.E-.N+.P+.G+/B+.W+.D-.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E+.I+.O+.H+/B+.Q+.D+.N+.P+.G+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E+.I+.O+.H+/B+.Q+.D-.N+.P+.G+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E-.I+.O+.H+/B+.Q+.D+.N+.P+.G+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E-.I+.O+.H+/B+.Q+.D-.N+.P+.G+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E+.I+.P+.G+/B+.Q+.D+.N+.O+.H+",
+          "by": "T5"
+        },
+        {
+          "key": "A+.W+.E-.I+.P+.G+/B+.Q+.D+.N+.O+.H+",
+          "by": "T5"
+        },
+        {
+          "key": "A+.W+.E+.I+.O+.G+/B+.Q+.D+.N+.P+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E-.I+.O+.G+/B+.Q+.D+.N+.P+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E+.I+.P+.H+/B+.Q+.D+.N+.O+.G+",
+          "by": "T5"
+        },
+        {
+          "key": "A+.W+.E-.I+.P+.H+/B+.Q+.D+.N+.O+.G+",
+          "by": "T5"
+        }
+      ],
+      "note": "Every opposite arrangement allowed by the fixed rules is excluded by a listed reading."
+    },
+    "ifBlank": [
+      {
+        "reading": "T4",
+        "verdict": "Disputed",
+        "total": 16,
+        "negative": 12,
+        "positive": 4,
+        "pairs": 48,
+        "denialWeight": 0.9453471989955249
+      },
+      {
+        "reading": "T5",
+        "verdict": "Disputed",
+        "total": 8,
+        "negative": 4,
+        "positive": 4,
+        "pairs": 16,
+        "denialWeight": 0.46072743703107777
+      }
+    ]
+  },
+  {
+    "version": 6,
+    "command": {
+      "key": "9843cf1e-cccd-44e2-aeed-bab6da600405",
+      "version": 5,
+      "action": "submit"
+    },
+    "phase": "Review",
+    "budget": 1,
+    "readings": [
+      {
+        "test": "T4",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "T5",
+        "answer": "no",
+        "revision": 1
+      }
+    ],
+    "patches": {
+      "used": [
+        "N1",
+        "O1",
+        "O2",
+        "Q1"
+      ],
+      "free": [
+        "D1",
+        "D2",
+        "E1",
+        "G1",
+        "I1",
+        "P1",
+        "W1"
+      ]
+    },
+    "finding": {
+      "verdict": "Affirmed",
+      "total": 4,
+      "negative": 0,
+      "positive": 4,
+      "pairs": 0,
+      "denialWeight": 0
+    },
+    "transcriptions": 1,
+    "strongest": {
+      "denial": null,
+      "affirmation": {
+        "key": "A+.W+.E+.N+.O+.H+/B+.Q+.D+.I+.P+.G+",
+        "score": -2.6992162935285964,
+        "denied": false,
+        "lines": [
+          "At dawn, the warden did not order the gates opened.",
+          "At dusk, the queen did indeed order the gates opened."
+        ],
+        "rejected": [
+          "Slate"
+        ]
+      }
+    },
+    "policy": [
+      {
+        "id": "STOP",
+        "worst": 0,
+        "expected": 0,
+        "cost": 0
+      }
+    ],
+    "explanation": {
+      "finding": "Affirmed",
+      "active": [
+        "T4",
+        "T5"
+      ],
+      "opening": {
+        "negative": 16,
+        "positive": 16,
+        "pairs": 256
+      },
+      "minimum": {
+        "set": [
+          "T4",
+          "T5"
+        ],
+        "search": [
+          {
+            "size": 0,
+            "tested": 1,
+            "successful": 0
+          },
+          {
+            "size": 1,
+            "tested": 2,
+            "successful": 0
+          },
+          {
+            "size": 2,
+            "tested": 1,
+            "successful": 1
+          }
+        ]
+      },
+      "supporting": "A+.W+.E+.N+.O+.H+/B+.Q+.D+.I+.P+.G+",
+      "eliminated": [
+        {
+          "key": "A+.Q+.D+.N+.P+.G+/B+.W+.E+.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.D+.N+.P+.G+/B+.W+.E-.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D-.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.E-.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.E-.N+.P+.G+/B+.W+.D-.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E+.I+.O+.H+/B+.Q+.D+.N+.P+.G+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E+.I+.O+.H+/B+.Q+.D-.N+.P+.G+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E-.I+.O+.H+/B+.Q+.D+.N+.P+.G+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E-.I+.O+.H+/B+.Q+.D-.N+.P+.G+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E+.I+.P+.G+/B+.Q+.D+.N+.O+.H+",
+          "by": "T5"
+        },
+        {
+          "key": "A+.W+.E-.I+.P+.G+/B+.Q+.D+.N+.O+.H+",
+          "by": "T5"
+        },
+        {
+          "key": "A+.W+.E+.I+.O+.G+/B+.Q+.D+.N+.P+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E-.I+.O+.G+/B+.Q+.D+.N+.P+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E+.I+.P+.H+/B+.Q+.D+.N+.O+.G+",
+          "by": "T5"
+        },
+        {
+          "key": "A+.W+.E-.I+.P+.H+/B+.Q+.D+.N+.O+.G+",
+          "by": "T5"
+        }
+      ],
+      "note": "Every opposite arrangement allowed by the fixed rules is excluded by a listed reading."
+    },
+    "ifBlank": [
+      {
+        "reading": "T4",
+        "verdict": "Disputed",
+        "total": 16,
+        "negative": 12,
+        "positive": 4,
+        "pairs": 48,
+        "denialWeight": 0.9453471989955249
+      },
+      {
+        "reading": "T5",
+        "verdict": "Disputed",
+        "total": 8,
+        "negative": 4,
+        "positive": 4,
+        "pairs": 16,
+        "denialWeight": 0.46072743703107777
+      }
+    ]
+  },
+  {
+    "version": 7,
+    "command": {
+      "key": "d9be7a5e-a2b1-4a40-8a18-4b47384ae26c",
+      "version": 6,
+      "action": "publish"
+    },
+    "phase": "Published",
+    "budget": 1,
+    "readings": [
+      {
+        "test": "T4",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "T5",
+        "answer": "no",
+        "revision": 1
+      }
+    ],
+    "patches": {
+      "used": [
+        "N1",
+        "O1",
+        "O2",
+        "Q1"
+      ],
+      "free": [
+        "D1",
+        "D2",
+        "E1",
+        "G1",
+        "I1",
+        "P1",
+        "W1"
+      ]
+    },
+    "finding": {
+      "verdict": "Affirmed",
+      "total": 4,
+      "negative": 0,
+      "positive": 4,
+      "pairs": 0,
+      "denialWeight": 0
+    },
+    "transcriptions": 1,
+    "strongest": {
+      "denial": null,
+      "affirmation": {
+        "key": "A+.W+.E+.N+.O+.H+/B+.Q+.D+.I+.P+.G+",
+        "score": -2.6992162935285964,
+        "denied": false,
+        "lines": [
+          "At dawn, the warden did not order the gates opened.",
+          "At dusk, the queen did indeed order the gates opened."
+        ],
+        "rejected": [
+          "Slate"
+        ]
+      }
+    },
+    "policy": [
+      {
+        "id": "STOP",
+        "worst": 0,
+        "expected": 0,
+        "cost": 0
+      }
+    ],
+    "explanation": {
+      "finding": "Affirmed",
+      "active": [
+        "T4",
+        "T5"
+      ],
+      "opening": {
+        "negative": 16,
+        "positive": 16,
+        "pairs": 256
+      },
+      "minimum": {
+        "set": [
+          "T4",
+          "T5"
+        ],
+        "search": [
+          {
+            "size": 0,
+            "tested": 1,
+            "successful": 0
+          },
+          {
+            "size": 1,
+            "tested": 2,
+            "successful": 0
+          },
+          {
+            "size": 2,
+            "tested": 1,
+            "successful": 1
+          }
+        ]
+      },
+      "supporting": "A+.W+.E+.N+.O+.H+/B+.Q+.D+.I+.P+.G+",
+      "eliminated": [
+        {
+          "key": "A+.Q+.D+.N+.P+.G+/B+.W+.E+.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.D+.N+.P+.G+/B+.W+.E-.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D-.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.E-.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.Q+.E-.N+.P+.G+/B+.W+.D-.I+.O+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E+.I+.O+.H+/B+.Q+.D+.N+.P+.G+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E+.I+.O+.H+/B+.Q+.D-.N+.P+.G+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E-.I+.O+.H+/B+.Q+.D+.N+.P+.G+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E-.I+.O+.H+/B+.Q+.D-.N+.P+.G+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E+.I+.P+.G+/B+.Q+.D+.N+.O+.H+",
+          "by": "T5"
+        },
+        {
+          "key": "A+.W+.E-.I+.P+.G+/B+.Q+.D+.N+.O+.H+",
+          "by": "T5"
+        },
+        {
+          "key": "A+.W+.E+.I+.O+.G+/B+.Q+.D+.N+.P+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E-.I+.O+.G+/B+.Q+.D+.N+.P+.H+",
+          "by": "T4"
+        },
+        {
+          "key": "A+.W+.E+.I+.P+.H+/B+.Q+.D+.N+.O+.G+",
+          "by": "T5"
+        },
+        {
+          "key": "A+.W+.E-.I+.P+.H+/B+.Q+.D+.N+.O+.G+",
+          "by": "T5"
+        }
+      ],
+      "note": "Every opposite arrangement allowed by the fixed rules is excluded by a listed reading."
+    },
+    "ifBlank": [
+      {
+        "reading": "T4",
+        "verdict": "Disputed",
+        "total": 16,
+        "negative": 12,
+        "positive": 4,
+        "pairs": 48,
+        "denialWeight": 0.9453471989955249
+      },
+      {
+        "reading": "T5",
+        "verdict": "Disputed",
+        "total": 8,
+        "negative": 4,
+        "positive": 4,
+        "pairs": 16,
+        "denialWeight": 0.46072743703107777
+      }
+    ]
+  }
+]

@@ -5,16 +5,56 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env: {POSTGRES_PASSWORD: test}
+        ports: ["55432:5432"]
+        options: --health-cmd "pg_isready -U postgres" --health-interval 3s --health-retries 20
+      redis:
+        image: redis:7-alpine
+        ports: ["56379:6379"]
+    env:
+      TEST_DATABASE_URL: postgres://postgres:test@127.0.0.1:55432/postgres
+      TEST_REDIS_URL: redis://127.0.0.1:56379
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: 22, cache: npm}
       - run: npm ci
-      - run: npm run check
-      - run: npm run build && npm test
-      - run: node scripts/setup.cjs && docker build -t palimpsest:local . && docker compose up --no-build -d --wait
+      - name: Formatting and types
+        run: npm run check
+      - name: Client and API build
+        run: npm run build
+      - run: mkdir -p reports results
+      - name: Unit, API and service tests
+        run: node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=reports/tests.xml tests/*.test.cjs
+      - name: Browser journeys
+        run: node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=reports/browser.xml tests/browser/*.test.cjs
+      - name: Independent policy comparison
+        run: npm run policy
+      - name: Dependency audit
+        run: |
+          npm audit --json > reports/audit.json || true
+          npm audit --audit-level=high
+      - name: Build and start the deployed stack
+        run: |
+          node scripts/setup.cjs
+          docker build -t palimpsest:local .
+          docker compose up --no-build -d --wait
+      - name: Container scan
+        run: docker run --rm -v /var/run/docker.sock:/var/run/docker.sock anchore/grype:latest palimpsest:local --only-fixed --fail-on critical -o json > reports/container.json
       - run: BASE_URL=http://127.0.0.1:8080 node --env-file=.env scripts/rehearsal.cjs
-      - run: BASE_URL=http://127.0.0.1:8080 node --env-file=.env scripts/load.cjs
+      - run: BASE_URL=http://127.0.0.1:8080 node --env-file=.env scripts/load.cjs healthy
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: |
+            reports
+            results/load-healthy.json
+            results/policy-comparison.json
       - if: always()
         run: docker compose down
   publish:
@@ -36,10 +76,28 @@ jobs:
           repo="ghcr.io/${GITHUB_REPOSITORY,,}"
           docker build -t "$repo:$GITHUB_SHA" .
           docker push "$repo:$GITHUB_SHA"
-          echo "ref=$(docker inspect --format='{{index .RepoDigests 0}}' "$repo:$GITHUB_SHA")" >> "$GITHUB_OUTPUT"
-  deploy:
+          ref=$(docker inspect --format='{{index .RepoDigests 0}}' "$repo:$GITHUB_SHA")
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
+          echo "Released $GITHUB_SHA as $ref" >> "$GITHUB_STEP_SUMMARY"
+  staging:
     if: vars.ENABLE_RELEASE == 'yes'
     needs: publish
+    runs-on: [self-hosted, palimpsest]
+    environment: staging
+    concurrency: palimpsest-staging
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: bash ops/release.sh
+        env:
+          IMAGE: ${{ needs.publish.outputs.image }}
+          RELEASE: ${{ github.sha }}
+          RELEASE_DIR: ${{ vars.RELEASE_DIR }}/staging
+          PROJECT: palimpsest-staging
+  deploy:
+    if: vars.ENABLE_RELEASE == 'yes'
+    needs: [publish, staging]
     runs-on: [self-hosted, palimpsest]
     environment: archive
     concurrency: palimpsest-release
@@ -50,4 +108,6 @@ jobs:
       - run: bash ops/release.sh
         env:
           IMAGE: ${{ needs.publish.outputs.image }}
-          RELEASE_DIR: ${{ vars.RELEASE_DIR }}
+          RELEASE: ${{ github.sha }}
+          RELEASE_DIR: ${{ vars.RELEASE_DIR }}/archive
+          PROJECT: palimpsest

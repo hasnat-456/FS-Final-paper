@@ -1,0 +1,1264 @@
+[
+  {
+    "version": 0,
+    "command": null,
+    "phase": "Sealed",
+    "budget": 3,
+    "readings": [],
+    "patches": {
+      "used": [],
+      "free": [
+        "D2",
+        "H1",
+        "N1",
+        "Q1"
+      ]
+    },
+    "finding": {
+      "verdict": "Disputed",
+      "total": 4,
+      "negative": 2,
+      "positive": 2,
+      "pairs": 4,
+      "denialWeight": 0.5392725629689223
+    },
+    "transcriptions": 2,
+    "strongest": {
+      "denial": {
+        "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+        "score": -0.7778087385840365,
+        "denied": true,
+        "lines": [
+          "At dawn, the queen did not order the gates opened.",
+          "At dusk, the warden did indeed order the gates opened."
+        ],
+        "rejected": []
+      },
+      "affirmation": {
+        "key": "A+.Q+.E+.I+.O+.H+/B+.W+.D+.N+.P+.G+",
+        "score": -0.9352232391058413,
+        "denied": false,
+        "lines": [
+          "At dawn, the queen did indeed order the gates opened.",
+          "At dusk, the warden did not order the gates opened."
+        ],
+        "rejected": []
+      }
+    },
+    "policy": [
+      {
+        "id": "L1",
+        "worst": 0,
+        "expected": 0,
+        "cost": 1.4
+      },
+      {
+        "id": "L2",
+        "worst": 0,
+        "expected": 0,
+        "cost": 2.16
+      },
+      {
+        "id": "L3",
+        "worst": 0,
+        "expected": 0,
+        "cost": 2.16
+      },
+      {
+        "id": "L4",
+        "worst": 1,
+        "expected": 0.12800000000000003,
+        "cost": 2.8
+      },
+      {
+        "id": "STOP",
+        "worst": 4,
+        "expected": 4,
+        "cost": 0
+      }
+    ],
+    "explanation": {
+      "finding": "Disputed",
+      "active": [],
+      "opening": {
+        "negative": 2,
+        "positive": 2,
+        "pairs": 4
+      },
+      "note": "Both readings survive, so the two opposing arrangements are the explanation."
+    },
+    "ifBlank": []
+  },
+  {
+    "version": 1,
+    "command": {
+      "key": "e440bdf8-56fa-432f-9a7b-eab44147ede0",
+      "version": 0,
+      "action": "open"
+    },
+    "phase": "Study",
+    "budget": 3,
+    "readings": [],
+    "patches": {
+      "used": [],
+      "free": [
+        "D2",
+        "H1",
+        "N1",
+        "Q1"
+      ]
+    },
+    "finding": {
+      "verdict": "Disputed",
+      "total": 4,
+      "negative": 2,
+      "positive": 2,
+      "pairs": 4,
+      "denialWeight": 0.5392725629689223
+    },
+    "transcriptions": 2,
+    "strongest": {
+      "denial": {
+        "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+        "score": -0.7778087385840365,
+        "denied": true,
+        "lines": [
+          "At dawn, the queen did not order the gates opened.",
+          "At dusk, the warden did indeed order the gates opened."
+        ],
+        "rejected": []
+      },
+      "affirmation": {
+        "key": "A+.Q+.E+.I+.O+.H+/B+.W+.D+.N+.P+.G+",
+        "score": -0.9352232391058413,
+        "denied": false,
+        "lines": [
+          "At dawn, the queen did indeed order the gates opened.",
+          "At dusk, the warden did not order the gates opened."
+        ],
+        "rejected": []
+      }
+    },
+    "policy": [
+      {
+        "id": "L1",
+        "worst": 0,
+        "expected": 0,
+        "cost": 1.4
+      },
+      {
+        "id": "L2",
+        "worst": 0,
+        "expected": 0,
+        "cost": 2.16
+      },
+      {
+        "id": "L3",
+        "worst": 0,
+        "expected": 0,
+        "cost": 2.16
+      },
+      {
+        "id": "L4",
+        "worst": 1,
+        "expected": 0.12800000000000003,
+        "cost": 2.8
+      },
+      {
+        "id": "STOP",
+        "worst": 4,
+        "expected": 4,
+        "cost": 0
+      }
+    ],
+    "explanation": {
+      "finding": "Disputed",
+      "active": [],
+      "opening": {
+        "negative": 2,
+        "positive": 2,
+        "pairs": 4
+      },
+      "note": "Both readings survive, so the two opposing arrangements are the explanation."
+    },
+    "ifBlank": []
+  },
+  {
+    "version": 2,
+    "command": {
+      "key": "e3005660-7ebd-4e59-953c-701f4126e42d",
+      "version": 1,
+      "action": "authorise",
+      "test": "L1"
+    },
+    "phase": "Pending",
+    "budget": 2,
+    "readings": [],
+    "patches": {
+      "used": [
+        "N1"
+      ],
+      "free": [
+        "D2",
+        "H1",
+        "Q1"
+      ]
+    },
+    "finding": {
+      "verdict": "Disputed",
+      "total": 4,
+      "negative": 2,
+      "positive": 2,
+      "pairs": 4,
+      "denialWeight": 0.5392725629689223
+    },
+    "transcriptions": 2,
+    "strongest": {
+      "denial": {
+        "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+        "score": -0.7778087385840365,
+        "denied": true,
+        "lines": [
+          "At dawn, the queen did not order the gates opened.",
+          "At dusk, the warden did indeed order the gates opened."
+        ],
+        "rejected": []
+      },
+      "affirmation": {
+        "key": "A+.Q+.E+.I+.O+.H+/B+.W+.D+.N+.P+.G+",
+        "score": -0.9352232391058413,
+        "denied": false,
+        "lines": [
+          "At dawn, the queen did indeed order the gates opened.",
+          "At dusk, the warden did not order the gates opened."
+        ],
+        "rejected": []
+      }
+    },
+    "policy": "Inspection L1 is awaiting its answer.",
+    "explanation": {
+      "finding": "Disputed",
+      "active": [],
+      "opening": {
+        "negative": 2,
+        "positive": 2,
+        "pairs": 4
+      },
+      "note": "Both readings survive, so the two opposing arrangements are the explanation."
+    },
+    "ifBlank": []
+  },
+  {
+    "version": 3,
+    "command": {
+      "key": "cb40a5da-6352-4524-8a7d-1787debdec26",
+      "version": 2,
+      "action": "record",
+      "test": "L1",
+      "answer": "yes"
+    },
+    "phase": "Study",
+    "budget": 2,
+    "readings": [
+      {
+        "test": "L1",
+        "answer": "yes",
+        "revision": 1
+      }
+    ],
+    "patches": {
+      "used": [
+        "N1"
+      ],
+      "free": [
+        "D2",
+        "H1",
+        "Q1"
+      ]
+    },
+    "finding": {
+      "verdict": "Affirmed",
+      "total": 2,
+      "negative": 0,
+      "positive": 2,
+      "pairs": 0,
+      "denialWeight": 0
+    },
+    "transcriptions": 1,
+    "strongest": {
+      "denial": null,
+      "affirmation": {
+        "key": "A+.Q+.E+.I+.O+.H+/B+.W+.D+.N+.P+.G+",
+        "score": -0.9352232391058413,
+        "denied": false,
+        "lines": [
+          "At dawn, the queen did indeed order the gates opened.",
+          "At dusk, the warden did not order the gates opened."
+        ],
+        "rejected": []
+      }
+    },
+    "policy": [
+      {
+        "id": "STOP",
+        "worst": 0,
+        "expected": 0,
+        "cost": 0
+      }
+    ],
+    "explanation": {
+      "finding": "Affirmed",
+      "active": [
+        "L1"
+      ],
+      "opening": {
+        "negative": 2,
+        "positive": 2,
+        "pairs": 4
+      },
+      "minimum": {
+        "set": [
+          "L1"
+        ],
+        "search": [
+          {
+            "size": 0,
+            "tested": 1,
+            "successful": 0
+          },
+          {
+            "size": 1,
+            "tested": 1,
+            "successful": 1
+          }
+        ]
+      },
+      "supporting": "A+.Q+.E+.I+.O+.H+/B+.W+.D+.N+.P+.G+",
+      "eliminated": [
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "by": "L1"
+        },
+        {
+          "key": "A+.Q+.E+.N+.O+.H+/B+.W+.D+.I+.P+.G+",
+          "by": "L1"
+        }
+      ],
+      "note": "Every opposite arrangement allowed by the fixed rules is excluded by a listed reading."
+    },
+    "ifBlank": [
+      {
+        "reading": "L1",
+        "verdict": "Disputed",
+        "total": 4,
+        "negative": 2,
+        "positive": 2,
+        "pairs": 4,
+        "denialWeight": 0.5392725629689223
+      }
+    ]
+  },
+  {
+    "version": 4,
+    "command": {
+      "key": "fbf8a77d-1b90-4c6e-88ce-3996ff96272f",
+      "version": 3,
+      "action": "authorise",
+      "test": "L2"
+    },
+    "phase": "Pending",
+    "budget": 1,
+    "readings": [
+      {
+        "test": "L1",
+        "answer": "yes",
+        "revision": 1
+      }
+    ],
+    "patches": {
+      "used": [
+        "H1",
+        "N1"
+      ],
+      "free": [
+        "D2",
+        "Q1"
+      ]
+    },
+    "finding": {
+      "verdict": "Affirmed",
+      "total": 2,
+      "negative": 0,
+      "positive": 2,
+      "pairs": 0,
+      "denialWeight": 0
+    },
+    "transcriptions": 1,
+    "strongest": {
+      "denial": null,
+      "affirmation": {
+        "key": "A+.Q+.E+.I+.O+.H+/B+.W+.D+.N+.P+.G+",
+        "score": -0.9352232391058413,
+        "denied": false,
+        "lines": [
+          "At dawn, the queen did indeed order the gates opened.",
+          "At dusk, the warden did not order the gates opened."
+        ],
+        "rejected": []
+      }
+    },
+    "policy": "Inspection L2 is awaiting its answer.",
+    "explanation": {
+      "finding": "Affirmed",
+      "active": [
+        "L1"
+      ],
+      "opening": {
+        "negative": 2,
+        "positive": 2,
+        "pairs": 4
+      },
+      "minimum": {
+        "set": [
+          "L1"
+        ],
+        "search": [
+          {
+            "size": 0,
+            "tested": 1,
+            "successful": 0
+          },
+          {
+            "size": 1,
+            "tested": 1,
+            "successful": 1
+          }
+        ]
+      },
+      "supporting": "A+.Q+.E+.I+.O+.H+/B+.W+.D+.N+.P+.G+",
+      "eliminated": [
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "by": "L1"
+        },
+        {
+          "key": "A+.Q+.E+.N+.O+.H+/B+.W+.D+.I+.P+.G+",
+          "by": "L1"
+        }
+      ],
+      "note": "Every opposite arrangement allowed by the fixed rules is excluded by a listed reading."
+    },
+    "ifBlank": [
+      {
+        "reading": "L1",
+        "verdict": "Disputed",
+        "total": 4,
+        "negative": 2,
+        "positive": 2,
+        "pairs": 4,
+        "denialWeight": 0.5392725629689223
+      }
+    ]
+  },
+  {
+    "version": 5,
+    "command": {
+      "key": "ae4ea7a0-4c39-4331-8532-e8757013213f",
+      "version": 4,
+      "action": "record",
+      "test": "L2",
+      "answer": "yes"
+    },
+    "phase": "Study",
+    "budget": 1,
+    "readings": [
+      {
+        "test": "L1",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "L2",
+        "answer": "yes",
+        "revision": 1
+      }
+    ],
+    "patches": {
+      "used": [
+        "H1",
+        "N1"
+      ],
+      "free": [
+        "D2",
+        "Q1"
+      ]
+    },
+    "finding": {
+      "verdict": "Affirmed",
+      "total": 1,
+      "negative": 0,
+      "positive": 1,
+      "pairs": 0,
+      "denialWeight": 0
+    },
+    "transcriptions": 1,
+    "strongest": {
+      "denial": null,
+      "affirmation": {
+        "key": "A+.Q+.E+.I+.P+.G+/B+.W+.D+.N+.O+.H+",
+        "score": -1.310608718212367,
+        "denied": false,
+        "lines": [
+          "At dawn, the queen did indeed order the gates opened.",
+          "At dusk, the warden did not order the gates opened."
+        ],
+        "rejected": []
+      }
+    },
+    "policy": [
+      {
+        "id": "STOP",
+        "worst": 0,
+        "expected": 0,
+        "cost": 0
+      }
+    ],
+    "explanation": {
+      "finding": "Affirmed",
+      "active": [
+        "L1",
+        "L2"
+      ],
+      "opening": {
+        "negative": 2,
+        "positive": 2,
+        "pairs": 4
+      },
+      "minimum": {
+        "set": [
+          "L1"
+        ],
+        "search": [
+          {
+            "size": 0,
+            "tested": 1,
+            "successful": 0
+          },
+          {
+            "size": 1,
+            "tested": 2,
+            "successful": 1
+          }
+        ]
+      },
+      "supporting": "A+.Q+.E+.I+.P+.G+/B+.W+.D+.N+.O+.H+",
+      "eliminated": [
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "by": "L1"
+        },
+        {
+          "key": "A+.Q+.E+.N+.O+.H+/B+.W+.D+.I+.P+.G+",
+          "by": "L1"
+        }
+      ],
+      "note": "Every opposite arrangement allowed by the fixed rules is excluded by a listed reading."
+    },
+    "ifBlank": [
+      {
+        "reading": "L1",
+        "verdict": "Disputed",
+        "total": 2,
+        "negative": 1,
+        "positive": 1,
+        "pairs": 1,
+        "denialWeight": 0.5392725629689223
+      },
+      {
+        "reading": "L2",
+        "verdict": "Affirmed",
+        "total": 2,
+        "negative": 0,
+        "positive": 2,
+        "pairs": 0,
+        "denialWeight": 0
+      }
+    ]
+  },
+  {
+    "version": 6,
+    "command": {
+      "key": "511b1fdf-272b-49a6-8062-5562f07f876c",
+      "version": 5,
+      "action": "authorise",
+      "test": "L3"
+    },
+    "phase": "Pending",
+    "budget": 0,
+    "readings": [
+      {
+        "test": "L1",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "L2",
+        "answer": "yes",
+        "revision": 1
+      }
+    ],
+    "patches": {
+      "used": [
+        "H1",
+        "N1",
+        "Q1"
+      ],
+      "free": [
+        "D2"
+      ]
+    },
+    "finding": {
+      "verdict": "Affirmed",
+      "total": 1,
+      "negative": 0,
+      "positive": 1,
+      "pairs": 0,
+      "denialWeight": 0
+    },
+    "transcriptions": 1,
+    "strongest": {
+      "denial": null,
+      "affirmation": {
+        "key": "A+.Q+.E+.I+.P+.G+/B+.W+.D+.N+.O+.H+",
+        "score": -1.310608718212367,
+        "denied": false,
+        "lines": [
+          "At dawn, the queen did indeed order the gates opened.",
+          "At dusk, the warden did not order the gates opened."
+        ],
+        "rejected": []
+      }
+    },
+    "policy": "Inspection L3 is awaiting its answer.",
+    "explanation": {
+      "finding": "Affirmed",
+      "active": [
+        "L1",
+        "L2"
+      ],
+      "opening": {
+        "negative": 2,
+        "positive": 2,
+        "pairs": 4
+      },
+      "minimum": {
+        "set": [
+          "L1"
+        ],
+        "search": [
+          {
+            "size": 0,
+            "tested": 1,
+            "successful": 0
+          },
+          {
+            "size": 1,
+            "tested": 2,
+            "successful": 1
+          }
+        ]
+      },
+      "supporting": "A+.Q+.E+.I+.P+.G+/B+.W+.D+.N+.O+.H+",
+      "eliminated": [
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "by": "L1"
+        },
+        {
+          "key": "A+.Q+.E+.N+.O+.H+/B+.W+.D+.I+.P+.G+",
+          "by": "L1"
+        }
+      ],
+      "note": "Every opposite arrangement allowed by the fixed rules is excluded by a listed reading."
+    },
+    "ifBlank": [
+      {
+        "reading": "L1",
+        "verdict": "Disputed",
+        "total": 2,
+        "negative": 1,
+        "positive": 1,
+        "pairs": 1,
+        "denialWeight": 0.5392725629689223
+      },
+      {
+        "reading": "L2",
+        "verdict": "Affirmed",
+        "total": 2,
+        "negative": 0,
+        "positive": 2,
+        "pairs": 0,
+        "denialWeight": 0
+      }
+    ]
+  },
+  {
+    "version": 7,
+    "command": {
+      "key": "b427a252-5e7a-4a2e-b584-3f5d59c3e8af",
+      "version": 6,
+      "action": "record",
+      "test": "L3",
+      "answer": "no"
+    },
+    "phase": "Study",
+    "budget": 0,
+    "readings": [
+      {
+        "test": "L1",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "L2",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "L3",
+        "answer": "no",
+        "revision": 1
+      }
+    ],
+    "patches": {
+      "used": [
+        "H1",
+        "N1",
+        "Q1"
+      ],
+      "free": [
+        "D2"
+      ]
+    },
+    "finding": {
+      "verdict": "Conflict",
+      "total": 0,
+      "negative": 0,
+      "positive": 0,
+      "pairs": 0,
+      "denialWeight": null
+    },
+    "transcriptions": 0,
+    "strongest": {
+      "denial": null,
+      "affirmation": null
+    },
+    "policy": "Conflict suspends planning until the evidence is reviewed.",
+    "explanation": {
+      "finding": "Conflict",
+      "active": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "opening": {
+        "negative": 2,
+        "positive": 2,
+        "pairs": 4
+      },
+      "core": {
+        "set": [
+          "L1",
+          "L2",
+          "L3"
+        ],
+        "search": [
+          {
+            "size": 0,
+            "tested": 1,
+            "successful": 0
+          },
+          {
+            "size": 1,
+            "tested": 3,
+            "successful": 0
+          },
+          {
+            "size": 2,
+            "tested": 3,
+            "successful": 0
+          },
+          {
+            "size": 3,
+            "tested": 1,
+            "successful": 1
+          }
+        ]
+      },
+      "withdrawal": {
+        "set": [
+          "L1"
+        ],
+        "search": [
+          {
+            "size": 0,
+            "tested": 1,
+            "successful": 0
+          },
+          {
+            "size": 1,
+            "tested": 3,
+            "successful": 3
+          }
+        ]
+      },
+      "note": "The core shows which readings cannot all be true. The withdrawal shows the fewest readings that would have to be wrong."
+    },
+    "ifBlank": [
+      {
+        "reading": "L1",
+        "verdict": "Denied",
+        "total": 1,
+        "negative": 1,
+        "positive": 0,
+        "pairs": 0,
+        "denialWeight": 1
+      },
+      {
+        "reading": "L2",
+        "verdict": "Affirmed",
+        "total": 1,
+        "negative": 0,
+        "positive": 1,
+        "pairs": 0,
+        "denialWeight": 0
+      },
+      {
+        "reading": "L3",
+        "verdict": "Affirmed",
+        "total": 1,
+        "negative": 0,
+        "positive": 1,
+        "pairs": 0,
+        "denialWeight": 0
+      }
+    ]
+  },
+  {
+    "version": 8,
+    "command": {
+      "key": "9931572c-b38f-4fd7-aa2e-7fc7076ab4f8",
+      "version": 7,
+      "action": "revise",
+      "test": "L3",
+      "answer": "yes",
+      "reason": "Second reading of the archived image."
+    },
+    "phase": "Study",
+    "budget": 0,
+    "readings": [
+      {
+        "test": "L1",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "L2",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "L3",
+        "answer": "yes",
+        "revision": 2
+      }
+    ],
+    "patches": {
+      "used": [
+        "H1",
+        "N1",
+        "Q1"
+      ],
+      "free": [
+        "D2"
+      ]
+    },
+    "finding": {
+      "verdict": "Affirmed",
+      "total": 1,
+      "negative": 0,
+      "positive": 1,
+      "pairs": 0,
+      "denialWeight": 0
+    },
+    "transcriptions": 1,
+    "strongest": {
+      "denial": null,
+      "affirmation": {
+        "key": "A+.Q+.E+.I+.P+.G+/B+.W+.D+.N+.O+.H+",
+        "score": -1.310608718212367,
+        "denied": false,
+        "lines": [
+          "At dawn, the queen did indeed order the gates opened.",
+          "At dusk, the warden did not order the gates opened."
+        ],
+        "rejected": []
+      }
+    },
+    "policy": [
+      {
+        "id": "STOP",
+        "worst": 0,
+        "expected": 0,
+        "cost": 0
+      }
+    ],
+    "explanation": {
+      "finding": "Affirmed",
+      "active": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "opening": {
+        "negative": 2,
+        "positive": 2,
+        "pairs": 4
+      },
+      "minimum": {
+        "set": [
+          "L1"
+        ],
+        "search": [
+          {
+            "size": 0,
+            "tested": 1,
+            "successful": 0
+          },
+          {
+            "size": 1,
+            "tested": 3,
+            "successful": 1
+          }
+        ]
+      },
+      "supporting": "A+.Q+.E+.I+.P+.G+/B+.W+.D+.N+.O+.H+",
+      "eliminated": [
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "by": "L1"
+        },
+        {
+          "key": "A+.Q+.E+.N+.O+.H+/B+.W+.D+.I+.P+.G+",
+          "by": "L1"
+        }
+      ],
+      "note": "Every opposite arrangement allowed by the fixed rules is excluded by a listed reading."
+    },
+    "ifBlank": [
+      {
+        "reading": "L1",
+        "verdict": "Affirmed",
+        "total": 1,
+        "negative": 0,
+        "positive": 1,
+        "pairs": 0,
+        "denialWeight": 0
+      },
+      {
+        "reading": "L2",
+        "verdict": "Affirmed",
+        "total": 1,
+        "negative": 0,
+        "positive": 1,
+        "pairs": 0,
+        "denialWeight": 0
+      },
+      {
+        "reading": "L3",
+        "verdict": "Affirmed",
+        "total": 1,
+        "negative": 0,
+        "positive": 1,
+        "pairs": 0,
+        "denialWeight": 0
+      }
+    ]
+  },
+  {
+    "version": 9,
+    "command": {
+      "key": "46dc7d41-ff6e-4176-b56c-6f488a36041e",
+      "version": 8,
+      "action": "submit"
+    },
+    "phase": "Review",
+    "budget": 0,
+    "readings": [
+      {
+        "test": "L1",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "L2",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "L3",
+        "answer": "yes",
+        "revision": 2
+      }
+    ],
+    "patches": {
+      "used": [
+        "H1",
+        "N1",
+        "Q1"
+      ],
+      "free": [
+        "D2"
+      ]
+    },
+    "finding": {
+      "verdict": "Affirmed",
+      "total": 1,
+      "negative": 0,
+      "positive": 1,
+      "pairs": 0,
+      "denialWeight": 0
+    },
+    "transcriptions": 1,
+    "strongest": {
+      "denial": null,
+      "affirmation": {
+        "key": "A+.Q+.E+.I+.P+.G+/B+.W+.D+.N+.O+.H+",
+        "score": -1.310608718212367,
+        "denied": false,
+        "lines": [
+          "At dawn, the queen did indeed order the gates opened.",
+          "At dusk, the warden did not order the gates opened."
+        ],
+        "rejected": []
+      }
+    },
+    "policy": [
+      {
+        "id": "STOP",
+        "worst": 0,
+        "expected": 0,
+        "cost": 0
+      }
+    ],
+    "explanation": {
+      "finding": "Affirmed",
+      "active": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "opening": {
+        "negative": 2,
+        "positive": 2,
+        "pairs": 4
+      },
+      "minimum": {
+        "set": [
+          "L1"
+        ],
+        "search": [
+          {
+            "size": 0,
+            "tested": 1,
+            "successful": 0
+          },
+          {
+            "size": 1,
+            "tested": 3,
+            "successful": 1
+          }
+        ]
+      },
+      "supporting": "A+.Q+.E+.I+.P+.G+/B+.W+.D+.N+.O+.H+",
+      "eliminated": [
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "by": "L1"
+        },
+        {
+          "key": "A+.Q+.E+.N+.O+.H+/B+.W+.D+.I+.P+.G+",
+          "by": "L1"
+        }
+      ],
+      "note": "Every opposite arrangement allowed by the fixed rules is excluded by a listed reading."
+    },
+    "ifBlank": [
+      {
+        "reading": "L1",
+        "verdict": "Affirmed",
+        "total": 1,
+        "negative": 0,
+        "positive": 1,
+        "pairs": 0,
+        "denialWeight": 0
+      },
+      {
+        "reading": "L2",
+        "verdict": "Affirmed",
+        "total": 1,
+        "negative": 0,
+        "positive": 1,
+        "pairs": 0,
+        "denialWeight": 0
+      },
+      {
+        "reading": "L3",
+        "verdict": "Affirmed",
+        "total": 1,
+        "negative": 0,
+        "positive": 1,
+        "pairs": 0,
+        "denialWeight": 0
+      }
+    ]
+  },
+  {
+    "version": 10,
+    "command": {
+      "key": "5820e021-3ab5-45a3-a81f-7bd76456c006",
+      "version": 9,
+      "action": "publish"
+    },
+    "phase": "Published",
+    "budget": 0,
+    "readings": [
+      {
+        "test": "L1",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "L2",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "L3",
+        "answer": "yes",
+        "revision": 2
+      }
+    ],
+    "patches": {
+      "used": [
+        "H1",
+        "N1",
+        "Q1"
+      ],
+      "free": [
+        "D2"
+      ]
+    },
+    "finding": {
+      "verdict": "Affirmed",
+      "total": 1,
+      "negative": 0,
+      "positive": 1,
+      "pairs": 0,
+      "denialWeight": 0
+    },
+    "transcriptions": 1,
+    "strongest": {
+      "denial": null,
+      "affirmation": {
+        "key": "A+.Q+.E+.I+.P+.G+/B+.W+.D+.N+.O+.H+",
+        "score": -1.310608718212367,
+        "denied": false,
+        "lines": [
+          "At dawn, the queen did indeed order the gates opened.",
+          "At dusk, the warden did not order the gates opened."
+        ],
+        "rejected": []
+      }
+    },
+    "policy": [
+      {
+        "id": "STOP",
+        "worst": 0,
+        "expected": 0,
+        "cost": 0
+      }
+    ],
+    "explanation": {
+      "finding": "Affirmed",
+      "active": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "opening": {
+        "negative": 2,
+        "positive": 2,
+        "pairs": 4
+      },
+      "minimum": {
+        "set": [
+          "L1"
+        ],
+        "search": [
+          {
+            "size": 0,
+            "tested": 1,
+            "successful": 0
+          },
+          {
+            "size": 1,
+            "tested": 3,
+            "successful": 1
+          }
+        ]
+      },
+      "supporting": "A+.Q+.E+.I+.P+.G+/B+.W+.D+.N+.O+.H+",
+      "eliminated": [
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "by": "L1"
+        },
+        {
+          "key": "A+.Q+.E+.N+.O+.H+/B+.W+.D+.I+.P+.G+",
+          "by": "L1"
+        }
+      ],
+      "note": "Every opposite arrangement allowed by the fixed rules is excluded by a listed reading."
+    },
+    "ifBlank": [
+      {
+        "reading": "L1",
+        "verdict": "Affirmed",
+        "total": 1,
+        "negative": 0,
+        "positive": 1,
+        "pairs": 0,
+        "denialWeight": 0
+      },
+      {
+        "reading": "L2",
+        "verdict": "Affirmed",
+        "total": 1,
+        "negative": 0,
+        "positive": 1,
+        "pairs": 0,
+        "denialWeight": 0
+      },
+      {
+        "reading": "L3",
+        "verdict": "Affirmed",
+        "total": 1,
+        "negative": 0,
+        "positive": 1,
+        "pairs": 0,
+        "denialWeight": 0
+      }
+    ]
+  }
+]
