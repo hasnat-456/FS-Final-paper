@@ -1,5 +1,5 @@
 {
- "files": 98,
+ "files": 104,
  "list": [
   {
    "path": ".dockerignore",
@@ -62,6 +62,11 @@
    "sha256": "93e23b7faf20e260eac2069e0a81261adaba7cb792ce5742b0564f4fb0a84f37"
   },
   {
+   "path": "docs/AI-RECORD.md",
+   "bytes": 1587,
+   "sha256": "5f5cb4a8575c3b548088373cd9ea9c7bdaca26892f9b3155ad7e8203c6be2713"
+  },
+  {
    "path": "docs/ARCHITECTURE.md",
    "bytes": 3628,
    "sha256": "33a5b96316eeb1b3d9b08cc0325d44fb9222dff430160993141935f3df50a248"
@@ -75,6 +80,26 @@
    "path": "docs/OPERATIONS.md",
    "bytes": 3598,
    "sha256": "3f5210f85874bd5af83de68d1a7aae9e1f653330077cd4cd1420160e51c3914d"
+  },
+  {
+   "path": "docs/REPORT.pdf",
+   "bytes": 576705,
+   "sha256": "ad70e52859d46bc72e13287322607a1b102f15de0c34ef3c04259b2b227576af"
+  },
+  {
+   "path": "docs/REQUIREMENTS.md",
+   "bytes": 2032,
+   "sha256": "5f4f8f6399fe1669335fb813221a7506b0ecde4bf43e44bb10dee1f0264f4f8c"
+  },
+  {
+   "path": "docs/WORK-RECORD.md",
+   "bytes": 1269,
+   "sha256": "2702570a75ca9c6fb35c38c53f5c5ddcbc40607dc71d0ac98747654f60136228"
+  },
+  {
+   "path": "docs/report.html",
+   "bytes": 11767,
+   "sha256": "5d0fad38b62a33371ed38c16c1f0debf62634db194737dfae07a85a357f5499d"
   },
   {
    "path": "ops/Palimpsest.postman_collection.json",
@@ -345,6 +370,11 @@
    "path": "scripts/replay.cjs",
    "bytes": 1747,
    "sha256": "ca9b19b4e8b31011f75f199785fecb061d76d0feb167b411c6412192723cd464"
+  },
+  {
+   "path": "scripts/report.cjs",
+   "bytes": 3892,
+   "sha256": "1757a5a638deb58fa916217e6e6ce8aa279cd2f190d6c235f3cb981528ae8eb0"
   },
   {
    "path": "scripts/setup.cjs",
