@@ -10,6 +10,7 @@ COPY --from=build /opt/palimpsest/node_modules node_modules
 COPY --from=build /opt/palimpsest/dist dist
 COPY --from=build /opt/palimpsest/public public
 COPY data data
+COPY scripts scripts
 ENV HOST=0.0.0.0
 USER node
 EXPOSE 3000

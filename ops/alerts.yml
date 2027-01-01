@@ -1,0 +1,23 @@
+groups:
+  - name: archive
+    rules:
+      - alert: ReplicaLost
+        expr: count(up{job="palimpsest"} == 1) < 2 or absent(up{job="palimpsest"} == 1)
+        for: 15s
+        labels: {severity: warning}
+        annotations:
+          summary: "Redundancy is lost. Fewer than two API replicas answer."
+          evidence: "Reachability panel, docker compose ps, logs of the missing replica"
+          response: "docker compose start <replica>. See docs/OPERATIONS.md"
+          recovery: "Both targets up for one evaluation"
+      - alert: ReadersDegraded
+        expr: |
+          histogram_quantile(0.95, sum by (le) (rate(palimpsest_http_seconds_bucket[1m]))) > 0.5
+          or sum(rate(palimpsest_http_seconds_count{status=~"5.."}[1m])) / sum(rate(palimpsest_http_seconds_count[1m])) > 0.01
+        for: 30s
+        labels: {severity: critical}
+        annotations:
+          summary: "p95 latency is above 500 ms or more than 1% of responses are 5xx"
+          evidence: "Latency and failure panels, then failure events by request id"
+          response: "Check database health and lock waits, then Redis"
+          recovery: "Both conditions false for one minute"
