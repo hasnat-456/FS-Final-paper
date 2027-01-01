@@ -2,6 +2,29 @@
 
 The examination paper defines the rules of the Royal Archive. All manuscripts, historical claims, readings and training examples are fictional. Preserve a baseline in your private repository.
 
+## Where to find things
+
+| Need | File |
+|---|---|
+| What was built, results and limits | docs/REPORT.pdf |
+| Architecture, API, environment variables | docs/ARCHITECTURE.md |
+| Deployment, alerts, backup, rollback | docs/OPERATIONS.md |
+| Engineering decisions | docs/DECISIONS.md |
+| Requirement checklist and known gaps | docs/REQUIREMENTS.md |
+| AI assistance | docs/AI-RECORD.md |
+| Individual work record | docs/WORK-RECORD.md |
+| Recorded results | results/ |
+
+## Commands added to the baseline
+
+    npm run policy                                        compare the planner with the independent tree
+    node scripts/independent.cjs package results/hearing.package.json   verify a finding without the application
+    node scripts/dossier.cjs exports/hearing.json         counts, policy and patches at every version
+    npm run e2e                                           browser journeys, needs Chrome or Edge
+    npm run migrate                                       PostgreSQL migrations, needs DATABASE_URL
+
+`COLLECTION` may name any validated JSON file in data, so a new folio supplied by the panel can be copied to data/panel.json and started with `COLLECTION=panel` and a new `DB_FILE`.
+
 ## First launch
 
 Use Node.js 22.12 or later in the 22 series, or Node.js 24, with npm. In the directory containing package.json run
@@ -64,7 +87,7 @@ Use Docker with Compose v2. In a fresh working copy run these commands.
     docker compose up --no-build -d --wait
     docker compose ps
 
-Setup generates an untracked .env file once. Use its role passwords for the network profile. The NGINX address is http://127.0.0.1:8080/. The two services use PostgreSQL and Redis. Open Grafana at http://127.0.0.1:3100/ using admin and GRAFANA_PASSWORD. Open the Palimpsest dashboard. Prometheus runs at http://127.0.0.1:9090/. PostgreSQL runs ops/schema.sql when its named volume is first created. Stop the stack with docker compose down to retain the database.
+Setup generates an untracked .env file once. Use its role passwords for the network profile. The NGINX address is http://127.0.0.1:8080/. The two services use PostgreSQL and Redis. Open Grafana at http://127.0.0.1:3100/ using admin and GRAFANA_PASSWORD. Open the Palimpsest dashboard. Prometheus runs at http://127.0.0.1:9090/. A one-shot migrate service prepares PostgreSQL before the replicas start. ops/schema.sql is kept as the inherited baseline. If a port is taken, set EDGE_PORT, PROMETHEUS_PORT or GRAFANA_PORT in .env. Stop the stack with docker compose down to retain the database.
 
 Set BASE_URL to http://127.0.0.1:8080 using export BASE_URL=http://127.0.0.1:8080 in bash or $env:BASE_URL="http://127.0.0.1:8080" in PowerShell. Run network clients as follows.
 

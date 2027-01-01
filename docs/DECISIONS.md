@@ -1,0 +1,53 @@
+# Engineering decisions
+
+## 1. Cache immutable versions, not the live folio
+- Constraint: the latest view must reflect the acknowledged version on either replica.
+- Options: delete a `folio:<id>` key after commit (inherited), or key by version.
+- Chosen: key by version, after one indexed read of the version number.
+- Reason: a slow reader could put an old view back after the delete. The inherited code also cached `?at=` views under the live key.
+- Reconsider if: the version lookup dominates database load.
+
+## 2. Advisory lock plus row lock
+- Constraint: an unopened folio has no row to lock.
+- Options: serializable isolation with retries, insert-first, or an advisory lock.
+- Chosen: a transaction advisory lock on the folio name with a 3 second limit.
+- Evidence: ten simultaneous first commands on two replicas gave one success and nine conflicts.
+- Reconsider if: hash collisions or hot folios show up as lock waits.
+
+## 3. A disputed box is a property of the arrangement (archival assumption)
+- Constraint: one box may have been misfiled, but the paper does not say which.
+- Options: fix one suspect box for the whole collection, or judge it per arrangement.
+- Chosen: per arrangement, as the paper's counting rule requires. An arrangement counts once.
+- Consequence: two surviving arrangements may blame different boxes. The interface names the box for each.
+- Reconsider if: catalogue research identifies the misfiled box.
+
+## 4. Every child state follows the same lexicographic rule
+- Constraint: worst pairs first, then expected pairs, then expected cost.
+- Options: optimise the root triple over all whole trees, or solve each child by the same rule.
+- Chosen: the recursive rule, because the paper says so. A whole-tree search could accept a worse child worst case where it does not affect the root.
+- Evidence: 24 of 24 cases agree with an independent unmemoised tree within 1e-9.
+
+## 5. Bind a folio to its collection and model
+- Constraint: later readers must reproduce what was known, even after retraining.
+- Options: use whatever files the server has, or store content revisions.
+- Chosen: a SHA-256 content revision in the state and journal, with both bodies in an append-only table.
+- Evidence: a test restarts the service on another collection and the folio keeps its own.
+
+## 6. Logistic regression over a tree
+- Evidence: development Brier 0.1850 for logistic, 0.1959 for the best tree, 0.2451 for the constant. The choice was fixed before the final batches were read.
+- Reconsider if: new archives show calibration bands drifting.
+
+## Defects corrected in the inherited code
+
+| Defect | Effect | Check |
+|---|---|---|
+| Seam gap divided by 25 in training but 20 in the API | served probabilities differed from evaluated ones | API and evaluation agree on 60 seams |
+| `?` could join an exterior marker, and margins joined each other | illegal seams accepted | edge rule test |
+| `before` ignored the shared row | wrong claims | before test |
+| A blank did not consume patches | a spent patch could be used again | blank test |
+| Policy memo used the set size as its key | different sets shared a value | independent policy test |
+| Policy averaged branches equally, ignored 0.20 and cost, had no STOP and stopped at depth 3 | wrong recommendation | independent policy test |
+| A repeated key returned the current state, and compared only the action | wrong replay, silent mismatch | idempotency tests |
+| A blank could be revised, and a correction could repeat the answer | evidence from nothing | correction test |
+| Training fitted on 1 to 90 with no development step | no honest model choice | training record |
+| Prometheus used `folio_name`, not `job_name` | invalid configuration | stack started |
