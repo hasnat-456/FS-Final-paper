@@ -93,8 +93,8 @@
   },
   {
    "path": "docs/REPORT.pdf",
-   "bytes": 579115,
-   "sha256": "c8f538b660ea687f6cd7317e0e30e5161b469af435ac6bc0da4132bba2b4eb9b"
+   "bytes": 576984,
+   "sha256": "a97d7d66d966c4d9011c405ffe557c6dc98d6ceca8cfb918c3720af5de2b3cd2"
   },
   {
    "path": "docs/REQUIREMENTS.md",
@@ -108,8 +108,8 @@
   },
   {
    "path": "docs/report.html",
-   "bytes": 12473,
-   "sha256": "9be19a82d3789356a657df728b9cf644697b0cb70f0970001671549502d1ed18"
+   "bytes": 11775,
+   "sha256": "8d854d7d8d6283b265a0fd5bffdc448b2dcab75c2ca4c26c129930e8a37e2351"
   },
   {
    "path": "ops/Palimpsest.postman_collection.json",
