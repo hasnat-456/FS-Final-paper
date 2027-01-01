@@ -21,6 +21,7 @@ The examination paper defines the rules of the Royal Archive. All manuscripts, h
     node scripts/independent.cjs package results/hearing.package.json   verify a finding without the application
     node scripts/dossier.cjs exports/hearing.json         counts, policy and patches at every version
     npm run e2e                                           browser journeys, needs Chrome or Edge
+    npm run submission                                    rebuild 241814.zip after editing docs/WORK-RECORD.md
     npm run migrate                                       PostgreSQL migrations, needs DATABASE_URL
 
 `COLLECTION` may name any validated JSON file in data, so a new folio supplied by the panel can be copied to data/panel.json and started with `COLLECTION=panel` and a new `DB_FILE`.

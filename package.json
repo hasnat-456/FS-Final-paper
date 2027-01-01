@@ -15,6 +15,7 @@
     "policy": "node scripts/compare-policy.cjs",
     "migrate": "node dist/migrate.js",
     "e2e": "node --test tests/browser/*.test.cjs",
+    "submission": "node scripts/submission.cjs",
     "check": "prettier --check src web scripts tests && tsc --noEmit"
   },
   "dependencies": {

@@ -25,6 +25,5 @@
 | ReadersDegraded alert | Written, never triggered. ReplicaLost was triggered |
 | Agile board, reviewed pull request | Open |
 | Independent usability observation | Open |
-| Ash Copy on PostgreSQL | The appeal ran on the local database file, not on the Compose stack |
 
 Dependency audit: three moderate advisories in `minimatch`, reached through TypeORM's file globs. The fix is a breaking TypeORM upgrade. This application passes classes, not globs, so no user input reaches it. Accepted for now.
