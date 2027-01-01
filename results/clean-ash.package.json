@@ -1,0 +1,942 @@
+{
+  "format": "palimpsest-evidence-1",
+  "folio": "clean-ash",
+  "version": 10,
+  "release": "v1.0.0",
+  "revisions": {
+    "collection": "e51eebc53d7d",
+    "model": "bd50ddc9f068"
+  },
+  "collection": {
+    "name": "The Ash Copy",
+    "length": 6,
+    "budget": 3,
+    "allowance": 0,
+    "fragments": [
+      {
+        "id": "A",
+        "words": "At dawn,",
+        "slots": [
+          0
+        ],
+        "marks": "^a",
+        "ink": 12,
+        "fibres": 21,
+        "level": 2,
+        "turn": false
+      },
+      {
+        "id": "B",
+        "words": "At dusk,",
+        "slots": [
+          0
+        ],
+        "marks": "^b",
+        "ink": 71,
+        "fibres": 79,
+        "level": 17,
+        "turn": false
+      },
+      {
+        "id": "Q",
+        "words": "the queen",
+        "slots": [
+          1
+        ],
+        "marks": "?x",
+        "ink": 20,
+        "fibres": 28,
+        "level": 3,
+        "turn": false
+      },
+      {
+        "id": "W",
+        "words": "the warden",
+        "slots": [
+          1
+        ],
+        "marks": "?x",
+        "ink": 74,
+        "fibres": 56,
+        "level": 16,
+        "turn": false
+      },
+      {
+        "id": "D",
+        "words": "did",
+        "slots": [
+          2
+        ],
+        "marks": "x?",
+        "ink": 36,
+        "fibres": 18,
+        "level": 9,
+        "turn": false
+      },
+      {
+        "id": "E",
+        "words": "did",
+        "slots": [
+          2
+        ],
+        "marks": "x?",
+        "ink": 57,
+        "fibres": 41,
+        "level": 12,
+        "turn": false
+      },
+      {
+        "id": "N",
+        "words": "not",
+        "slots": [
+          3
+        ],
+        "marks": "?z",
+        "ink": 52,
+        "fibres": 63,
+        "level": 14,
+        "turn": false
+      },
+      {
+        "id": "I",
+        "words": "indeed",
+        "slots": [
+          3
+        ],
+        "marks": "?z",
+        "ink": 31,
+        "fibres": 27,
+        "level": 10,
+        "turn": false
+      },
+      {
+        "id": "O",
+        "words": "order",
+        "slots": [
+          4
+        ],
+        "marks": "z?",
+        "ink": 44,
+        "fibres": 37,
+        "level": 11,
+        "turn": false
+      },
+      {
+        "id": "P",
+        "words": "order",
+        "slots": [
+          4
+        ],
+        "marks": "z?",
+        "ink": 64,
+        "fibres": 71,
+        "level": 20,
+        "turn": false
+      },
+      {
+        "id": "G",
+        "words": "the gates opened.",
+        "slots": [
+          5
+        ],
+        "marks": "r$",
+        "ink": 63,
+        "fibres": 59,
+        "level": 16,
+        "turn": false
+      },
+      {
+        "id": "H",
+        "words": "the gates opened.",
+        "slots": [
+          5
+        ],
+        "marks": "s$",
+        "ink": 17,
+        "fibres": 26,
+        "level": 6,
+        "turn": false
+      }
+    ],
+    "cards": [
+      {
+        "box": "Salt",
+        "yes": true,
+        "kind": "upper",
+        "a": "Q",
+        "b": ""
+      },
+      {
+        "box": "Salt",
+        "yes": true,
+        "kind": "same",
+        "a": "G",
+        "b": "P"
+      },
+      {
+        "box": "Salt",
+        "yes": false,
+        "kind": "upper",
+        "a": "D",
+        "b": ""
+      }
+    ],
+    "tests": [
+      {
+        "id": "L1",
+        "cost": 1,
+        "patches": [
+          "N1"
+        ],
+        "kind": "upper",
+        "a": "I",
+        "b": ""
+      },
+      {
+        "id": "L2",
+        "cost": 1,
+        "patches": [
+          "H1"
+        ],
+        "kind": "same",
+        "a": "N",
+        "b": "H"
+      },
+      {
+        "id": "L3",
+        "cost": 1,
+        "patches": [
+          "Q1"
+        ],
+        "kind": "same",
+        "a": "Q",
+        "b": "G"
+      },
+      {
+        "id": "L4",
+        "cost": 1,
+        "patches": [
+          "D2"
+        ],
+        "kind": "turned",
+        "a": "D",
+        "b": ""
+      }
+    ]
+  },
+  "model": {
+    "version": "logit-2",
+    "kind": "logit",
+    "w": [
+      -2.8057097693674655,
+      3.8214639979003904,
+      3.3630165001778787,
+      -2.3077078609234727
+    ],
+    "constant": 0.4351851851851852,
+    "tree": {
+      "feature": 0,
+      "at": 0.46499999999999997,
+      "low": {
+        "feature": 1,
+        "at": 0.565,
+        "low": {
+          "feature": 1,
+          "at": 0.355,
+          "low": {
+            "feature": 2,
+            "at": 0.30000000000000004,
+            "low": {
+              "p": 0.14130434782608695,
+              "n": 90
+            },
+            "high": {
+              "p": 0.059880239520958084,
+              "n": 165
+            }
+          },
+          "high": {
+            "feature": 0,
+            "at": 0.215,
+            "low": {
+              "p": 0.11363636363636363,
+              "n": 86
+            },
+            "high": {
+              "p": 0.30434782608695654,
+              "n": 90
+            }
+          }
+        },
+        "high": {
+          "feature": 2,
+          "at": 0.62,
+          "low": {
+            "feature": 0,
+            "at": 0.265,
+            "low": {
+              "p": 0.41964285714285715,
+              "n": 110
+            },
+            "high": {
+              "p": 0.7073170731707317,
+              "n": 80
+            }
+          },
+          "high": {
+            "feature": 2,
+            "at": 0.8200000000000001,
+            "low": {
+              "p": 0.2807017543859649,
+              "n": 55
+            },
+            "high": {
+              "p": 0.13114754098360656,
+              "n": 59
+            }
+          }
+        }
+      },
+      "high": {
+        "feature": 1,
+        "at": 0.435,
+        "low": {
+          "feature": 2,
+          "at": 0.5,
+          "low": {
+            "feature": 0,
+            "at": 0.705,
+            "low": {
+              "p": 0.36904761904761907,
+              "n": 82
+            },
+            "high": {
+              "p": 0.7,
+              "n": 98
+            }
+          },
+          "high": {
+            "feature": 0,
+            "at": 0.705,
+            "low": {
+              "p": 0.1111111111111111,
+              "n": 88
+            },
+            "high": {
+              "p": 0.34545454545454546,
+              "n": 108
+            }
+          }
+        },
+        "high": {
+          "feature": 2,
+          "at": 0.5,
+          "low": {
+            "feature": 0,
+            "at": 0.685,
+            "low": {
+              "p": 0.7256637168141593,
+              "n": 111
+            },
+            "high": {
+              "p": 0.9310344827586207,
+              "n": 143
+            }
+          },
+          "high": {
+            "feature": 1,
+            "at": 0.705,
+            "low": {
+              "p": 0.518796992481203,
+              "n": 131
+            },
+            "high": {
+              "p": 0.7619047619047619,
+              "n": 124
+            }
+          }
+        }
+      }
+    },
+    "scale": [
+      100,
+      100,
+      25
+    ],
+    "features": [
+      "ink",
+      "fibres",
+      "gap"
+    ],
+    "transformations": [
+      "ink = (100 - |ink a - ink b|) / 100",
+      "fibres = (100 - |fibres a - fibres b|) / 100",
+      "gap = |level a - level b| / 25"
+    ],
+    "seed": null,
+    "training": {
+      "command": "npm run train",
+      "data": "data/archive.json",
+      "sha256": "0e30fd835e05912408709ce26e28b83dd0ac343841ff8374bd014b49d7d3740d",
+      "fit": {
+        "batches": [
+          1,
+          75
+        ],
+        "rows": 1350
+      },
+      "development": {
+        "batches": [
+          76,
+          90
+        ],
+        "rows": 270
+      },
+      "refit": {
+        "batches": [
+          1,
+          90
+        ],
+        "rows": 1620
+      },
+      "reserved": {
+        "batches": [
+          91,
+          120
+        ],
+        "rows": 540
+      },
+      "fittedOnFit": {
+        "constant": 0.4362962962962963,
+        "w": [
+          -2.9251170792324093,
+          4.032164448224589,
+          3.375843913707281,
+          -2.2762175741458424
+        ]
+      },
+      "developmentBrier": {
+        "constant": 0.24509245541838098,
+        "logit": 0.185005863068821,
+        "tree": 0.19592068030136284
+      },
+      "treeDepths": [
+        {
+          "d": 2,
+          "brier": 0.2175835800970558
+        },
+        {
+          "d": 3,
+          "brier": 0.20394130194048285
+        },
+        {
+          "d": 4,
+          "brier": 0.19592068030136284
+        }
+      ]
+    }
+  },
+  "state": {
+    "phase": "Published",
+    "version": 10,
+    "pending": "",
+    "budget": 0,
+    "readings": [
+      {
+        "test": "L1",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "L2",
+        "answer": "yes",
+        "revision": 1
+      },
+      {
+        "test": "L3",
+        "answer": "yes",
+        "revision": 2
+      }
+    ],
+    "collection": "e51eebc53d7d",
+    "model": "bd50ddc9f068",
+    "available": [],
+    "patches": {
+      "used": [
+        "H1",
+        "N1",
+        "Q1"
+      ],
+      "free": [
+        "D2"
+      ]
+    },
+    "finding": {
+      "verdict": "Affirmed",
+      "negative": 0,
+      "positive": 1,
+      "pairs": 0,
+      "total": 1,
+      "transcriptions": 1,
+      "confidence": 0,
+      "candidates": [
+        {
+          "key": "A+.Q+.E+.I+.P+.G+/B+.W+.D+.N+.O+.H+",
+          "score": -1.310608718212367,
+          "denied": false,
+          "lines": [
+            "At dawn, the queen did indeed order the gates opened.",
+            "At dusk, the warden did not order the gates opened."
+          ],
+          "rejected": [],
+          "weight": 1
+        }
+      ],
+      "strongest": {
+        "denial": null,
+        "affirmation": {
+          "key": "A+.Q+.E+.I+.P+.G+/B+.W+.D+.N+.O+.H+",
+          "score": -1.310608718212367,
+          "denied": false,
+          "lines": [
+            "At dawn, the queen did indeed order the gates opened.",
+            "At dusk, the warden did not order the gates opened."
+          ],
+          "rejected": []
+        }
+      },
+      "comparison": null,
+      "constant": {
+        "probability": 0.4351851851851852,
+        "confidence": 0,
+        "candidates": [
+          {
+            "key": "A+.Q+.E+.I+.P+.G+/B+.W+.D+.N+.O+.H+",
+            "score": -8.319836254141613,
+            "denied": false
+          }
+        ]
+      },
+      "revisions": {
+        "collection": "e51eebc53d7d",
+        "model": "bd50ddc9f068"
+      }
+    },
+    "label": "Every surviving arrangement of the depositions says the queen did order the gates opened. Decisive evidence: L1 (I belongs to Dawn: yes). This describes what the documents say. It is not a verdict on the queen's conduct."
+  },
+  "explanation": {
+    "finding": "Affirmed",
+    "active": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "opening": {
+      "negative": 2,
+      "positive": 2,
+      "pairs": 4
+    },
+    "minimum": {
+      "set": [
+        "L1"
+      ],
+      "search": [
+        {
+          "size": 0,
+          "tested": 1,
+          "successful": 0
+        },
+        {
+          "size": 1,
+          "tested": 3,
+          "successful": 1
+        }
+      ]
+    },
+    "supporting": "A+.Q+.E+.I+.P+.G+/B+.W+.D+.N+.O+.H+",
+    "eliminated": [
+      {
+        "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+        "by": "L1"
+      },
+      {
+        "key": "A+.Q+.E+.N+.O+.H+/B+.W+.D+.I+.P+.G+",
+        "by": "L1"
+      }
+    ],
+    "note": "Every opposite arrangement allowed by the fixed rules is excluded by a listed reading."
+  },
+  "label": "Every surviving arrangement of the depositions says the queen did order the gates opened. Decisive evidence: L1 (I belongs to Dawn: yes). This describes what the documents say. It is not a verdict on the queen's conduct.",
+  "journal": [
+    {
+      "seq": 1,
+      "folio": "clean-ash",
+      "version": 1,
+      "actor": "curator",
+      "key": "113648c8-755c-4d11-b7ea-e1484e007db5",
+      "command": {
+        "key": "113648c8-755c-4d11-b7ea-e1484e007db5",
+        "version": 0,
+        "action": "open"
+      },
+      "snapshot": {
+        "phase": "Study",
+        "version": 1,
+        "pending": "",
+        "budget": 3,
+        "readings": [],
+        "collection": "e51eebc53d7d",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:55:02.853Z",
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068",
+      "request": "2569893e-67d8-4bbd-9f0b-14c9e8b51a42",
+      "node": "Gamma45"
+    },
+    {
+      "seq": 2,
+      "folio": "clean-ash",
+      "version": 2,
+      "actor": "curator",
+      "key": "74f6e7d5-d9ca-42a2-9642-79f9cb36f778",
+      "command": {
+        "key": "74f6e7d5-d9ca-42a2-9642-79f9cb36f778",
+        "version": 1,
+        "action": "authorise",
+        "test": "L1"
+      },
+      "snapshot": {
+        "phase": "Pending",
+        "version": 2,
+        "pending": "L1",
+        "budget": 2,
+        "readings": [],
+        "collection": "e51eebc53d7d",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:55:02.862Z",
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068",
+      "request": "62bed478-a6fc-4597-80f1-d0696dc123d0",
+      "node": "Gamma45"
+    },
+    {
+      "seq": 3,
+      "folio": "clean-ash",
+      "version": 3,
+      "actor": "examiner",
+      "key": "fe38b346-42e1-478a-ab39-ee02c421eda2",
+      "command": {
+        "key": "fe38b346-42e1-478a-ab39-ee02c421eda2",
+        "version": 2,
+        "action": "record",
+        "test": "L1",
+        "answer": "yes"
+      },
+      "snapshot": {
+        "phase": "Study",
+        "version": 3,
+        "pending": "",
+        "budget": 2,
+        "readings": [
+          {
+            "test": "L1",
+            "answer": "yes",
+            "revision": 1
+          }
+        ],
+        "collection": "e51eebc53d7d",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:55:02.870Z",
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068",
+      "request": "1f34b268-d419-4b01-999f-4a070ce94fbb",
+      "node": "Gamma45"
+    },
+    {
+      "seq": 4,
+      "folio": "clean-ash",
+      "version": 4,
+      "actor": "curator",
+      "key": "29669ca7-4848-477e-8ebf-5812e1d5dd5f",
+      "command": {
+        "key": "29669ca7-4848-477e-8ebf-5812e1d5dd5f",
+        "version": 3,
+        "action": "authorise",
+        "test": "L2"
+      },
+      "snapshot": {
+        "phase": "Pending",
+        "version": 4,
+        "pending": "L2",
+        "budget": 1,
+        "readings": [
+          {
+            "test": "L1",
+            "answer": "yes",
+            "revision": 1
+          }
+        ],
+        "collection": "e51eebc53d7d",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:55:02.876Z",
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068",
+      "request": "4572e471-ce9d-4798-8d73-03324b682445",
+      "node": "Gamma45"
+    },
+    {
+      "seq": 5,
+      "folio": "clean-ash",
+      "version": 5,
+      "actor": "examiner",
+      "key": "55c290b4-e2c7-48d2-92b9-214241937967",
+      "command": {
+        "key": "55c290b4-e2c7-48d2-92b9-214241937967",
+        "version": 4,
+        "action": "record",
+        "test": "L2",
+        "answer": "yes"
+      },
+      "snapshot": {
+        "phase": "Study",
+        "version": 5,
+        "pending": "",
+        "budget": 1,
+        "readings": [
+          {
+            "test": "L1",
+            "answer": "yes",
+            "revision": 1
+          },
+          {
+            "test": "L2",
+            "answer": "yes",
+            "revision": 1
+          }
+        ],
+        "collection": "e51eebc53d7d",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:55:02.883Z",
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068",
+      "request": "f44ac488-8d30-4fca-817d-b778c95912fa",
+      "node": "Gamma45"
+    },
+    {
+      "seq": 6,
+      "folio": "clean-ash",
+      "version": 6,
+      "actor": "curator",
+      "key": "1a7eebb4-010b-4d80-873f-9e72894165e3",
+      "command": {
+        "key": "1a7eebb4-010b-4d80-873f-9e72894165e3",
+        "version": 5,
+        "action": "authorise",
+        "test": "L3"
+      },
+      "snapshot": {
+        "phase": "Pending",
+        "version": 6,
+        "pending": "L3",
+        "budget": 0,
+        "readings": [
+          {
+            "test": "L1",
+            "answer": "yes",
+            "revision": 1
+          },
+          {
+            "test": "L2",
+            "answer": "yes",
+            "revision": 1
+          }
+        ],
+        "collection": "e51eebc53d7d",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:55:02.890Z",
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068",
+      "request": "8731b679-2632-42df-8c5a-70ed35acfe7e",
+      "node": "Gamma45"
+    },
+    {
+      "seq": 7,
+      "folio": "clean-ash",
+      "version": 7,
+      "actor": "examiner",
+      "key": "f84b5e6b-863c-4ef2-8cfa-9199685cac9d",
+      "command": {
+        "key": "f84b5e6b-863c-4ef2-8cfa-9199685cac9d",
+        "version": 6,
+        "action": "record",
+        "test": "L3",
+        "answer": "no"
+      },
+      "snapshot": {
+        "phase": "Study",
+        "version": 7,
+        "pending": "",
+        "budget": 0,
+        "readings": [
+          {
+            "test": "L1",
+            "answer": "yes",
+            "revision": 1
+          },
+          {
+            "test": "L2",
+            "answer": "yes",
+            "revision": 1
+          },
+          {
+            "test": "L3",
+            "answer": "no",
+            "revision": 1
+          }
+        ],
+        "collection": "e51eebc53d7d",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:55:02.896Z",
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068",
+      "request": "cf4f8e44-e1a9-49a0-9afb-6ebc2de803ec",
+      "node": "Gamma45"
+    },
+    {
+      "seq": 8,
+      "folio": "clean-ash",
+      "version": 8,
+      "actor": "examiner",
+      "key": "d07e5d26-0448-47de-8f05-0602ed973a16",
+      "command": {
+        "key": "d07e5d26-0448-47de-8f05-0602ed973a16",
+        "version": 7,
+        "action": "revise",
+        "test": "L3",
+        "answer": "yes",
+        "reason": "Second reading of the archived image."
+      },
+      "snapshot": {
+        "phase": "Study",
+        "version": 8,
+        "pending": "",
+        "budget": 0,
+        "readings": [
+          {
+            "test": "L1",
+            "answer": "yes",
+            "revision": 1
+          },
+          {
+            "test": "L2",
+            "answer": "yes",
+            "revision": 1
+          },
+          {
+            "test": "L3",
+            "answer": "yes",
+            "revision": 2
+          }
+        ],
+        "collection": "e51eebc53d7d",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:55:02.905Z",
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068",
+      "request": "f3b67c48-ff1e-4a57-9256-b08245943e66",
+      "node": "Gamma45"
+    },
+    {
+      "seq": 9,
+      "folio": "clean-ash",
+      "version": 9,
+      "actor": "curator",
+      "key": "365dc85a-c53c-48d7-88b8-6836f07336f7",
+      "command": {
+        "key": "365dc85a-c53c-48d7-88b8-6836f07336f7",
+        "version": 8,
+        "action": "submit"
+      },
+      "snapshot": {
+        "phase": "Review",
+        "version": 9,
+        "pending": "",
+        "budget": 0,
+        "readings": [
+          {
+            "test": "L1",
+            "answer": "yes",
+            "revision": 1
+          },
+          {
+            "test": "L2",
+            "answer": "yes",
+            "revision": 1
+          },
+          {
+            "test": "L3",
+            "answer": "yes",
+            "revision": 2
+          }
+        ],
+        "collection": "e51eebc53d7d",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:55:02.911Z",
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068",
+      "request": "cdc134db-6eb7-483c-b3d8-2a4c38e703b1",
+      "node": "Gamma45"
+    },
+    {
+      "seq": 10,
+      "folio": "clean-ash",
+      "version": 10,
+      "actor": "historian",
+      "key": "41a44b97-906a-4fa9-81b9-0a33cff9aba4",
+      "command": {
+        "key": "41a44b97-906a-4fa9-81b9-0a33cff9aba4",
+        "version": 9,
+        "action": "publish"
+      },
+      "snapshot": {
+        "phase": "Published",
+        "version": 10,
+        "pending": "",
+        "budget": 0,
+        "readings": [
+          {
+            "test": "L1",
+            "answer": "yes",
+            "revision": 1
+          },
+          {
+            "test": "L2",
+            "answer": "yes",
+            "revision": 1
+          },
+          {
+            "test": "L3",
+            "answer": "yes",
+            "revision": 2
+          }
+        ],
+        "collection": "e51eebc53d7d",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:55:02.917Z",
+      "collection": "e51eebc53d7d",
+      "model": "bd50ddc9f068",
+      "request": "2323f49b-09f6-4c55-8268-939315318aa2",
+      "node": "Gamma45"
+    }
+  ]
+}

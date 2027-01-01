@@ -1,0 +1,42 @@
+{
+  "dashboardInterval": {
+    "from": "2027-01-01T06:54:22.177Z",
+    "to": "2027-01-01T06:55:44.554Z",
+    "screenshot": "results/screens/grafana-interval.png",
+    "selected": "by the from and to values in the dashboard address"
+  },
+  "traffic": "30 folio openings",
+  "request": "bb3ed37fb5e89ff323e0128073eb27e1",
+  "answeredAt": "2027-01-01T06:55:30.541Z",
+  "logs": [
+    {
+      "event": "decision",
+      "request": "bb3ed37fb5e89ff323e0128073eb27e1",
+      "node": "east",
+      "folio": "graph-mycn1vep-29",
+      "version": 1,
+      "action": "open",
+      "actor": "curator",
+      "key": "o"
+    },
+    {
+      "request": "bb3ed37fb5e89ff323e0128073eb27e1",
+      "node": "east",
+      "method": "POST",
+      "path": "/api/folio/graph-mycn1vep-29",
+      "status": 201,
+      "seconds": 0.010093436
+    },
+    {
+      "time": "2027-01-01T06:55:30+00:00",
+      "request": "bb3ed37fb5e89ff323e0128073eb27e1",
+      "method": "POST",
+      "path": "/api/folio/graph-mycn1vep-29",
+      "status": 201,
+      "upstream": "172.19.0.2:3000",
+      "tries": "201",
+      "seconds": 0.011
+    }
+  ],
+  "journal": "graph-mycn1vep-29|1|curator|east|bb3ed37fb5e89ff323e0128073eb27e1|2027-01-01T06:55:30.272Z"
+}

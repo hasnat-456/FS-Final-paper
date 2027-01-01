@@ -56,3 +56,15 @@ To roll back by hand: `IMAGE=<previous> RELEASE=<previous> docker compose -p pal
 Recorded in results/query-plan.txt: the lookup fell from a parallel sequential scan at 16.1 ms (12,582 buffers) to an index scan at 0.3 ms (14 buffers). Inserting 10,000 rows rose from 312 ms to 359 ms.
 
 A recorded example is in results/browser-trace.json: one browser request, both log lines, its journal row and the decision counter around that moment.
+
+## Cache effect on the database
+
+500 live reads of one small folio (results/cache-database-load.json). With Redis each read cost 1.18 transactions and 3.22 block accesses. With Redis stopped it cost 2.03 and 6. So the cache roughly halves database work here, but never to zero, because every read still asks for the live version.
+
+## One graph interval matched to a request
+
+results/graph-interval.json and results/screens/grafana-interval.png cover 30 folio openings. The last request in that interval is followed to its log lines and its journal row. The interval was set through the dashboard address.
+
+## Changed configuration from a clean folder
+
+The v1.0.0 ZIP was unpacked in an empty folder, built, and started with `COLLECTION=ash` and `RELEASE=v1.0.0`. The appeal published at version 10 and replay agreed with all 10 decisions. results/clean-ash.package.json names the release and both data revisions.

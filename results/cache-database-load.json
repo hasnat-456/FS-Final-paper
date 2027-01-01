@@ -1,0 +1,13 @@
+{
+  "method": "500 live reads of one folio; pg_stat_database before and after, minus idle activity over an equal wait. Values are per read.",
+  "redisOn": {
+    "transactions": 1.18,
+    "rows": 3.95,
+    "blocks": 3.22
+  },
+  "redisOff": {
+    "transactions": 2.03,
+    "rows": 4,
+    "blocks": 6
+  }
+}

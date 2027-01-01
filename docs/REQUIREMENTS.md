@@ -11,7 +11,7 @@
 | Reconstruction and proof (14) | Done | independent reconstruction and package verifier |
 | API, security and integrity (20) | Done | 12 API cases, 7 PostgreSQL and Redis cases, results/restore.json, results/query-plan.txt |
 | Distributed service (14) | Done | results/load-*.json, results/drill.log, results/cache-*.json, results/screens/grafana.png |
-| Testing and release (14) | Partly done | 61 automated cases, results/rollback*.txt. Pipeline runs 1 to 7 failed, see docs/RELEASE-RECORD.md |
+| Testing and release (14) | Partly done | 61 automated cases, results/rollback*.txt. Pipeline passed on runs 9 and 10 after earlier failures, see docs/RELEASE-RECORD.md |
 | Individual practice (6) | Student | docs/WORK-RECORD.md |
 | Practical defence (20) | Student | |
 
@@ -19,9 +19,9 @@
 
 | Item | State |
 |---|---|
-| GitHub Actions run | All of GitHub runs 1 to 7 failed. Run 7 passed the tests and stack build, then the container scan found a critical vulnerability with a fix available and blocked publishing. The runtime image was then patched and npm removed from it. The result of that run was not known when this was written. |
+| GitHub Actions run | GitHub runs 1 to 8 failed. In runs 7 and 8 the container scan found a critical vulnerability with a fix available and blocked publishing. The runtime image was then patched and npm removed from it. Run 9 (48d8b6e) passed every check and published the image, and run 10 (tag v1.0.0) passed every check. Run 11, on the same commit as run 10, failed while starting its service containers, before any test ran. |
 | Staging and examination environments | Written. They need a self-hosted runner and approvals |
-| Container scan | Run 7 found a critical vulnerability and stopped the release. Image patched since, result not known |
+| Container scan | Runs 7 and 8 were stopped by a critical vulnerability. The patched image passed in runs 9 and 10 |
 | ReadersDegraded alert | Written, never triggered. ReplicaLost was triggered |
 | Agile board, reviewed pull request | Open |
 | Independent usability observation | Open |
