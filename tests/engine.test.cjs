@@ -311,3 +311,29 @@ test("invalid collections are refused with the reason", () => {
   assert.throws(bad({ tests: [{ ...flood.tests[0], cost: 0 }] }), /cost/);
   assert.throws(bad({ cards: [{ ...flood.cards[0], b: "Z" }] }), /fragment b/);
 });
+test("each row must keep one subject and one qualifying word", () => {
+  const edit = (change) => {
+    const c = structuredClone(flood);
+    change(Object.fromEntries(c.fragments.map((f) => [f.id, f])), c);
+    return c;
+  };
+  const noWarden = edit((f) => (f.W.id = "Z"));
+  noWarden.tests = noWarden.cards = [];
+  assert.throws(() => validateCollection(noWarden), /missing W/);
+  const swap = (x, y) =>
+    edit((f, c) => {
+      c.cards = [];
+      c.tests = [];
+      for (const s of c.fragments.filter((s) => !"AB".includes(s.id))) {
+        s.marks = s.marks.endsWith("$") ? "?$" : "??";
+      }
+      const other = c.fragments.find((s) => s.slots[0] === 2);
+      f[x].slots = [...f[x].slots, 2];
+      other.slots = [...other.slots, f[x].slots[0]];
+    });
+  for (const [x, y] of [
+    ["W", "Q"],
+    ["I", "N"],
+  ])
+    assert.throws(() => new Engine(swap(x, y), model), /can share a row/);
+});

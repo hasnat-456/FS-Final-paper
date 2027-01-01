@@ -74,6 +74,8 @@ const logSum = (ps: number[]) =>
     .reduce((n, v) => n + v, 0);
 export type World = ReturnType<Engine["describe"]>;
 type Tally = { size: number; tested: number; successful: number };
+const has = (row: string[], id: string) =>
+  row.some((t) => t.slice(0, -1) === id);
 export class Engine {
   readonly worlds: World[];
   private readonly memo = new Map<string, ReturnType<Engine["study"]>>();
@@ -83,6 +85,17 @@ export class Engine {
     readonly revisions = { collection: "", model: "" },
   ) {
     this.worlds = this.enumerate();
+    // Each row has one subject (Q or W) and one qualifying word (N or I).
+    for (const [a, b] of [
+      ["Q", "W"],
+      ["N", "I"],
+    ])
+      if (
+        this.worlds.some((w) =>
+          w.names.some((row) => has(row, a) && has(row, b)),
+        )
+      )
+        throw Error(`Invalid collection: ${a} and ${b} can share a row`);
   }
   disputes(rows: Rows) {
     const boxes = new Map<string, (Card & { text: string })[]>();

@@ -61,7 +61,8 @@ export function validateCollection(c: Collection): Collection {
   need(Array.isArray(c.tests) && c.tests.length <= 10, "at most 10 tests");
   const ids = new Set(c.fragments.map((f) => f.id));
   need(ids.size === c.fragments.length, "duplicate fragment identifier");
-  for (const id of ["A", "B", "Q", "N"]) need(ids.has(id), "missing " + id);
+  for (const id of ["A", "B", "Q", "W", "N"])
+    need(ids.has(id), "missing " + id);
   for (const f of c.fragments) {
     need(text(f.id) && /^[A-Za-z0-9_]+$/.test(f.id), "fragment identifier");
     need(text(f.words), f.id + " words");
