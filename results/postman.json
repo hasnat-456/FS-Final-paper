@@ -1,0 +1,237 @@
+{
+  "ranAt": "2027-01-01T06:47:10.306Z",
+  "runner": "newman",
+  "folio": "postman-mycmr8xy",
+  "executions": [
+    {
+      "role": "curator",
+      "request": "Sign in",
+      "status": 201,
+      "checks": []
+    },
+    {
+      "role": "curator",
+      "request": "Collection",
+      "status": 200,
+      "checks": []
+    },
+    {
+      "role": "curator",
+      "request": "Folio",
+      "status": 200,
+      "checks": [
+        "accepted: pass"
+      ]
+    },
+    {
+      "role": "curator",
+      "request": "Open",
+      "status": 201,
+      "checks": [
+        "accepted: pass"
+      ]
+    },
+    {
+      "role": "curator",
+      "request": "Plan",
+      "status": 200,
+      "checks": []
+    },
+    {
+      "role": "curator",
+      "request": "Journal",
+      "status": 200,
+      "checks": []
+    },
+    {
+      "role": "curator",
+      "request": "Analysis",
+      "status": 200,
+      "checks": []
+    },
+    {
+      "role": "curator",
+      "request": "Folio at a version",
+      "status": 200,
+      "checks": [
+        "version found: pass",
+        "version: pass"
+      ]
+    },
+    {
+      "role": "curator",
+      "request": "Explanation",
+      "status": 200,
+      "checks": [
+        "explained: pass"
+      ]
+    },
+    {
+      "role": "curator",
+      "request": "Evidence package",
+      "status": 200,
+      "checks": [
+        "packaged: pass"
+      ]
+    },
+    {
+      "role": "curator",
+      "request": "Check arrangement",
+      "status": 201,
+      "checks": [
+        "checked: pass"
+      ]
+    },
+    {
+      "role": "curator",
+      "request": "Examine arrangement",
+      "status": 201,
+      "checks": [
+        "examined: pass",
+        "has reasons: pass"
+      ]
+    },
+    {
+      "role": "curator",
+      "request": "Seam probability",
+      "status": 200,
+      "checks": [
+        "estimated: pass"
+      ]
+    },
+    {
+      "role": "curator",
+      "request": "Rejected: unknown field",
+      "status": 400,
+      "checks": [
+        "refused: pass"
+      ]
+    },
+    {
+      "role": "curator",
+      "request": "Health",
+      "status": 200,
+      "checks": [
+        "healthy: pass"
+      ]
+    },
+    {
+      "role": "curator",
+      "request": "Sign in",
+      "status": 201,
+      "checks": []
+    },
+    {
+      "role": "curator",
+      "request": "Folio",
+      "status": 200,
+      "checks": [
+        "accepted: pass"
+      ]
+    },
+    {
+      "role": "curator",
+      "request": "Authorise (curator)",
+      "status": 201,
+      "checks": [
+        "accepted: pass"
+      ]
+    },
+    {
+      "role": "examiner",
+      "request": "Sign in",
+      "status": 201,
+      "checks": []
+    },
+    {
+      "role": "examiner",
+      "request": "Folio",
+      "status": 200,
+      "checks": [
+        "accepted: pass"
+      ]
+    },
+    {
+      "role": "examiner",
+      "request": "Record (examiner)",
+      "status": 201,
+      "checks": [
+        "accepted: pass"
+      ]
+    },
+    {
+      "role": "examiner",
+      "request": "Sign in",
+      "status": 201,
+      "checks": []
+    },
+    {
+      "role": "examiner",
+      "request": "Folio",
+      "status": 200,
+      "checks": [
+        "accepted: pass"
+      ]
+    },
+    {
+      "role": "examiner",
+      "request": "Correct (examiner)",
+      "status": 201,
+      "checks": [
+        "accepted: pass"
+      ]
+    },
+    {
+      "role": "curator",
+      "request": "Sign in",
+      "status": 201,
+      "checks": []
+    },
+    {
+      "role": "curator",
+      "request": "Folio",
+      "status": 200,
+      "checks": [
+        "accepted: pass"
+      ]
+    },
+    {
+      "role": "curator",
+      "request": "What if a reading were blank",
+      "status": 200,
+      "checks": [
+        "compared: pass"
+      ]
+    },
+    {
+      "role": "curator",
+      "request": "Submit (curator)",
+      "status": 201,
+      "checks": [
+        "accepted: pass"
+      ]
+    },
+    {
+      "role": "historian",
+      "request": "Sign in",
+      "status": 201,
+      "checks": []
+    },
+    {
+      "role": "historian",
+      "request": "Folio",
+      "status": 200,
+      "checks": [
+        "accepted: pass"
+      ]
+    },
+    {
+      "role": "historian",
+      "request": "Publish (historian)",
+      "status": 201,
+      "checks": [
+        "accepted: pass"
+      ]
+    }
+  ]
+}

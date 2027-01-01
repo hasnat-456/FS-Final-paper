@@ -71,3 +71,16 @@
 | Verification | a test fails without the change or an independent calculation agrees, and the full suite passes |
 | Review | a person other than the author has read the change and its evidence. This has not happened for this release |
 | Deployment | the image is healthy, reports the expected release, passes the authenticated rehearsal and can be rolled back |
+
+## Named inputs for corrected defects
+
+On 1 January 2027 the `baseline` evidence code was run on these small inputs and compared with the current code. Only these five were run on the old code. The other defects were found by reading it.
+
+| Case | Input | Expected | Baseline gave | Now | Repeat with |
+|---|---|---|---|---|---|
+| edge-unknown-margin | `join("?", "^")` | false | true | false | test "edge rule" |
+| edge-margins | `join("$", "$")` | false | true | false | test "edge rule" |
+| seam-gap | ink 80, fibres 60, gap 10, each code with its own fitted weights | gap / 25, as in training | 0.7453, using gap / 20 | 0.7935, using gap / 25 | `npm run evaluate` |
+| blank-patches | T4 read blank, then tests that share its patches | none offered | T2 offered | none | test "a blank still consumes credits and patches" |
+| before-row | Q in Dawn, B in Dusk, claim "Q before B" | false | true | false | test "a before claim needs one shared row" |
+| one-subject | Flood without W, or with both subjects able to share a row | refused | not run | refused | test "each row must keep one subject" |

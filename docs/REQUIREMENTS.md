@@ -11,7 +11,7 @@
 | Reconstruction and proof (14) | Done | independent reconstruction and package verifier |
 | API, security and integrity (20) | Done | 12 API cases, 7 PostgreSQL and Redis cases, results/restore.json, results/query-plan.txt |
 | Distributed service (14) | Done | results/load-*.json, results/drill.log, results/cache-*.json, results/screens/grafana.png |
-| Testing and release (14) | Partly done | 60 automated cases, results/rollback.txt. Pipeline written, result not confirmed |
+| Testing and release (14) | Partly done | 61 automated cases, results/rollback*.txt. Pipeline runs 1 to 7 failed, see docs/RELEASE-RECORD.md |
 | Individual practice (6) | Student | docs/WORK-RECORD.md |
 | Practical defence (20) | Student | |
 
@@ -19,9 +19,9 @@
 
 | Item | State |
 |---|---|
-| GitHub Actions run | written and pushed. Its result was not seen from this computer |
+| GitHub Actions run | All of GitHub runs 1 to 7 failed. Run 7 passed the tests and stack build, then the container scan found a critical vulnerability with a fix available and blocked publishing. The runtime image was then patched and npm removed from it. The result of that run was not known when this was written. |
 | Staging and examination environments | Written. They need a self-hosted runner and approvals |
-| Container scan | Written as a workflow step. No local result |
+| Container scan | Run 7 found a critical vulnerability and stopped the release. Image patched since, result not known |
 | ReadersDegraded alert | Written, never triggered. ReplicaLost was triggered |
 | Agile board, reviewed pull request | Open |
 | Independent usability observation | Open |

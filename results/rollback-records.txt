@@ -1,0 +1,7 @@
+Rollback of a healthy release, checking records that existed before it (count and md5 of journal rows up to seq 753)
+2027-01-01T06:43:35Z before: {"ok":true,"node":"west","release":"2dabafc","collection":"9acd88a9947a","model":"bd50ddc9f068"} records 736|881aa8f660fb18535de22cf3ba68731d
+2027-01-01T06:43:48Z new release: {"ok":true,"node":"east","release":"48d8b6e","collection":"9acd88a9947a","model":"bd50ddc9f068"} records 736|881aa8f660fb18535de22cf3ba68731d
+2027-01-01T06:43:59Z rolled back: {"ok":true,"node":"east","release":"2dabafc","collection":"9acd88a9947a","model":"bd50ddc9f068"} records 736|881aa8f660fb18535de22cf3ba68731d
+2027-01-01T06:44:10Z new release again: {"ok":true,"node":"east","release":"48d8b6e","collection":"9acd88a9947a","model":"bd50ddc9f068"} records 736|881aa8f660fb18535de22cf3ba68731d
+palimpsest:48d8b6e sha256:4d1b7766435e1d0475c9b8b8a727420fafe5c0917e1b1854fb650a1e64ef1681
+palimpsest:2dabafc sha256:96a3c075d59d72d9739620442e69981f12135521f350211ea817b78a049e2cff

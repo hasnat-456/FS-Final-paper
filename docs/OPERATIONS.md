@@ -54,3 +54,5 @@ To roll back by hand: `IMAGE=<previous> RELEASE=<previous> docker compose -p pal
 `bash ops/query-plan.sh` builds 200,000 journal rows in a disposable database and prints the history lookup and insert cost with and without the unique `(folio, version)` and `(folio, key)` indexes.
 
 Recorded in results/query-plan.txt: the lookup fell from a parallel sequential scan at 16.1 ms (12,582 buffers) to an index scan at 0.3 ms (14 buffers). Inserting 10,000 rows rose from 312 ms to 359 ms.
+
+A recorded example is in results/browser-trace.json: one browser request, both log lines, its journal row and the decision counter around that moment.

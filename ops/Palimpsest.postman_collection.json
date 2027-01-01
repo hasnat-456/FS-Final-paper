@@ -1,551 +1,635 @@
 {
- "info": {
-  "name": "Palimpsest",
-  "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
- },
- "item": [
-  {
-   "name": "Sign in",
-   "request": {
-    "method": "POST",
-    "url": "{{base}}/login",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     }
-    ],
-    "body": {
-     "mode": "raw",
-     "raw": "{\"name\": \"{{role}}\", \"password\": \"{{password}}\"}"
-    }
-   },
-   "event": [
+  "info": {
+    "name": "Palimpsest",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
     {
-     "listen": "test",
-     "script": {
-      "type": "text/javascript",
-      "exec": [
-       "if (pm.response.code === 201) pm.collectionVariables.set('token', pm.response.json().token);"
+      "name": "Sign in",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/login",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"{{role}}\", \"password\": \"{{password}}\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "if (pm.response.code === 201) pm.collectionVariables.set('token', pm.response.json().token);"
+            ]
+          }
+        }
       ]
-     }
-    }
-   ]
-  },
-  {
-   "name": "Collection",
-   "request": {
-    "method": "GET",
-    "url": "{{base}}/api/collection",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ]
-   }
-  },
-  {
-   "name": "Folio",
-   "request": {
-    "method": "GET",
-    "url": "{{base}}/api/folio/{{folio}}",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ]
-   }
-  },
-  {
-   "name": "Open",
-   "request": {
-    "method": "POST",
-    "url": "{{base}}/api/folio/{{folio}}",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ],
-    "body": {
-     "mode": "raw",
-     "raw": "{\"action\": \"open\", \"version\": 0, \"key\": \"{{$guid}}\"}"
-    }
-   }
-  },
-  {
-   "name": "Plan",
-   "request": {
-    "method": "GET",
-    "url": "{{base}}/api/folio/{{folio}}/plan",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ]
-   }
-  },
-  {
-   "name": "Journal",
-   "request": {
-    "method": "GET",
-    "url": "{{base}}/api/folio/{{folio}}/events",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ]
-   }
-  },
-  {
-   "name": "Analysis",
-   "request": {
-    "method": "GET",
-    "url": "{{base}}/api/folio/{{folio}}/analysis",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ]
-   }
-  },
-  {
-   "name": "Folio at a version",
-   "request": {
-    "method": "GET",
-    "url": "{{base}}/api/folio/{{folio}}?at={{version}}",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ]
-   },
-   "event": [
+    },
     {
-     "listen": "test",
-     "script": {
-      "type": "text/javascript",
-      "exec": [
-       "pm.test('version found', () => pm.response.to.have.status(200));",
-       "pm.test('version', () => pm.expect(pm.response.json().version).to.eql(Number(pm.collectionVariables.get('version'))));"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "name": "Explanation",
-   "request": {
-    "method": "GET",
-    "url": "{{base}}/api/folio/{{folio}}/explanation",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ]
-   },
-   "event": [
+      "name": "Collection",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/collection",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      }
+    },
     {
-     "listen": "test",
-     "script": {
-      "type": "text/javascript",
-      "exec": [
-       "pm.test('explained', () => pm.response.to.have.status(200));"
+      "name": "Folio",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/folio/{{folio}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('accepted', () => pm.expect(pm.response.code).to.be.oneOf([200, 201]));",
+              "if (pm.response.code < 300) pm.collectionVariables.set('version', pm.response.json().version);"
+            ]
+          }
+        }
       ]
-     }
-    }
-   ]
-  },
-  {
-   "name": "Evidence package",
-   "request": {
-    "method": "GET",
-    "url": "{{base}}/api/folio/{{folio}}/package",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ]
-   },
-   "event": [
+    },
     {
-     "listen": "test",
-     "script": {
-      "type": "text/javascript",
-      "exec": [
-       "pm.test('packaged', () => pm.response.to.have.status(200));"
+      "name": "Open",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/folio/{{folio}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"action\": \"open\", \"version\": 0, \"key\": \"{{$guid}}\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('accepted', () => pm.expect(pm.response.code).to.be.oneOf([200, 201]));",
+              "if (pm.response.code < 300) pm.collectionVariables.set('version', pm.response.json().version);"
+            ]
+          }
+        }
       ]
-     }
-    }
-   ]
-  },
-  {
-   "name": "What if a reading were blank",
-   "request": {
-    "method": "GET",
-    "url": "{{base}}/api/folio/{{folio}}/analysis?blank={{test}}",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ]
-   },
-   "event": [
+    },
     {
-     "listen": "test",
-     "script": {
-      "type": "text/javascript",
-      "exec": [
-       "pm.test('compared', () => pm.response.to.have.status(200));"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "name": "Check arrangement",
-   "request": {
-    "method": "POST",
-    "url": "{{base}}/api/folio/{{folio}}/check",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ],
-    "body": {
-     "mode": "raw",
-     "raw": "{\"key\": \"{{arrangement}}\"}"
-    }
-   },
-   "event": [
+      "name": "Plan",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/folio/{{folio}}/plan",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      }
+    },
     {
-     "listen": "test",
-     "script": {
-      "type": "text/javascript",
-      "exec": [
-       "pm.test('checked', () => pm.response.to.have.status(201));"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "name": "Examine arrangement",
-   "request": {
-    "method": "POST",
-    "url": "{{base}}/api/folio/{{folio}}/examine",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ],
-    "body": {
-     "mode": "raw",
-     "raw": "{\"key\": \"{{arrangement}}\"}"
-    }
-   },
-   "event": [
+      "name": "Journal",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/folio/{{folio}}/events",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      }
+    },
     {
-     "listen": "test",
-     "script": {
-      "type": "text/javascript",
-      "exec": [
-       "pm.test('examined', () => pm.response.to.have.status(201));",
-       "pm.test('has reasons', () => pm.expect(pm.response.json().reasons).to.be.an('array'));"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "name": "Seam probability",
-   "request": {
-    "method": "GET",
-    "url": "{{base}}/api/seam?ink=80&fibres=60&gap=5",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ]
-   },
-   "event": [
+      "name": "Analysis",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/folio/{{folio}}/analysis",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      }
+    },
     {
-     "listen": "test",
-     "script": {
-      "type": "text/javascript",
-      "exec": [
-       "pm.test('estimated', () => pm.response.to.have.status(200));"
+      "name": "Folio at a version",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/folio/{{folio}}?at={{version}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('version found', () => pm.response.to.have.status(200));",
+              "pm.test('version', () => pm.expect(pm.response.json().version).to.eql(Number(pm.collectionVariables.get('version'))));"
+            ]
+          }
+        }
       ]
-     }
-    }
-   ]
-  },
-  {
-   "name": "Authorise (curator)",
-   "request": {
-    "method": "POST",
-    "url": "{{base}}/api/folio/{{folio}}",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ],
-    "body": {
-     "mode": "raw",
-     "raw": "{\"key\": \"pm-{{$guid}}\", \"version\": {{version}}, \"action\": \"authorise\", \"test\": \"{{test}}\"}"
-    }
-   }
-  },
-  {
-   "name": "Record (examiner)",
-   "request": {
-    "method": "POST",
-    "url": "{{base}}/api/folio/{{folio}}",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ],
-    "body": {
-     "mode": "raw",
-     "raw": "{\"key\": \"pm-{{$guid}}\", \"version\": {{version}}, \"action\": \"record\", \"test\": \"{{test}}\", \"answer\": \"{{answer}}\"}"
-    }
-   }
-  },
-  {
-   "name": "Correct (examiner)",
-   "request": {
-    "method": "POST",
-    "url": "{{base}}/api/folio/{{folio}}",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ],
-    "body": {
-     "mode": "raw",
-     "raw": "{\"key\": \"pm-{{$guid}}\", \"version\": {{version}}, \"action\": \"revise\", \"test\": \"{{test}}\", \"answer\": \"{{answer}}\", \"reason\": \"Second reading\"}"
-    }
-   }
-  },
-  {
-   "name": "Submit (curator)",
-   "request": {
-    "method": "POST",
-    "url": "{{base}}/api/folio/{{folio}}",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ],
-    "body": {
-     "mode": "raw",
-     "raw": "{\"key\": \"pm-{{$guid}}\", \"version\": {{version}}, \"action\": \"submit\"}"
-    }
-   }
-  },
-  {
-   "name": "Publish (historian)",
-   "request": {
-    "method": "POST",
-    "url": "{{base}}/api/folio/{{folio}}",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ],
-    "body": {
-     "mode": "raw",
-     "raw": "{\"key\": \"pm-{{$guid}}\", \"version\": {{version}}, \"action\": \"publish\"}"
-    }
-   }
-  },
-  {
-   "name": "Rejected: unknown field",
-   "request": {
-    "method": "POST",
-    "url": "{{base}}/api/folio/{{folio}}",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ],
-    "body": {
-     "mode": "raw",
-     "raw": "{\"key\": \"pm-bad\", \"version\": 0, \"action\": \"open\", \"colour\": \"red\"}"
-    }
-   },
-   "event": [
+    },
     {
-     "listen": "test",
-     "script": {
-      "type": "text/javascript",
-      "exec": [
-       "pm.test('refused', () => pm.response.to.have.status(400));"
+      "name": "Explanation",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/folio/{{folio}}/explanation",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('explained', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
       ]
-     }
-    }
-   ]
-  },
-  {
-   "name": "Health",
-   "request": {
-    "method": "GET",
-    "url": "{{base}}/health",
-    "header": [
-     {
-      "key": "Content-Type",
-      "value": "application/json"
-     },
-     {
-      "key": "Authorization",
-      "value": "Bearer {{token}}"
-     }
-    ]
-   },
-   "event": [
+    },
     {
-     "listen": "test",
-     "script": {
-      "type": "text/javascript",
-      "exec": [
-       "pm.test('healthy', () => pm.response.to.have.status(200));"
+      "name": "Evidence package",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/folio/{{folio}}/package",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('packaged', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
       ]
-     }
+    },
+    {
+      "name": "What if a reading were blank",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/folio/{{folio}}/analysis?blank={{test}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('compared', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Check arrangement",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/folio/{{folio}}/check",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"key\": \"{{arrangement}}\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('checked', () => pm.response.to.have.status(201));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Examine arrangement",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/folio/{{folio}}/examine",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"key\": \"{{arrangement}}\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('examined', () => pm.response.to.have.status(201));",
+              "pm.test('has reasons', () => pm.expect(pm.response.json().reasons).to.be.an('array'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Seam probability",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/seam?ink=80&fibres=60&gap=5",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('estimated', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Authorise (curator)",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/folio/{{folio}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"key\": \"pm-{{$guid}}\", \"version\": {{version}}, \"action\": \"authorise\", \"test\": \"{{test}}\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('accepted', () => pm.expect(pm.response.code).to.be.oneOf([200, 201]));",
+              "if (pm.response.code < 300) pm.collectionVariables.set('version', pm.response.json().version);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Record (examiner)",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/folio/{{folio}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"key\": \"pm-{{$guid}}\", \"version\": {{version}}, \"action\": \"record\", \"test\": \"{{test}}\", \"answer\": \"{{answer}}\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('accepted', () => pm.expect(pm.response.code).to.be.oneOf([200, 201]));",
+              "if (pm.response.code < 300) pm.collectionVariables.set('version', pm.response.json().version);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Correct (examiner)",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/folio/{{folio}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"key\": \"pm-{{$guid}}\", \"version\": {{version}}, \"action\": \"revise\", \"test\": \"{{test}}\", \"answer\": \"{{answer}}\", \"reason\": \"Second reading\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('accepted', () => pm.expect(pm.response.code).to.be.oneOf([200, 201]));",
+              "if (pm.response.code < 300) pm.collectionVariables.set('version', pm.response.json().version);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Submit (curator)",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/folio/{{folio}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"key\": \"pm-{{$guid}}\", \"version\": {{version}}, \"action\": \"submit\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('accepted', () => pm.expect(pm.response.code).to.be.oneOf([200, 201]));",
+              "if (pm.response.code < 300) pm.collectionVariables.set('version', pm.response.json().version);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Publish (historian)",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/folio/{{folio}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"key\": \"pm-{{$guid}}\", \"version\": {{version}}, \"action\": \"publish\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('accepted', () => pm.expect(pm.response.code).to.be.oneOf([200, 201]));",
+              "if (pm.response.code < 300) pm.collectionVariables.set('version', pm.response.json().version);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Rejected: unknown field",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/folio/{{folio}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"key\": \"pm-bad\", \"version\": 0, \"action\": \"open\", \"colour\": \"red\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('refused', () => pm.response.to.have.status(400));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/health",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('healthy', () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
     }
-   ]
-  }
- ],
- "variable": [
-  {
-   "key": "base",
-   "value": "http://127.0.0.1:3000"
-  },
-  {
-   "key": "role",
-   "value": "curator"
-  },
-  {
-   "key": "password",
-   "value": ""
-  },
-  {
-   "key": "folio",
-   "value": "postman"
-  },
-  {
-   "key": "token",
-   "value": ""
-  },
-  {
-   "key": "version",
-   "value": "0"
-  },
-  {
-   "key": "test",
-   "value": "T4"
-  },
-  {
-   "key": "answer",
-   "value": "yes"
-  },
-  {
-   "key": "arrangement",
-   "value": "A+.Q+.D+.I+.O+.H+/B+.W+.E+.N+.P+.G+"
-  }
- ]
+  ],
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://127.0.0.1:3000"
+    },
+    {
+      "key": "role",
+      "value": "curator"
+    },
+    {
+      "key": "password",
+      "value": ""
+    },
+    {
+      "key": "folio",
+      "value": "postman"
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "version",
+      "value": "0"
+    },
+    {
+      "key": "test",
+      "value": "T4"
+    },
+    {
+      "key": "answer",
+      "value": "yes"
+    },
+    {
+      "key": "arrangement",
+      "value": "A+.Q+.D+.I+.O+.H+/B+.W+.E+.N+.P+.G+"
+    }
+  ]
 }

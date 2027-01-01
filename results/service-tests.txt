@@ -1,10 +1,10 @@
-✔ migration upgrades an inherited folio and keeps its journal (8278.1404ms)
-✔ competing first commands on two replicas accept exactly one (138.1739ms)
-✔ one key sent to both replicas commits once (49.55ms)
-✔ a held folio lock times out while another folio proceeds (3032.5109ms)
-✔ the journal refuses edits and deletions (4.5869ms)
-✔ cold, warm and post-commit reads agree across replicas (134.5544ms)
-✔ decisions continue when Redis cannot be reached (2684.5691ms)
+✔ migration upgrades an inherited folio and keeps its journal (10464.4821ms)
+✔ competing first commands on two replicas accept exactly one (282.2333ms)
+✔ one key sent to both replicas commits once (101.5784ms)
+✔ a held folio lock times out while another folio proceeds (3052.8533ms)
+✔ the journal refuses edits and deletions (18.2523ms)
+✔ cold, warm and post-commit reads agree across replicas (154.2661ms)
+✔ decisions continue when Redis cannot be reached (4198.5824ms)
 ℹ tests 7
 ℹ suites 0
 ℹ pass 7
@@ -12,4 +12,4 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 15041.9314
+ℹ duration_ms 19373.4673

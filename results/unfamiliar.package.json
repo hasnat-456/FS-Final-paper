@@ -1,0 +1,1155 @@
+{
+  "format": "palimpsest-evidence-1",
+  "folio": "unfamiliar-14723",
+  "version": 8,
+  "release": "48d8b6e",
+  "revisions": {
+    "collection": "9acd88a9947a",
+    "model": "bd50ddc9f068"
+  },
+  "collection": {
+    "name": "The Flood Depositions",
+    "length": 6,
+    "budget": 4,
+    "allowance": 1,
+    "fragments": [
+      {
+        "id": "A",
+        "words": "At dawn,",
+        "slots": [
+          0
+        ],
+        "marks": "^a",
+        "ink": 12,
+        "fibres": 21,
+        "level": 2,
+        "turn": false
+      },
+      {
+        "id": "B",
+        "words": "At dusk,",
+        "slots": [
+          0
+        ],
+        "marks": "^b",
+        "ink": 71,
+        "fibres": 79,
+        "level": 17,
+        "turn": false
+      },
+      {
+        "id": "Q",
+        "words": "the queen",
+        "slots": [
+          1
+        ],
+        "marks": "?x",
+        "ink": 20,
+        "fibres": 28,
+        "level": 3,
+        "turn": false
+      },
+      {
+        "id": "W",
+        "words": "the warden",
+        "slots": [
+          1
+        ],
+        "marks": "?x",
+        "ink": 74,
+        "fibres": 56,
+        "level": 16,
+        "turn": false
+      },
+      {
+        "id": "D",
+        "words": "did",
+        "slots": [
+          2
+        ],
+        "marks": "x?",
+        "ink": 36,
+        "fibres": 18,
+        "level": 9,
+        "turn": true
+      },
+      {
+        "id": "E",
+        "words": "did",
+        "slots": [
+          2
+        ],
+        "marks": "x?",
+        "ink": 57,
+        "fibres": 41,
+        "level": 12,
+        "turn": true
+      },
+      {
+        "id": "N",
+        "words": "not",
+        "slots": [
+          3
+        ],
+        "marks": "?z",
+        "ink": 52,
+        "fibres": 63,
+        "level": 14,
+        "turn": false
+      },
+      {
+        "id": "I",
+        "words": "indeed",
+        "slots": [
+          3
+        ],
+        "marks": "?z",
+        "ink": 31,
+        "fibres": 27,
+        "level": 10,
+        "turn": false
+      },
+      {
+        "id": "O",
+        "words": "order",
+        "slots": [
+          4
+        ],
+        "marks": "z?",
+        "ink": 44,
+        "fibres": 37,
+        "level": 11,
+        "turn": true
+      },
+      {
+        "id": "P",
+        "words": "order",
+        "slots": [
+          4
+        ],
+        "marks": "z?",
+        "ink": 64,
+        "fibres": 71,
+        "level": 20,
+        "turn": true
+      },
+      {
+        "id": "G",
+        "words": "the gates opened.",
+        "slots": [
+          5
+        ],
+        "marks": "r$",
+        "ink": 63,
+        "fibres": 59,
+        "level": 16,
+        "turn": false
+      },
+      {
+        "id": "H",
+        "words": "the gates opened.",
+        "slots": [
+          5
+        ],
+        "marks": "s$",
+        "ink": 17,
+        "fibres": 26,
+        "level": 6,
+        "turn": false
+      }
+    ],
+    "cards": [
+      {
+        "box": "Ochre",
+        "yes": true,
+        "kind": "same",
+        "a": "D",
+        "b": "Q"
+      },
+      {
+        "box": "Ochre",
+        "yes": false,
+        "kind": "turned",
+        "a": "D",
+        "b": ""
+      },
+      {
+        "box": "Slate",
+        "yes": true,
+        "kind": "same",
+        "a": "N",
+        "b": "G"
+      },
+      {
+        "box": "Slate",
+        "yes": true,
+        "kind": "same",
+        "a": "P",
+        "b": "G"
+      },
+      {
+        "box": "Reed",
+        "yes": true,
+        "kind": "upper",
+        "a": "E",
+        "b": ""
+      },
+      {
+        "box": "Reed",
+        "yes": false,
+        "kind": "turned",
+        "a": "O",
+        "b": ""
+      }
+    ],
+    "tests": [
+      {
+        "id": "T1",
+        "cost": 2,
+        "patches": [
+          "Q1",
+          "D1"
+        ],
+        "kind": "same",
+        "a": "Q",
+        "b": "D"
+      },
+      {
+        "id": "T2",
+        "cost": 2,
+        "patches": [
+          "D2",
+          "N1"
+        ],
+        "kind": "same",
+        "a": "D",
+        "b": "N"
+      },
+      {
+        "id": "T3",
+        "cost": 1,
+        "patches": [
+          "D1"
+        ],
+        "kind": "upper",
+        "a": "D",
+        "b": ""
+      },
+      {
+        "id": "T4",
+        "cost": 1,
+        "patches": [
+          "N1",
+          "O1"
+        ],
+        "kind": "same",
+        "a": "N",
+        "b": "O"
+      },
+      {
+        "id": "T5",
+        "cost": 2,
+        "patches": [
+          "Q1",
+          "O2"
+        ],
+        "kind": "same",
+        "a": "Q",
+        "b": "O"
+      },
+      {
+        "id": "T6",
+        "cost": 1,
+        "patches": [
+          "W1"
+        ],
+        "kind": "upper",
+        "a": "W",
+        "b": ""
+      },
+      {
+        "id": "T7",
+        "cost": 1,
+        "patches": [
+          "E1"
+        ],
+        "kind": "turned",
+        "a": "E",
+        "b": ""
+      },
+      {
+        "id": "T8",
+        "cost": 2,
+        "patches": [
+          "G1",
+          "I1"
+        ],
+        "kind": "same",
+        "a": "G",
+        "b": "I"
+      },
+      {
+        "id": "T9",
+        "cost": 1,
+        "patches": [
+          "P1"
+        ],
+        "kind": "upper",
+        "a": "P",
+        "b": ""
+      }
+    ]
+  },
+  "model": {
+    "version": "logit-2",
+    "kind": "logit",
+    "w": [
+      -2.8057097693674655,
+      3.8214639979003904,
+      3.3630165001778787,
+      -2.3077078609234727
+    ],
+    "constant": 0.4351851851851852,
+    "tree": {
+      "feature": 0,
+      "at": 0.46499999999999997,
+      "low": {
+        "feature": 1,
+        "at": 0.565,
+        "low": {
+          "feature": 1,
+          "at": 0.355,
+          "low": {
+            "feature": 2,
+            "at": 0.30000000000000004,
+            "low": {
+              "p": 0.14130434782608695,
+              "n": 90
+            },
+            "high": {
+              "p": 0.059880239520958084,
+              "n": 165
+            }
+          },
+          "high": {
+            "feature": 0,
+            "at": 0.215,
+            "low": {
+              "p": 0.11363636363636363,
+              "n": 86
+            },
+            "high": {
+              "p": 0.30434782608695654,
+              "n": 90
+            }
+          }
+        },
+        "high": {
+          "feature": 2,
+          "at": 0.62,
+          "low": {
+            "feature": 0,
+            "at": 0.265,
+            "low": {
+              "p": 0.41964285714285715,
+              "n": 110
+            },
+            "high": {
+              "p": 0.7073170731707317,
+              "n": 80
+            }
+          },
+          "high": {
+            "feature": 2,
+            "at": 0.8200000000000001,
+            "low": {
+              "p": 0.2807017543859649,
+              "n": 55
+            },
+            "high": {
+              "p": 0.13114754098360656,
+              "n": 59
+            }
+          }
+        }
+      },
+      "high": {
+        "feature": 1,
+        "at": 0.435,
+        "low": {
+          "feature": 2,
+          "at": 0.5,
+          "low": {
+            "feature": 0,
+            "at": 0.705,
+            "low": {
+              "p": 0.36904761904761907,
+              "n": 82
+            },
+            "high": {
+              "p": 0.7,
+              "n": 98
+            }
+          },
+          "high": {
+            "feature": 0,
+            "at": 0.705,
+            "low": {
+              "p": 0.1111111111111111,
+              "n": 88
+            },
+            "high": {
+              "p": 0.34545454545454546,
+              "n": 108
+            }
+          }
+        },
+        "high": {
+          "feature": 2,
+          "at": 0.5,
+          "low": {
+            "feature": 0,
+            "at": 0.685,
+            "low": {
+              "p": 0.7256637168141593,
+              "n": 111
+            },
+            "high": {
+              "p": 0.9310344827586207,
+              "n": 143
+            }
+          },
+          "high": {
+            "feature": 1,
+            "at": 0.705,
+            "low": {
+              "p": 0.518796992481203,
+              "n": 131
+            },
+            "high": {
+              "p": 0.7619047619047619,
+              "n": 124
+            }
+          }
+        }
+      }
+    },
+    "scale": [
+      100,
+      100,
+      25
+    ],
+    "features": [
+      "ink",
+      "fibres",
+      "gap"
+    ],
+    "transformations": [
+      "ink = (100 - |ink a - ink b|) / 100",
+      "fibres = (100 - |fibres a - fibres b|) / 100",
+      "gap = |level a - level b| / 25"
+    ],
+    "seed": null,
+    "training": {
+      "command": "npm run train",
+      "data": "data/archive.json",
+      "sha256": "0e30fd835e05912408709ce26e28b83dd0ac343841ff8374bd014b49d7d3740d",
+      "fit": {
+        "batches": [
+          1,
+          75
+        ],
+        "rows": 1350
+      },
+      "development": {
+        "batches": [
+          76,
+          90
+        ],
+        "rows": 270
+      },
+      "refit": {
+        "batches": [
+          1,
+          90
+        ],
+        "rows": 1620
+      },
+      "reserved": {
+        "batches": [
+          91,
+          120
+        ],
+        "rows": 540
+      },
+      "fittedOnFit": {
+        "constant": 0.4362962962962963,
+        "w": [
+          -2.9251170792324093,
+          4.032164448224589,
+          3.375843913707281,
+          -2.2762175741458424
+        ]
+      },
+      "developmentBrier": {
+        "constant": 0.24509245541838098,
+        "logit": 0.185005863068821,
+        "tree": 0.19592068030136284
+      },
+      "treeDepths": [
+        {
+          "d": 2,
+          "brier": 0.2175835800970558
+        },
+        {
+          "d": 3,
+          "brier": 0.20394130194048285
+        },
+        {
+          "d": 4,
+          "brier": 0.19592068030136284
+        }
+      ]
+    }
+  },
+  "state": {
+    "phase": "Published",
+    "version": 8,
+    "pending": "",
+    "budget": 1,
+    "readings": [
+      {
+        "test": "T6",
+        "answer": "blank",
+        "revision": 1
+      },
+      {
+        "test": "T1",
+        "answer": "no",
+        "revision": 2
+      }
+    ],
+    "collection": "9acd88a9947a",
+    "model": "bd50ddc9f068",
+    "available": [],
+    "patches": {
+      "used": [
+        "D1",
+        "Q1",
+        "W1"
+      ],
+      "free": [
+        "D2",
+        "E1",
+        "G1",
+        "I1",
+        "N1",
+        "O1",
+        "O2",
+        "P1"
+      ]
+    },
+    "finding": {
+      "verdict": "Disputed",
+      "negative": 4,
+      "positive": 4,
+      "pairs": 16,
+      "total": 8,
+      "transcriptions": 2,
+      "confidence": 0.5392725629689222,
+      "candidates": [
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "score": -0.7778087385840365,
+          "denied": true,
+          "lines": [
+            "At dawn, the queen did not order the gates opened.",
+            "At dusk, the warden did indeed order the gates opened."
+          ],
+          "rejected": [
+            "Ochre"
+          ],
+          "weight": 0.13481814074223056
+        },
+        {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D-.I+.O+.H+",
+          "score": -0.7778087385840365,
+          "denied": true,
+          "lines": [
+            "At dawn, the queen did not order the gates opened.",
+            "At dusk, the warden did indeed order the gates opened."
+          ],
+          "rejected": [
+            "Ochre"
+          ],
+          "weight": 0.13481814074223056
+        },
+        {
+          "key": "A+.Q+.E-.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "score": -0.7778087385840365,
+          "denied": true,
+          "lines": [
+            "At dawn, the queen did not order the gates opened.",
+            "At dusk, the warden did indeed order the gates opened."
+          ],
+          "rejected": [
+            "Ochre"
+          ],
+          "weight": 0.13481814074223056
+        },
+        {
+          "key": "A+.Q+.E-.N+.P+.G+/B+.W+.D-.I+.O+.H+",
+          "score": -0.7778087385840365,
+          "denied": true,
+          "lines": [
+            "At dawn, the queen did not order the gates opened.",
+            "At dusk, the warden did indeed order the gates opened."
+          ],
+          "rejected": [
+            "Ochre"
+          ],
+          "weight": 0.13481814074223056
+        },
+        {
+          "key": "A+.Q+.E+.I+.O+.H+/B+.W+.D+.N+.P+.G+",
+          "score": -0.9352232391058413,
+          "denied": false,
+          "lines": [
+            "At dawn, the queen did indeed order the gates opened.",
+            "At dusk, the warden did not order the gates opened."
+          ],
+          "rejected": [
+            "Ochre"
+          ],
+          "weight": 0.11518185925776939
+        },
+        {
+          "key": "A+.Q+.E+.I+.O+.H+/B+.W+.D-.N+.P+.G+",
+          "score": -0.9352232391058413,
+          "denied": false,
+          "lines": [
+            "At dawn, the queen did indeed order the gates opened.",
+            "At dusk, the warden did not order the gates opened."
+          ],
+          "rejected": [
+            "Ochre"
+          ],
+          "weight": 0.11518185925776939
+        },
+        {
+          "key": "A+.Q+.E-.I+.O+.H+/B+.W+.D+.N+.P+.G+",
+          "score": -0.9352232391058413,
+          "denied": false,
+          "lines": [
+            "At dawn, the queen did indeed order the gates opened.",
+            "At dusk, the warden did not order the gates opened."
+          ],
+          "rejected": [
+            "Ochre"
+          ],
+          "weight": 0.11518185925776939
+        },
+        {
+          "key": "A+.Q+.E-.I+.O+.H+/B+.W+.D-.N+.P+.G+",
+          "score": -0.9352232391058413,
+          "denied": false,
+          "lines": [
+            "At dawn, the queen did indeed order the gates opened.",
+            "At dusk, the warden did not order the gates opened."
+          ],
+          "rejected": [
+            "Ochre"
+          ],
+          "weight": 0.11518185925776939
+        }
+      ],
+      "contrast": "A+.Q+.E+.I+.O+.H+/B+.W+.D+.N+.P+.G+",
+      "strongest": {
+        "denial": {
+          "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+          "score": -0.7778087385840365,
+          "denied": true,
+          "lines": [
+            "At dawn, the queen did not order the gates opened.",
+            "At dusk, the warden did indeed order the gates opened."
+          ],
+          "rejected": [
+            "Ochre"
+          ]
+        },
+        "affirmation": {
+          "key": "A+.Q+.E+.I+.O+.H+/B+.W+.D+.N+.P+.G+",
+          "score": -0.9352232391058413,
+          "denied": false,
+          "lines": [
+            "At dawn, the queen did indeed order the gates opened.",
+            "At dusk, the warden did not order the gates opened."
+          ],
+          "rejected": [
+            "Ochre"
+          ]
+        }
+      },
+      "comparison": {
+        "positions": [
+          {
+            "row": 0,
+            "col": 3,
+            "denial": "N+",
+            "affirmation": "I+"
+          },
+          {
+            "row": 0,
+            "col": 4,
+            "denial": "P+",
+            "affirmation": "O+"
+          },
+          {
+            "row": 0,
+            "col": 5,
+            "denial": "G+",
+            "affirmation": "H+"
+          },
+          {
+            "row": 1,
+            "col": 3,
+            "denial": "I+",
+            "affirmation": "N+"
+          },
+          {
+            "row": 1,
+            "col": 4,
+            "denial": "O+",
+            "affirmation": "P+"
+          },
+          {
+            "row": 1,
+            "col": 5,
+            "denial": "H+",
+            "affirmation": "G+"
+          }
+        ],
+        "seams": [
+          {
+            "row": 1,
+            "col": 2,
+            "denial": "D|I",
+            "affirmation": "D|N",
+            "difference": 0.13176971698999798
+          },
+          {
+            "row": 0,
+            "col": 4,
+            "denial": "P|G",
+            "affirmation": "O|H",
+            "difference": 0.04989401303030308
+          },
+          {
+            "row": 1,
+            "col": 4,
+            "denial": "O|H",
+            "affirmation": "P|G",
+            "difference": -0.04989401303030308
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "denial": "E|N",
+            "affirmation": "E|I",
+            "difference": 0.0256447835318067
+          },
+          {
+            "row": 0,
+            "col": 3,
+            "denial": "N|P",
+            "affirmation": "I|O",
+            "difference": -0.013031717165714975
+          },
+          {
+            "row": 1,
+            "col": 3,
+            "denial": "I|O",
+            "affirmation": "N|P",
+            "difference": 0.013031717165714975
+          },
+          {
+            "row": 0,
+            "col": 0,
+            "denial": "A|Q",
+            "affirmation": "A|Q",
+            "difference": 0
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "denial": "Q|E",
+            "affirmation": "Q|E",
+            "difference": 0
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "denial": "B|W",
+            "affirmation": "B|W",
+            "difference": 0
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "denial": "W|D",
+            "affirmation": "W|D",
+            "difference": 0
+          }
+        ],
+        "cards": [
+          {
+            "box": "Slate",
+            "text": "N and G share a row",
+            "recorded": "yes",
+            "denial": "box agrees",
+            "affirmation": "box agrees"
+          },
+          {
+            "box": "Slate",
+            "text": "P and G share a row",
+            "recorded": "yes",
+            "denial": "box agrees",
+            "affirmation": "box agrees"
+          },
+          {
+            "box": "Reed",
+            "text": "O is reversed",
+            "recorded": "no",
+            "denial": "box agrees",
+            "affirmation": "box agrees"
+          }
+        ],
+        "inspections": []
+      },
+      "constant": {
+        "probability": 0.4351851851851852,
+        "confidence": 0.5,
+        "candidates": [
+          {
+            "key": "A+.Q+.E+.I+.O+.H+/B+.W+.D+.N+.P+.G+",
+            "score": -8.319836254141613,
+            "denied": false
+          },
+          {
+            "key": "A+.Q+.E+.I+.O+.H+/B+.W+.D-.N+.P+.G+",
+            "score": -8.319836254141613,
+            "denied": false
+          },
+          {
+            "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+",
+            "score": -8.319836254141613,
+            "denied": true
+          },
+          {
+            "key": "A+.Q+.E+.N+.P+.G+/B+.W+.D-.I+.O+.H+",
+            "score": -8.319836254141613,
+            "denied": true
+          },
+          {
+            "key": "A+.Q+.E-.I+.O+.H+/B+.W+.D+.N+.P+.G+",
+            "score": -8.319836254141613,
+            "denied": false
+          }
+        ]
+      },
+      "revisions": {
+        "collection": "9acd88a9947a",
+        "model": "bd50ddc9f068"
+      }
+    },
+    "label": "The two depositions remain disputed. One lawful arrangement places \"not\" in the queen's sentence and another places it in the warden's. Compare A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+ with A+.Q+.E+.I+.O+.H+/B+.W+.D+.N+.P+.G+. This describes what the documents say. It is not a verdict on the queen's conduct."
+  },
+  "explanation": {
+    "finding": "Disputed",
+    "active": [
+      "T1"
+    ],
+    "opening": {
+      "negative": 16,
+      "positive": 16,
+      "pairs": 256
+    },
+    "note": "Both readings survive, so the two opposing arrangements are the explanation."
+  },
+  "label": "The two depositions remain disputed. One lawful arrangement places \"not\" in the queen's sentence and another places it in the warden's. Compare A+.Q+.E+.N+.P+.G+/B+.W+.D+.I+.O+.H+ with A+.Q+.E+.I+.O+.H+/B+.W+.D+.N+.P+.G+. This describes what the documents say. It is not a verdict on the queen's conduct.",
+  "journal": [
+    {
+      "seq": 756,
+      "folio": "unfamiliar-14723",
+      "version": 1,
+      "actor": "curator",
+      "key": "c4bbe13a-4e7c-4ab0-aafb-973603c4df06",
+      "command": {
+        "key": "c4bbe13a-4e7c-4ab0-aafb-973603c4df06",
+        "version": 0,
+        "action": "open"
+      },
+      "snapshot": {
+        "phase": "Study",
+        "version": 1,
+        "pending": "",
+        "budget": 4,
+        "readings": [],
+        "collection": "9acd88a9947a",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:45:06.345Z",
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068",
+      "request": "a05d0ee956a48f93450b0fa12c8e4cf9",
+      "node": "east"
+    },
+    {
+      "seq": 757,
+      "folio": "unfamiliar-14723",
+      "version": 2,
+      "actor": "curator",
+      "key": "cd08dd52-2423-45ed-b8dd-846cde94f0d9",
+      "command": {
+        "key": "cd08dd52-2423-45ed-b8dd-846cde94f0d9",
+        "version": 1,
+        "action": "authorise",
+        "test": "T6"
+      },
+      "snapshot": {
+        "phase": "Pending",
+        "version": 2,
+        "pending": "T6",
+        "budget": 3,
+        "readings": [],
+        "collection": "9acd88a9947a",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:45:06.412Z",
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068",
+      "request": "b491a3eb6fab1a430d7056e30f20cd05",
+      "node": "west"
+    },
+    {
+      "seq": 758,
+      "folio": "unfamiliar-14723",
+      "version": 3,
+      "actor": "examiner",
+      "key": "77ead6b8-e327-4c7f-a476-7338a966848f",
+      "command": {
+        "key": "77ead6b8-e327-4c7f-a476-7338a966848f",
+        "version": 2,
+        "action": "record",
+        "test": "T6",
+        "answer": "blank"
+      },
+      "snapshot": {
+        "phase": "Study",
+        "version": 3,
+        "pending": "",
+        "budget": 3,
+        "readings": [
+          {
+            "test": "T6",
+            "answer": "blank",
+            "revision": 1
+          }
+        ],
+        "collection": "9acd88a9947a",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:45:06.437Z",
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068",
+      "request": "eb2075357d915c1e4722fbb3864c711a",
+      "node": "east"
+    },
+    {
+      "seq": 759,
+      "folio": "unfamiliar-14723",
+      "version": 4,
+      "actor": "curator",
+      "key": "f33d6527-8cd0-4638-bb45-79a832ce0fcb",
+      "command": {
+        "key": "f33d6527-8cd0-4638-bb45-79a832ce0fcb",
+        "version": 3,
+        "action": "authorise",
+        "test": "T1"
+      },
+      "snapshot": {
+        "phase": "Pending",
+        "version": 4,
+        "pending": "T1",
+        "budget": 1,
+        "readings": [
+          {
+            "test": "T6",
+            "answer": "blank",
+            "revision": 1
+          }
+        ],
+        "collection": "9acd88a9947a",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:45:06.454Z",
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068",
+      "request": "51b5403b930f44c6215f98e0c1dd5661",
+      "node": "west"
+    },
+    {
+      "seq": 760,
+      "folio": "unfamiliar-14723",
+      "version": 5,
+      "actor": "examiner",
+      "key": "0f8aaeea-1573-4047-8135-e8e8571d46e1",
+      "command": {
+        "key": "0f8aaeea-1573-4047-8135-e8e8571d46e1",
+        "version": 4,
+        "action": "record",
+        "test": "T1",
+        "answer": "yes"
+      },
+      "snapshot": {
+        "phase": "Study",
+        "version": 5,
+        "pending": "",
+        "budget": 1,
+        "readings": [
+          {
+            "test": "T6",
+            "answer": "blank",
+            "revision": 1
+          },
+          {
+            "test": "T1",
+            "answer": "yes",
+            "revision": 1
+          }
+        ],
+        "collection": "9acd88a9947a",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:45:06.470Z",
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068",
+      "request": "816744aadbe5cc518f96c21da7897988",
+      "node": "east"
+    },
+    {
+      "seq": 761,
+      "folio": "unfamiliar-14723",
+      "version": 6,
+      "actor": "examiner",
+      "key": "f6e88a6d-4849-48fa-b4c9-fa3ceb3dcb73",
+      "command": {
+        "key": "f6e88a6d-4849-48fa-b4c9-fa3ceb3dcb73",
+        "version": 5,
+        "action": "revise",
+        "test": "T1",
+        "answer": "no",
+        "reason": "Second reading under raking light"
+      },
+      "snapshot": {
+        "phase": "Study",
+        "version": 6,
+        "pending": "",
+        "budget": 1,
+        "readings": [
+          {
+            "test": "T6",
+            "answer": "blank",
+            "revision": 1
+          },
+          {
+            "test": "T1",
+            "answer": "no",
+            "revision": 2
+          }
+        ],
+        "collection": "9acd88a9947a",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:45:06.485Z",
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068",
+      "request": "7a1335cda6a92cd2ef566e8d0a6fbdd6",
+      "node": "west"
+    },
+    {
+      "seq": 762,
+      "folio": "unfamiliar-14723",
+      "version": 7,
+      "actor": "curator",
+      "key": "65994700-ecc2-422f-8c62-740144375d5b",
+      "command": {
+        "key": "65994700-ecc2-422f-8c62-740144375d5b",
+        "version": 6,
+        "action": "submit"
+      },
+      "snapshot": {
+        "phase": "Review",
+        "version": 7,
+        "pending": "",
+        "budget": 1,
+        "readings": [
+          {
+            "test": "T6",
+            "answer": "blank",
+            "revision": 1
+          },
+          {
+            "test": "T1",
+            "answer": "no",
+            "revision": 2
+          }
+        ],
+        "collection": "9acd88a9947a",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:45:06.504Z",
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068",
+      "request": "ee498d65b2ccfeb246fb9f153a63bb8a",
+      "node": "east"
+    },
+    {
+      "seq": 763,
+      "folio": "unfamiliar-14723",
+      "version": 8,
+      "actor": "historian",
+      "key": "5806f689-76a5-453c-ab44-b27dec54296b",
+      "command": {
+        "key": "5806f689-76a5-453c-ab44-b27dec54296b",
+        "version": 7,
+        "action": "publish"
+      },
+      "snapshot": {
+        "phase": "Published",
+        "version": 8,
+        "pending": "",
+        "budget": 1,
+        "readings": [
+          {
+            "test": "T6",
+            "answer": "blank",
+            "revision": 1
+          },
+          {
+            "test": "T1",
+            "answer": "no",
+            "revision": 2
+          }
+        ],
+        "collection": "9acd88a9947a",
+        "model": "bd50ddc9f068"
+      },
+      "at": "2027-01-01T06:45:06.527Z",
+      "collection": "9acd88a9947a",
+      "model": "bd50ddc9f068",
+      "request": "6eb390a739729e121c9cdf6a831d9e89",
+      "node": "west"
+    }
+  ]
+}

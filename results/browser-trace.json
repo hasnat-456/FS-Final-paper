@@ -1,0 +1,88 @@
+{
+  "time": "2027-01-01T06:45:07.240Z",
+  "browser": {
+    "status": 201,
+    "request": "b7ffa89fd38e5497ecf6f32925b54bf2",
+    "folio": "trace-mycmoojm"
+  },
+  "logs": [
+    {
+      "event": "decision",
+      "request": "b7ffa89fd38e5497ecf6f32925b54bf2",
+      "node": "east",
+      "folio": "trace-mycmoojm",
+      "version": 1,
+      "action": "open",
+      "actor": "curator",
+      "key": "08e263b3-d5ac-434d-8ee8-43bc44e0e3c9"
+    },
+    {
+      "request": "b7ffa89fd38e5497ecf6f32925b54bf2",
+      "node": "east",
+      "method": "POST",
+      "path": "/api/folio/trace-mycmoojm",
+      "status": 201,
+      "seconds": 0.016491954
+    },
+    {
+      "time": "2027-01-01T06:45:07+00:00",
+      "request": "b7ffa89fd38e5497ecf6f32925b54bf2",
+      "method": "POST",
+      "path": "/api/folio/trace-mycmoojm",
+      "status": 201,
+      "upstream": "172.19.0.2:3000",
+      "tries": "201",
+      "seconds": 0.017
+    }
+  ],
+  "journal": "trace-mycmoojm|1|curator|east|b7ffa89fd38e5497ecf6f32925b54bf2|2027-01-01T06:45:07.230Z",
+  "panel": {
+    "title": "Accepted decisions (raw counter behind the panel; it rises by one in the interval holding the request)",
+    "from": "2027-01-01T06:44:20.000Z",
+    "to": "2027-01-01T06:45:20.000Z",
+    "series": [
+      {
+        "instance": "east:3000",
+        "action": "open",
+        "values": [
+          [
+            "06:44:40",
+            2
+          ],
+          [
+            "06:44:45",
+            2
+          ],
+          [
+            "06:44:50",
+            2
+          ],
+          [
+            "06:44:55",
+            2
+          ],
+          [
+            "06:45:00",
+            2
+          ],
+          [
+            "06:45:05",
+            2
+          ],
+          [
+            "06:45:10",
+            3
+          ],
+          [
+            "06:45:15",
+            5
+          ],
+          [
+            "06:45:20",
+            5
+          ]
+        ]
+      }
+    ]
+  }
+}
