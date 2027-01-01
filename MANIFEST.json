@@ -1,5 +1,5 @@
 {
- "files": 104,
+ "files": 105,
  "list": [
   {
    "path": ".dockerignore",
@@ -23,8 +23,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 5705,
-   "sha256": "909fa5285aa8a895ed561756d10dfb78f0b113ba809659f54fb21005edde2642"
+   "bytes": 5816,
+   "sha256": "2fab821ed8803da67f21d4e3694d81779ed1f7d8090506d14065419a51bb616a"
   },
   {
    "path": "compose.yaml",
@@ -83,13 +83,13 @@
   },
   {
    "path": "docs/REPORT.pdf",
-   "bytes": 576705,
-   "sha256": "ad70e52859d46bc72e13287322607a1b102f15de0c34ef3c04259b2b227576af"
+   "bytes": 577660,
+   "sha256": "56f4d2d7585806c77c5fc3f338d70ae9b9a1959674c8fdbd6e717c19b119695f"
   },
   {
    "path": "docs/REQUIREMENTS.md",
-   "bytes": 2032,
-   "sha256": "5f4f8f6399fe1669335fb813221a7506b0ecde4bf43e44bb10dee1f0264f4f8c"
+   "bytes": 1935,
+   "sha256": "d4fd7519f6cec2705b79c7717327fe6349037931e257d091522acf38f87a2bbd"
   },
   {
    "path": "docs/WORK-RECORD.md",
@@ -98,8 +98,8 @@
   },
   {
    "path": "docs/report.html",
-   "bytes": 11767,
-   "sha256": "5d0fad38b62a33371ed38c16c1f0debf62634db194737dfae07a85a357f5499d"
+   "bytes": 11798,
+   "sha256": "30c823d54876b97b4c22f04b33abc2c13825ee6784d92d1d5023f51d8defc051"
   },
   {
    "path": "ops/Palimpsest.postman_collection.json",
@@ -168,8 +168,8 @@
   },
   {
    "path": "package.json",
-   "bytes": 1581,
-   "sha256": "4f12c4ed34c695564a0567fe376b602a12bb5314930dafeeda46164f94055a23"
+   "bytes": 1630,
+   "sha256": "45860872066a4212e818cb66db21c50086ea36fcf1d63e68ea5bfb44c77d0995"
   },
   {
    "path": "results/alert-firing.json",
@@ -178,13 +178,13 @@
   },
   {
    "path": "results/appeal.json",
-   "bytes": 8459,
-   "sha256": "18d244846fffc821dcc283679989d857c50e2a32f7648632e0a71afebc88fbd8"
+   "bytes": 8389,
+   "sha256": "29856c0f49fd9a803da902889c429ca9cf2fe97b322ed54eb8f75da9e08d8d7c"
   },
   {
    "path": "results/appeal.package.json",
-   "bytes": 20924,
-   "sha256": "a2dd754992e5646aaa742c9206f3702141315af4efa15ebfc6fb7b8d7a4457da"
+   "bytes": 20854,
+   "sha256": "9311bdacd4448c6a4753180ec56f006f2606f27ecef18300c231321bc6c8606e"
   },
   {
    "path": "results/cache-redis-off.json",
@@ -204,7 +204,7 @@
   {
    "path": "results/dossier-appeal.json",
    "bytes": 26095,
-   "sha256": "dc668a0f8a8868e464d8190abe84707238a75fcb196c25b6eeb22543019db43e"
+   "sha256": "1e3840fef21298c1ce81d86da36d5c076fa6fcb1b6eb9b53f79915bcea26c511"
   },
   {
    "path": "results/dossier-hearing.json",
@@ -380,6 +380,11 @@
    "path": "scripts/setup.cjs",
    "bytes": 398,
    "sha256": "fdff413031118283ea39542b3b37bff7894361d1a9f6730b4b32b03c79dc151b"
+  },
+  {
+   "path": "scripts/submission.cjs",
+   "bytes": 589,
+   "sha256": "6f5d7bf7e4a21bd052c719736076bfa529a431e1d0f28ca2d41107275ff2f0ab"
   },
   {
    "path": "scripts/synthetic.cjs",
