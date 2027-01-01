@@ -51,3 +51,23 @@
 | A blank could be revised, and a correction could repeat the answer | evidence from nothing | correction test |
 | Training fitted on 1 to 90 with no development step | no honest model choice | training record |
 | Prometheus used `folio_name`, not `job_name` | invalid configuration | stack started |
+
+## 7. Why a decision tree is the third model
+- Constraint: a third method should be able to show whether the logistic form misses something.
+- Options: another linear model, nearest neighbours, or a small tree.
+- Chosen: a tree. It can represent thresholds and interactions between ink, fibres and gap, which the logistic model cannot without extra features. It still gives a value for any valid reading.
+- Result: it scored worse on the development batches (0.1959 against 0.1850), so the extra flexibility was not useful here.
+
+## 8. Extra fields in a collection file are ignored
+- Constraint: the examiner may supply revised files, and the paper does not forbid notes in them.
+- Options: refuse unknown fields, or ignore them.
+- Chosen: ignore them. They take part in the content revision, so a changed file still has a new identity. API commands do refuse unknown fields.
+
+## Definition of done
+
+| Stage | Done when |
+|---|---|
+| Implementation | the rule in the paper is met, types and formatting pass, and no working feature was removed |
+| Verification | a test fails without the change or an independent calculation agrees, and the full suite passes |
+| Review | a person other than the author has read the change and its evidence. This has not happened for this release |
+| Deployment | the image is healthy, reports the expected release, passes the authenticated rehearsal and can be rolled back |
