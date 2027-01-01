@@ -17,6 +17,7 @@ Order: database healthy, `migrate` completes, replicas healthy, edge starts. Pos
 - Value: the derived view of an immutable version. Expiry 300 seconds.
 - Invalidation: none is needed. Each read first asks PostgreSQL for the live version number, so a commit changes the key. An entry can be unused but never wrong.
 - Fallback: a Redis error, or a wait over 150 ms, becomes a direct read. Metric `palimpsest_cache_reads_total{result="bypass"}`.
+- Measured medians: cold 4.8 ms, warm 3.7 ms, after a commit 4.9 ms. With Redis stopped: 5.1, 4.8 and 4.7 ms. No stale read in 60 commits. The gain is small because evaluating a small folio is cheap and repeated findings are also held in process.
 - Measure with `node --env-file=.env scripts/cache-check.cjs redis-on`, then stop Redis and use `redis-off`.
 
 ## Locks
@@ -51,3 +52,5 @@ To roll back by hand: `IMAGE=<previous> RELEASE=<previous> docker compose -p pal
 ## Query plan
 
 `bash ops/query-plan.sh` builds 200,000 journal rows in a disposable database and prints the history lookup and insert cost with and without the unique `(folio, version)` and `(folio, key)` indexes.
+
+Recorded in results/query-plan.txt: the lookup fell from a parallel sequential scan at 16.1 ms (12,582 buffers) to an index scan at 0.3 ms (14 buffers). Inserting 10,000 rows rose from 312 ms to 359 ms.

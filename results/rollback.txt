@@ -1,0 +1,7 @@
+2027-01-01T06:24:31Z promote a deliberately broken image
+release broken failed
+folio-1798784687293 Published 7
+restored 2dabafc
+exit code 1
+2027-01-01T06:24:47Z after rollback: {"ok":true,"node":"west","release":"2dabafc","collection":"9acd88a9947a","model":"bd50ddc9f068"}
+image: sha256:96a3c075d59d72d9739620442e69981f12135521f350211ea817b78a049e2cff

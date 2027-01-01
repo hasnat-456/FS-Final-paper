@@ -1,0 +1,30 @@
+{
+  "mode": "redis-off",
+  "coldMedianMs": 5.055900000000065,
+  "warmMedianMs": 4.77170000000001,
+  "afterCommitMedianMs": 4.722600000000057,
+  "staleReads": 0,
+  "decisionsAccepted": 60,
+  "history": [
+    {
+      "node": "east",
+      "version": 3,
+      "phase": "Study"
+    },
+    {
+      "node": "west",
+      "version": 3,
+      "phase": "Study"
+    },
+    {
+      "node": "east",
+      "version": 7,
+      "phase": "Published"
+    },
+    {
+      "node": "west",
+      "version": 3,
+      "phase": "Study"
+    }
+  ]
+}

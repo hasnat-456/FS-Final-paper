@@ -1,5 +1,5 @@
 {
- "files": 92,
+ "files": 98,
  "list": [
   {
    "path": ".dockerignore",
@@ -73,8 +73,8 @@
   },
   {
    "path": "docs/OPERATIONS.md",
-   "bytes": 3147,
-   "sha256": "10b3e7cb891cac1eb395b790e2e542075a50275d200cc3511f3fb4046710e0eb"
+   "bytes": 3598,
+   "sha256": "3f5210f85874bd5af83de68d1a7aae9e1f653330077cd4cd1420160e51c3914d"
   },
   {
    "path": "ops/Palimpsest.postman_collection.json",
@@ -162,6 +162,21 @@
    "sha256": "a2dd754992e5646aaa742c9206f3702141315af4efa15ebfc6fb7b8d7a4457da"
   },
   {
+   "path": "results/cache-redis-off.json",
+   "bytes": 524,
+   "sha256": "35f7b39a1116ef84b3fa35a2c749f0543c3f77a331a507a03724862da0bf43d1"
+  },
+  {
+   "path": "results/cache-redis-on.json",
+   "bytes": 524,
+   "sha256": "fbb307c47a287ae23299ff5fb426f3994b844e6357d87632a868ef845125921a"
+  },
+  {
+   "path": "results/database-down.txt",
+   "bytes": 819,
+   "sha256": "51fea3430e27d5c7bacc3c3963525f538956d6f4464dea3e849207a0a3c4516c"
+  },
+  {
    "path": "results/dossier-appeal.json",
    "bytes": 26095,
    "sha256": "dc668a0f8a8868e464d8190abe84707238a75fcb196c25b6eeb22543019db43e"
@@ -217,9 +232,19 @@
    "sha256": "7889187f769386b8fc5c2902d23ad6044c252a8d62b8a9c5fa2f3ac18c01d4fa"
   },
   {
+   "path": "results/query-plan.txt",
+   "bytes": 3274,
+   "sha256": "be69d5d498ba8c4a211a21cbc7b878abbb15c1992218038e9946f61b98b45a69"
+  },
+  {
    "path": "results/restore.json",
    "bytes": 46,
-   "sha256": "c332e15e6f5988ec926c72562fdba1756c7ae84e0c7394d57e31ddff21ff2286"
+   "sha256": "b1841858a2f179e08cd63f052e7921303abacaea81d021e6544dab06971c3ab6"
+  },
+  {
+   "path": "results/rollback.txt",
+   "bytes": 353,
+   "sha256": "fc6aff0f771194fd6ac592d80db23e8d7d6332fa435f652092b4e4ba2a21e3ea"
   },
   {
    "path": "results/screens/examiner-390.png",
@@ -230,6 +255,11 @@
    "path": "results/screens/finding-1366.png",
    "bytes": 148718,
    "sha256": "f81703f9c3279dbae04c8d5bd2b3b53c3d1fda7d7bcbe5697c1eae482dd0f3a9"
+  },
+  {
+   "path": "results/screens/grafana.png",
+   "bytes": 689001,
+   "sha256": "83f26cdaa03a6cfead96b15090ab6dc2e41008278baa1c4f8a31c5e00869a561"
   },
   {
    "path": "results/screens/journal-1366.png",
@@ -253,8 +283,8 @@
   },
   {
    "path": "scripts/cache-check.cjs",
-   "bytes": 2015,
-   "sha256": "d9985b4f9c14cc42066a6a5cee4eeaa47b93c83f0599effd1f921345fa428795"
+   "bytes": 2201,
+   "sha256": "6b171378bb983c864f230323cd59e0dab2cda38d4e705a8e12af688cd598d421"
   },
   {
    "path": "scripts/compare-policy.cjs",
@@ -298,8 +328,8 @@
   },
   {
    "path": "scripts/patch-case.cjs",
-   "bytes": 2354,
-   "sha256": "ab824f58bc3335587c94292bab790286c26180b89e3eb84a7ccbc4676d3d051e"
+   "bytes": 2481,
+   "sha256": "e2b2d5e83ced4231c58cb141cfdc3dee9d460f9df5eae17ecbe4660df1eddbc6"
   },
   {
    "path": "scripts/reconcile.cjs",
